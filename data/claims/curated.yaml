@@ -1,0 +1,67 @@
+# Hand-curated extraction output, in exactly the shape the LLM extractor
+# produces. It goes through the same verification gates as machine output:
+# a quote that is not verbatim in the cited passage is rejected.
+#
+# kind: Fact     -> the quote states the relationship outright
+# kind: Inferred -> the relationship is reasoned from the quote, not stated
+extractor: manual-curation
+claims:
+  - {subject: Mahmud of Ghazni, predicate: PARTICIPANT_IN, object: Capture of Kangra Fort (1009), kind: Fact, confidence: 0.95,
+     citation: eb1911-kangra#p1, quote: "Mahmud of Ghazni took the fort in 1009", date: "1009"}
+  - {subject: Capture of Kangra Fort (1009), predicate: BATTLE_OCCURRED_AT, object: Kangra Fort, kind: Fact, confidence: 0.95,
+     citation: eb1911-kangra#p1, quote: "Mahmud of Ghazni took the fort in 1009", date: "1009"}
+  - {subject: Feroz Shah, predicate: PARTICIPANT_IN, object: Plunder of Kangra (1360), kind: Fact, confidence: 0.95,
+     citation: eb1911-kangra#p1, quote: "In 1360 Kangra was again plundered, by Feroz Shah.", date: "1360"}
+  - {subject: Kangra, predicate: DAMAGED_BY, object: Plunder of Kangra (1360), kind: Fact, confidence: 0.95,
+     citation: eb1911-kangra#p1, quote: "In 1360 Kangra was again plundered, by Feroz Shah.", date: "1360"}
+  - {subject: Temple of Devi Bajreshri, predicate: DAMAGED_BY, object: Kangra earthquake (4 April 1905), kind: Fact, confidence: 0.95,
+     citation: eb1911-kangra#p1, quote: "It was destroyed, together with the fort and the town, by an earthquake on the 4th of April 1905", date: "1905-04-04"}
+  - {subject: Kangra Fort, predicate: DAMAGED_BY, object: Kangra earthquake (4 April 1905), kind: Fact, confidence: 0.9,
+     citation: eb1911-kangra#p1, quote: "It was destroyed, together with the fort and the town, by an earthquake on the 4th of April 1905", date: "1905-04-04"}
+  - {subject: Kangra Fort, predicate: LOCATED_IN, object: Kangra, kind: Fact, confidence: 0.9,
+     citation: eb1911-kangra#p1, quote: "The Katoch rajas had a stronghold here, with a fort and rich temples."}
+  - {subject: Temple of Devi Bajreshri, predicate: LOCATED_IN, object: Kangra, kind: Inferred, confidence: 0.8,
+     citation: eb1911-kangra#p1, quote: "The temple of Devi Bajreshri was one of the oldest and wealthiest in northern India.",
+     rationale: "The sentence sits in the Kangra town entry, right after the town's 'rich temples', but does not itself say the temple is in Kangra."}
+  - {subject: Kangra Fort, predicate: RULED_BY, object: Katoch dynasty, kind: Inferred, confidence: 0.7,
+     citation: eb1911-kangra#p1, quote: "The Katoch rajas had a stronghold here, with a fort and rich temples.",
+     rationale: "Having a stronghold with a fort implies holding it, but the text does not say the Katoch rajas ruled it or when."}
+  - {subject: Dharmsala, predicate: HEADQUARTERS_OF, object: Kangra District, kind: Fact, confidence: 0.95,
+     citation: eb1911-kangra#p1, quote: "In 1855 the headquarters of the district were removed to the sanitarium of Dharmsala.", date: "1855"}
+  - {subject: Mandi State, predicate: UNDER_INFLUENCE_OF, object: British India, kind: Fact, confidence: 0.9,
+     citation: eb1911-mandi#p1, quote: "the hill states to which British influence extended in 1846 after the first Sikh War", date: "1846"}
+  - {subject: Mandi State, predicate: PARTICIPANT_IN, object: First Sikh War (1845-46), kind: Inferred, confidence: 0.4,
+     citation: eb1911-mandi#p1, quote: "British influence extended in 1846 after the first Sikh War",
+     rationale: "The text only says British influence followed the war; it does not say Mandi took part. Low confidence, kept for review."}
+  - {subject: Mandi (town), predicate: LOCATED_IN, object: Mandi State, kind: Fact, confidence: 0.85,
+     citation: eb1911-mandi#p2, quote: "The town of Mandi is on the Beas"}
+  - {subject: Chamba State, predicate: TRIBUTARY_OF, object: Mughal Empire, kind: Fact, confidence: 0.9,
+     citation: eb1911-chamba#p2, quote: "afterwards tributary to the Mogul empire"}
+  - {subject: Chamba State, predicate: TRIBUTARY_OF, object: Kashmir, kind: Fact, confidence: 0.8,
+     citation: eb1911-chamba#p2, quote: "sometimes nominally subject to Kashmir"}
+  - {subject: Chamba State, predicate: UNDER_INFLUENCE_OF, object: British India, kind: Fact, confidence: 0.9,
+     citation: eb1911-chamba#p2, quote: "It first came under British influence in 1846, when it was declared independent of Kashmir.", date: "1846"}
+  - {subject: Rajas of Chamba, predicate: FOUNDED_BY, object: Marut, kind: Fact, confidence: 0.95,
+     citation: eb1911-chamba#p2, quote: "The line of the rajas of Chamba was founded in the 6th century A.D. by Marut", date: "6th century CE"}
+  - {subject: Bhuri Singh, predicate: SUCCEEDED_AS_RULER_OF, object: Chamba State, kind: Fact, confidence: 0.8,
+     citation: eb1911-chamba#p2, quote: "In 1904 Bhuri Singh, K.C.S.I., C.I.E., an enlightened and capable ruler, succeeded.", date: "1904"}
+  - {subject: Chamba State, predicate: RULED_BY, object: Rajas of Chamba, kind: Fact, confidence: 0.85,
+     citation: eb1911-chamba#p2, quote: "The line of the rajas of Chamba was founded in the 6th century A.D. by Marut"}
+  - {subject: Bhuri Singh, predicate: MEMBER_OF_DYNASTY, object: Rajas of Chamba, kind: Inferred, confidence: 0.7,
+     citation: eb1911-chamba#p2, quote: "In 1904 Bhuri Singh, K.C.S.I., C.I.E., an enlightened and capable ruler, succeeded.",
+     rationale: "'Succeeded' in a passage about the line of rajas implies he is of that line, but descent is not stated."}
+  - {subject: Marut, predicate: ANCESTOR_OF, object: Bhuri Singh, kind: Inferred, confidence: 0.5,
+     citation: eb1911-chamba#p2, quote: "The line of the rajas of Chamba was founded in the 6th century A.D. by Marut",
+     rationale: "Follows only if Bhuri Singh is a lineal descendant of the founder, which this source does not state."}
+  - {subject: Chamba State, predicate: RECORDED_IN, object: Chamba copper-plate inscriptions, kind: Fact, confidence: 0.9,
+     citation: eb1911-chamba#p2, quote: "Its chronicles are preserved in a series of inscriptions, mostly engraved on copper."}
+  # Deliberately bad examples that the gates must stop. They prove the pipeline works.
+  - {subject: Kangra Fort, predicate: VISITED_BY, object: Mahmud of Ghazni, kind: Fact, confidence: 0.9,
+     citation: eb1911-kangra#p1, quote: "Mahmud of Ghazni visited the fort and prayed at the temple",
+     note: "TEST: the quote is not in the passage (a hallucinated receipt). Must be rejected."}
+  - {subject: Mahmud of Ghazni, predicate: VISITED_BY, object: Temple of Devi Bajreshri, kind: Fact, confidence: 0.9,
+     citation: eb1911-kangra#p1, quote: "Mahmud of Ghazni took the fort in 1009",
+     note: "TEST: subject and object reversed; a Ruler cannot be the subject of VISITED_BY. Must be rejected."}
+  - {subject: Raja Sansar Chand, predicate: RULED_BY, object: Katoch dynasty, kind: Fact, confidence: 0.9,
+     citation: eb1911-kangra#p1, quote: "The Katoch rajas had a stronghold here",
+     note: "TEST: Sansar Chand is not in the master list and this source never names him. Must be rejected."}

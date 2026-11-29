@@ -1,0 +1,28 @@
+# Master node list. The entity gate only accepts claims whose subject and
+# object resolve to an id or alias here. Every entity names the passage that
+# attests it, so no node exists without a source.
+# Citation format: <source_id>#<passage_id>
+entities:
+  - {id: kangra, name: Kangra, type: Place, aliases: [Nagarkot, Kangra town], evidence: eb1911-kangra#p1}
+  - {id: kangra-district, name: Kangra District, type: Place, aliases: [district of Kangra], evidence: eb1911-kangra#p2}
+  - {id: kangra-fort, name: Kangra Fort, type: ArchaeologicalSite, aliases: [the fort], evidence: eb1911-kangra#p1}
+  - {id: bajreshri-temple, name: Temple of Devi Bajreshri, type: ArchaeologicalSite, aliases: [Devi Bajreshri temple, Bajreshwari temple], evidence: eb1911-kangra#p1}
+  - {id: katoch, name: Katoch dynasty, type: Dynasty, aliases: [Katoch rajas, Katoch], evidence: eb1911-kangra#p1}
+  - {id: mahmud-of-ghazni, name: Mahmud of Ghazni, type: Ruler, aliases: [Mahmud Ghaznavi], evidence: eb1911-kangra#p1}
+  - {id: feroz-shah, name: Feroz Shah, type: Ruler, aliases: [Firoz Shah Tughlaq, Feroz Shah Tughlaq], evidence: eb1911-kangra#p1}
+  - {id: capture-of-kangra-1009, name: Capture of Kangra Fort (1009), type: Event, aliases: [], evidence: eb1911-kangra#p1}
+  - {id: plunder-of-kangra-1360, name: Plunder of Kangra (1360), type: Event, aliases: [], evidence: eb1911-kangra#p1}
+  - {id: kangra-earthquake-1905, name: Kangra earthquake (4 April 1905), type: Event, aliases: [1905 Kangra earthquake], evidence: eb1911-kangra#p1}
+  - {id: dharmsala, name: Dharmsala, type: Place, aliases: [Dharamsala, Dharamshala], evidence: eb1911-kangra#p1}
+  - {id: sikh-wars, name: Sikh wars, type: Event, aliases: [Anglo-Sikh wars], evidence: eb1911-kangra#p2}
+  - {id: first-sikh-war, name: First Sikh War (1845-46), type: Event, aliases: [first Sikh War, First Anglo-Sikh War], evidence: eb1911-mandi#p1}
+  - {id: british-india, name: British India, type: Polity, aliases: [British, the British, British influence], evidence: eb1911-kangra#p1}
+  - {id: mandi-state, name: Mandi State, type: PrincelyState, aliases: [Mandi], evidence: eb1911-mandi#p1}
+  - {id: mandi-town, name: Mandi (town), type: Place, aliases: [town of Mandi], evidence: eb1911-mandi#p2}
+  - {id: chamba-state, name: Chamba State, type: PrincelyState, aliases: [Chamba], evidence: eb1911-chamba#p1}
+  - {id: kashmir, name: Kashmir, type: Polity, aliases: [], evidence: eb1911-chamba#p2}
+  - {id: mughal-empire, name: Mughal Empire, type: Polity, aliases: [Mogul empire, Mughals], evidence: eb1911-chamba#p2}
+  - {id: chamba-rajas, name: Rajas of Chamba, type: Dynasty, aliases: [line of the rajas of Chamba], evidence: eb1911-chamba#p2}
+  - {id: marut, name: Marut, type: Ruler, aliases: [Raja Marut, Maru], evidence: eb1911-chamba#p2}
+  - {id: bhuri-singh, name: Bhuri Singh, type: Ruler, aliases: [Raja Bhuri Singh], evidence: eb1911-chamba#p2}
+  - {id: chamba-copper-plates, name: Chamba copper-plate inscriptions, type: Document, aliases: [Chamba copper plates], evidence: eb1911-chamba#p2}

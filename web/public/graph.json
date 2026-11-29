@@ -1,0 +1,1741 @@
+{
+ "nodes": [
+  {
+   "id": "bajreshri-temple",
+   "name": "Temple of Devi Bajreshri",
+   "type": "ArchaeologicalSite",
+   "aliases": [
+    "Devi Bajreshri temple",
+    "Bajreshwari temple"
+   ],
+   "evidence": "eb1911-kangra#p1",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1"
+  },
+  {
+   "id": "bhuri-singh",
+   "name": "Bhuri Singh",
+   "type": "Ruler",
+   "aliases": [
+    "Raja Bhuri Singh"
+   ],
+   "evidence": "eb1911-chamba#p2",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 5 (1911), “Chamba”, p. 813, passage p2"
+  },
+  {
+   "id": "british-india",
+   "name": "British India",
+   "type": "Polity",
+   "aliases": [
+    "British",
+    "the British",
+    "British influence"
+   ],
+   "evidence": "eb1911-kangra#p1",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1"
+  },
+  {
+   "id": "capture-of-kangra-1009",
+   "name": "Capture of Kangra Fort (1009)",
+   "type": "Event",
+   "aliases": [],
+   "evidence": "eb1911-kangra#p1",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1"
+  },
+  {
+   "id": "chamba-copper-plates",
+   "name": "Chamba copper-plate inscriptions",
+   "type": "Document",
+   "aliases": [
+    "Chamba copper plates"
+   ],
+   "evidence": "eb1911-chamba#p2",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 5 (1911), “Chamba”, p. 813, passage p2"
+  },
+  {
+   "id": "chamba-rajas",
+   "name": "Rajas of Chamba",
+   "type": "Dynasty",
+   "aliases": [
+    "line of the rajas of Chamba"
+   ],
+   "evidence": "eb1911-chamba#p2",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 5 (1911), “Chamba”, p. 813, passage p2"
+  },
+  {
+   "id": "chamba-state",
+   "name": "Chamba State",
+   "type": "PrincelyState",
+   "aliases": [
+    "Chamba"
+   ],
+   "evidence": "eb1911-chamba#p1",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 5 (1911), “Chamba”, p. 813, passage p1"
+  },
+  {
+   "id": "dharmsala",
+   "name": "Dharmsala",
+   "type": "Place",
+   "aliases": [
+    "Dharamsala",
+    "Dharamshala"
+   ],
+   "evidence": "eb1911-kangra#p1",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1"
+  },
+  {
+   "id": "feroz-shah",
+   "name": "Feroz Shah",
+   "type": "Ruler",
+   "aliases": [
+    "Firoz Shah Tughlaq",
+    "Feroz Shah Tughlaq"
+   ],
+   "evidence": "eb1911-kangra#p1",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1"
+  },
+  {
+   "id": "first-sikh-war",
+   "name": "First Sikh War (1845-46)",
+   "type": "Event",
+   "aliases": [
+    "first Sikh War",
+    "First Anglo-Sikh War"
+   ],
+   "evidence": "eb1911-mandi#p1",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 17 (1911), “Mandi”, p. 564, passage p1"
+  },
+  {
+   "id": "kangra",
+   "name": "Kangra",
+   "type": "Place",
+   "aliases": [
+    "Nagarkot",
+    "Kangra town"
+   ],
+   "evidence": "eb1911-kangra#p1",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1"
+  },
+  {
+   "id": "kangra-district",
+   "name": "Kangra District",
+   "type": "Place",
+   "aliases": [
+    "district of Kangra"
+   ],
+   "evidence": "eb1911-kangra#p2",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652-653, passage p2"
+  },
+  {
+   "id": "kangra-earthquake-1905",
+   "name": "Kangra earthquake (4 April 1905)",
+   "type": "Event",
+   "aliases": [
+    "1905 Kangra earthquake"
+   ],
+   "evidence": "eb1911-kangra#p1",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1"
+  },
+  {
+   "id": "kangra-fort",
+   "name": "Kangra Fort",
+   "type": "ArchaeologicalSite",
+   "aliases": [
+    "the fort"
+   ],
+   "evidence": "eb1911-kangra#p1",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1"
+  },
+  {
+   "id": "kashmir",
+   "name": "Kashmir",
+   "type": "Polity",
+   "aliases": [],
+   "evidence": "eb1911-chamba#p2",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 5 (1911), “Chamba”, p. 813, passage p2"
+  },
+  {
+   "id": "katoch",
+   "name": "Katoch dynasty",
+   "type": "Dynasty",
+   "aliases": [
+    "Katoch rajas",
+    "Katoch"
+   ],
+   "evidence": "eb1911-kangra#p1",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1"
+  },
+  {
+   "id": "mahmud-of-ghazni",
+   "name": "Mahmud of Ghazni",
+   "type": "Ruler",
+   "aliases": [
+    "Mahmud Ghaznavi"
+   ],
+   "evidence": "eb1911-kangra#p1",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1"
+  },
+  {
+   "id": "mandi-state",
+   "name": "Mandi State",
+   "type": "PrincelyState",
+   "aliases": [
+    "Mandi"
+   ],
+   "evidence": "eb1911-mandi#p1",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 17 (1911), “Mandi”, p. 564, passage p1"
+  },
+  {
+   "id": "mandi-town",
+   "name": "Mandi (town)",
+   "type": "Place",
+   "aliases": [
+    "town of Mandi"
+   ],
+   "evidence": "eb1911-mandi#p2",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 17 (1911), “Mandi”, p. 564, passage p2"
+  },
+  {
+   "id": "marut",
+   "name": "Marut",
+   "type": "Ruler",
+   "aliases": [
+    "Raja Marut",
+    "Maru"
+   ],
+   "evidence": "eb1911-chamba#p2",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 5 (1911), “Chamba”, p. 813, passage p2"
+  },
+  {
+   "id": "mughal-empire",
+   "name": "Mughal Empire",
+   "type": "Polity",
+   "aliases": [
+    "Mogul empire",
+    "Mughals"
+   ],
+   "evidence": "eb1911-chamba#p2",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 5 (1911), “Chamba”, p. 813, passage p2"
+  },
+  {
+   "id": "plunder-of-kangra-1360",
+   "name": "Plunder of Kangra (1360)",
+   "type": "Event",
+   "aliases": [],
+   "evidence": "eb1911-kangra#p1",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1"
+  },
+  {
+   "id": "sikh-wars",
+   "name": "Sikh wars",
+   "type": "Event",
+   "aliases": [
+    "Anglo-Sikh wars"
+   ],
+   "evidence": "eb1911-kangra#p2",
+   "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652-653, passage p2"
+  }
+ ],
+ "sources": [
+  {
+   "id": "eb1911-chamba",
+   "title": "Chamba",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "5",
+   "year": 1911,
+   "kind": "secondary",
+   "license": "Public domain (published 1911)",
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Chamba&oldid=12036395",
+   "notes": "Transcription from Wikisource, page scan EB1911 Volume 05 djvu/849. The original is one paragraph; it is split here at sentence boundaries into passages so citations are tighter.",
+   "passages": [
+    {
+     "id": "p1",
+     "page": "813",
+     "text": "CHAMBA, a native state of India, within the Punjab, amid the Himalayas, and lying on the southern border of Kashmir. It has an area of 3216 sq. m. Pop. (1901) 127,834. The sanatorium of Dalhousie, though within the state, is attached to the district of Gurdaspur. Chamba is entirely mountainous; in the east and north, and in the centre, are snowy ranges. The valleys in the west and south are fertile. The chief rivers are the Chandra and Ravi. The country is much in favour with sportsmen. The principal crops are rice, maize and millet. Mineral ores of various kinds are known, but unworked. Trade is chiefly in forest produce. The capital of the state is Chamba (pop. 6000), situated above the gorge of the Ravi. External communications are entirely by road."
+    },
+    {
+     "id": "p2",
+     "page": "813",
+     "text": "The state was founded in the 6th century, and, though sometimes nominally subject to Kashmir and afterwards tributary to the Mogul empire, always practically maintained its independence. Its chronicles are preserved in a series of inscriptions, mostly engraved on copper. It first came under British influence in 1846, when it was declared independent of Kashmir. The line of the rajas of Chamba was founded in the 6th century A.D. by Marut, of an ancient family of Rajputs. In 1904 Bhuri Singh, K.C.S.I., C.I.E., an enlightened and capable ruler, succeeded."
+    }
+   ]
+  },
+  {
+   "id": "eb1911-kangra",
+   "title": "Kangra",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "15",
+   "year": 1911,
+   "kind": "secondary",
+   "license": "Public domain (published 1911)",
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Kangra&oldid=7271320",
+   "notes": "Transcription from Wikisource, checked against page scans EB1911 Volume 15 djvu/679-680. The article cites the Kangra District Gazetteer (Lahore, 1906) as its source.",
+   "passages": [
+    {
+     "id": "p1",
+     "page": "652",
+     "text": "KANGRA, a town and district of British India, in the Jullundur division of the Punjab. The town, sometimes called Nagarkot, is situated 2409 ft. above the sea. Pop. (1901), 4746. The Katoch rajas had a stronghold here, with a fort and rich temples. Mahmud of Ghazni took the fort in 1009 and from one of the temples carried off a vast treasure. In 1360 Kangra was again plundered, by Feroz Shah. The temple of Devi Bajreshri was one of the oldest and wealthiest in northern India. It was destroyed, together with the fort and the town, by an earthquake on the 4th of April 1905, when 1339 lives were lost in this place alone, and about 20,000 elsewhere. In 1855 the headquarters of the district were removed to the sanitarium of Dharmsala."
+    },
+    {
+     "id": "p2",
+     "page": "652-653",
+     "text": "The district of Kangra extends from the Jullundur Doab far into the southern ranges of the Himalaya. Besides some Rajput states, annexed after the Sikh wars, it includes Lahul, Spiti and Kulu, which are essentially Tibetan. The Beas is the only important river. Area, 9978 sq. m., of which Kangra proper has only 2725. Pop. (1901), 768,124; average density 77 persons per sq. m., but with only one person per sq. m. in Spiti. Tea cultivation was introduced into Kangra about 1850. The Palampur fair, established by government with a view to fostering commerce with central Asia, attracts a small concourse of Yarkandi merchants. The Lahulis carry on an enterprising trade with Ladakh and countries beyond the frontier, by means of pack sheep and goats. Rice, tea, potatoes, opium, spices, wool and honey are the chief exports."
+    }
+   ]
+  },
+  {
+   "id": "eb1911-mandi",
+   "title": "Mandi",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "17",
+   "year": 1911,
+   "kind": "secondary",
+   "license": "Public domain (published 1911)",
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Mandi&oldid=10830073",
+   "notes": "Transcription from Wikisource, page scan EB1911 Volume 17 djvu/581. The article cites the Mandi State Gazetteer (Lahore, 1908).",
+   "passages": [
+    {
+     "id": "p1",
+     "page": "564",
+     "text": "MANDI, a native state of India, within the Punjab. It ranks as the most important of the hill states to which British influence extended in 1846 after the first Sikh War. The territory lies among the lower ranges of the Himalaya, between Kangra and Kulu. The country is mountainous, being intersected by two great parallel ranges, reaching to an average height of 5000 to 7000 ft. above sea-level. The valleys between the hill ranges are fertile, and produce all the ordinary grains, besides more valuable crops of rice, maize, sugar-cane, poppy and tobacco. Iron is found in places, and also gold in small quantities. Area, 1200 sq. m.; pop. (1901), 174,045; estimated revenue, £28,000; tribute, £6666. The chief, whose title is raja, is a Rajput of old family. Considerable sums have been expended on roads and bridges. An important product of the state is salt, which is mined in two places."
+    },
+    {
+     "id": "p2",
+     "page": "564",
+     "text": "The town of Mandi is on the Beas, which is here a mountain torrent, crossed by a fine iron bridge; 2991 ft. above sea-level; 88 m. from Simla. Pop. (1901), 8144. It was founded in 1527, and contains a palace of the 17th century and other buildings of interest. It is a mart for transfrontier trade with Tibet and Yarkand."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "id": 1,
+   "subject": "Chamba State",
+   "predicate": "TRIBUTARY_OF",
+   "object": "Mughal Empire",
+   "subject_id": "chamba-state",
+   "object_id": "mughal-empire",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.9,
+   "source_id": "eb1911-chamba",
+   "passage_id": "p2",
+   "quote": "afterwards tributary to the Mogul empire",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "TRIBUTARY_OF fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-chamba#p2 (p. 813)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "chamba-state -> mughal-empire"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-chamba"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.90 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "813",
+   "source_title": "Chamba",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "5",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Chamba&oldid=12036395",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 5 (1911), “Chamba”, p. 813, passage p2",
+   "citation_ref": "eb1911-chamba#p2",
+   "source": "chamba-state",
+   "target": "mughal-empire"
+  },
+  {
+   "id": 2,
+   "subject": "Chamba State",
+   "predicate": "TRIBUTARY_OF",
+   "object": "Kashmir",
+   "subject_id": "chamba-state",
+   "object_id": "kashmir",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.8,
+   "source_id": "eb1911-chamba",
+   "passage_id": "p2",
+   "quote": "sometimes nominally subject to Kashmir",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "TRIBUTARY_OF fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-chamba#p2 (p. 813)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "chamba-state -> kashmir"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-chamba"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.80 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "813",
+   "source_title": "Chamba",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "5",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Chamba&oldid=12036395",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 5 (1911), “Chamba”, p. 813, passage p2",
+   "citation_ref": "eb1911-chamba#p2",
+   "source": "chamba-state",
+   "target": "kashmir"
+  },
+  {
+   "id": 3,
+   "subject": "Chamba State",
+   "predicate": "UNDER_INFLUENCE_OF",
+   "object": "British India",
+   "subject_id": "chamba-state",
+   "object_id": "british-india",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.9,
+   "source_id": "eb1911-chamba",
+   "passage_id": "p2",
+   "quote": "It first came under British influence in 1846, when it was declared independent of Kashmir.",
+   "date": "1846",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "UNDER_INFLUENCE_OF fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-chamba#p2 (p. 813)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "chamba-state -> british-india"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-chamba"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.90 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "813",
+   "source_title": "Chamba",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "5",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Chamba&oldid=12036395",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 5 (1911), “Chamba”, p. 813, passage p2",
+   "citation_ref": "eb1911-chamba#p2",
+   "source": "chamba-state",
+   "target": "british-india"
+  },
+  {
+   "id": 4,
+   "subject": "Rajas of Chamba",
+   "predicate": "FOUNDED_BY",
+   "object": "Marut",
+   "subject_id": "chamba-rajas",
+   "object_id": "marut",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.95,
+   "source_id": "eb1911-chamba",
+   "passage_id": "p2",
+   "quote": "The line of the rajas of Chamba was founded in the 6th century A.D. by Marut",
+   "date": "6th century CE",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "FOUNDED_BY fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-chamba#p2 (p. 813)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "chamba-rajas -> marut"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-chamba"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.95 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "813",
+   "source_title": "Chamba",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "5",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Chamba&oldid=12036395",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 5 (1911), “Chamba”, p. 813, passage p2",
+   "citation_ref": "eb1911-chamba#p2",
+   "source": "chamba-rajas",
+   "target": "marut"
+  },
+  {
+   "id": 5,
+   "subject": "Bhuri Singh",
+   "predicate": "SUCCEEDED_AS_RULER_OF",
+   "object": "Chamba State",
+   "subject_id": "bhuri-singh",
+   "object_id": "chamba-state",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.8,
+   "source_id": "eb1911-chamba",
+   "passage_id": "p2",
+   "quote": "In 1904 Bhuri Singh, K.C.S.I., C.I.E., an enlightened and capable ruler, succeeded.",
+   "date": "1904",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "SUCCEEDED_AS_RULER_OF fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-chamba#p2 (p. 813)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "bhuri-singh -> chamba-state"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-chamba"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.80 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "813",
+   "source_title": "Chamba",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "5",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Chamba&oldid=12036395",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 5 (1911), “Chamba”, p. 813, passage p2",
+   "citation_ref": "eb1911-chamba#p2",
+   "source": "bhuri-singh",
+   "target": "chamba-state"
+  },
+  {
+   "id": 6,
+   "subject": "Chamba State",
+   "predicate": "RULED_BY",
+   "object": "Rajas of Chamba",
+   "subject_id": "chamba-state",
+   "object_id": "chamba-rajas",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.85,
+   "source_id": "eb1911-chamba",
+   "passage_id": "p2",
+   "quote": "The line of the rajas of Chamba was founded in the 6th century A.D. by Marut",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "RULED_BY fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-chamba#p2 (p. 813)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "chamba-state -> chamba-rajas"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-chamba"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.85 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "813",
+   "source_title": "Chamba",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "5",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Chamba&oldid=12036395",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 5 (1911), “Chamba”, p. 813, passage p2",
+   "citation_ref": "eb1911-chamba#p2",
+   "source": "chamba-state",
+   "target": "chamba-rajas"
+  },
+  {
+   "id": 7,
+   "subject": "Bhuri Singh",
+   "predicate": "MEMBER_OF_DYNASTY",
+   "object": "Rajas of Chamba",
+   "subject_id": "bhuri-singh",
+   "object_id": "chamba-rajas",
+   "kind": "Inferred",
+   "status": "review_needed",
+   "confidence": 0.7,
+   "source_id": "eb1911-chamba",
+   "passage_id": "p2",
+   "quote": "In 1904 Bhuri Singh, K.C.S.I., C.I.E., an enlightened and capable ruler, succeeded.",
+   "date": null,
+   "rationale": "'Succeeded' in a passage about the line of rajas implies he is of that line, but descent is not stated.",
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "MEMBER_OF_DYNASTY fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-chamba#p2 (p. 813)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "bhuri-singh -> chamba-rajas"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-chamba"
+    },
+    {
+     "gate": "kind",
+     "ok": false,
+     "detail": "Inferred link: needs human sign-off"
+    },
+    {
+     "gate": "confidence",
+     "ok": false,
+     "detail": "0.70 < 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "813",
+   "source_title": "Chamba",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "5",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Chamba&oldid=12036395",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 5 (1911), “Chamba”, p. 813, passage p2",
+   "citation_ref": "eb1911-chamba#p2",
+   "source": "bhuri-singh",
+   "target": "chamba-rajas"
+  },
+  {
+   "id": 8,
+   "subject": "Marut",
+   "predicate": "ANCESTOR_OF",
+   "object": "Bhuri Singh",
+   "subject_id": "marut",
+   "object_id": "bhuri-singh",
+   "kind": "Inferred",
+   "status": "review_needed",
+   "confidence": 0.5,
+   "source_id": "eb1911-chamba",
+   "passage_id": "p2",
+   "quote": "The line of the rajas of Chamba was founded in the 6th century A.D. by Marut",
+   "date": null,
+   "rationale": "Follows only if Bhuri Singh is a lineal descendant of the founder, which this source does not state.",
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "ANCESTOR_OF fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-chamba#p2 (p. 813)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "marut -> bhuri-singh"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-chamba"
+    },
+    {
+     "gate": "kind",
+     "ok": false,
+     "detail": "Inferred link: needs human sign-off"
+    },
+    {
+     "gate": "confidence",
+     "ok": false,
+     "detail": "0.50 < 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "813",
+   "source_title": "Chamba",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "5",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Chamba&oldid=12036395",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 5 (1911), “Chamba”, p. 813, passage p2",
+   "citation_ref": "eb1911-chamba#p2",
+   "source": "marut",
+   "target": "bhuri-singh"
+  },
+  {
+   "id": 9,
+   "subject": "Chamba State",
+   "predicate": "RECORDED_IN",
+   "object": "Chamba copper-plate inscriptions",
+   "subject_id": "chamba-state",
+   "object_id": "chamba-copper-plates",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.9,
+   "source_id": "eb1911-chamba",
+   "passage_id": "p2",
+   "quote": "Its chronicles are preserved in a series of inscriptions, mostly engraved on copper.",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "RECORDED_IN fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-chamba#p2 (p. 813)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "chamba-state -> chamba-copper-plates"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-chamba"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.90 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "813",
+   "source_title": "Chamba",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "5",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Chamba&oldid=12036395",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 5 (1911), “Chamba”, p. 813, passage p2",
+   "citation_ref": "eb1911-chamba#p2",
+   "source": "chamba-state",
+   "target": "chamba-copper-plates"
+  },
+  {
+   "id": 10,
+   "subject": "Mahmud of Ghazni",
+   "predicate": "PARTICIPANT_IN",
+   "object": "Capture of Kangra Fort (1009)",
+   "subject_id": "mahmud-of-ghazni",
+   "object_id": "capture-of-kangra-1009",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.95,
+   "source_id": "eb1911-kangra",
+   "passage_id": "p1",
+   "quote": "Mahmud of Ghazni took the fort in 1009",
+   "date": "1009",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "PARTICIPANT_IN fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-kangra#p1 (p. 652)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "mahmud-of-ghazni -> capture-of-kangra-1009"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-kangra"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.95 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "652",
+   "source_title": "Kangra",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "15",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Kangra&oldid=7271320",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1",
+   "citation_ref": "eb1911-kangra#p1",
+   "source": "mahmud-of-ghazni",
+   "target": "capture-of-kangra-1009"
+  },
+  {
+   "id": 11,
+   "subject": "Capture of Kangra Fort (1009)",
+   "predicate": "BATTLE_OCCURRED_AT",
+   "object": "Kangra Fort",
+   "subject_id": "capture-of-kangra-1009",
+   "object_id": "kangra-fort",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.95,
+   "source_id": "eb1911-kangra",
+   "passage_id": "p1",
+   "quote": "Mahmud of Ghazni took the fort in 1009",
+   "date": "1009",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "BATTLE_OCCURRED_AT fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-kangra#p1 (p. 652)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "capture-of-kangra-1009 -> kangra-fort"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-kangra"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.95 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "652",
+   "source_title": "Kangra",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "15",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Kangra&oldid=7271320",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1",
+   "citation_ref": "eb1911-kangra#p1",
+   "source": "capture-of-kangra-1009",
+   "target": "kangra-fort"
+  },
+  {
+   "id": 12,
+   "subject": "Feroz Shah",
+   "predicate": "PARTICIPANT_IN",
+   "object": "Plunder of Kangra (1360)",
+   "subject_id": "feroz-shah",
+   "object_id": "plunder-of-kangra-1360",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.95,
+   "source_id": "eb1911-kangra",
+   "passage_id": "p1",
+   "quote": "In 1360 Kangra was again plundered, by Feroz Shah.",
+   "date": "1360",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "PARTICIPANT_IN fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-kangra#p1 (p. 652)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "feroz-shah -> plunder-of-kangra-1360"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-kangra"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.95 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "652",
+   "source_title": "Kangra",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "15",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Kangra&oldid=7271320",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1",
+   "citation_ref": "eb1911-kangra#p1",
+   "source": "feroz-shah",
+   "target": "plunder-of-kangra-1360"
+  },
+  {
+   "id": 13,
+   "subject": "Kangra",
+   "predicate": "DAMAGED_BY",
+   "object": "Plunder of Kangra (1360)",
+   "subject_id": "kangra",
+   "object_id": "plunder-of-kangra-1360",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.95,
+   "source_id": "eb1911-kangra",
+   "passage_id": "p1",
+   "quote": "In 1360 Kangra was again plundered, by Feroz Shah.",
+   "date": "1360",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "DAMAGED_BY fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-kangra#p1 (p. 652)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "kangra -> plunder-of-kangra-1360"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-kangra"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.95 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "652",
+   "source_title": "Kangra",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "15",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Kangra&oldid=7271320",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1",
+   "citation_ref": "eb1911-kangra#p1",
+   "source": "kangra",
+   "target": "plunder-of-kangra-1360"
+  },
+  {
+   "id": 14,
+   "subject": "Temple of Devi Bajreshri",
+   "predicate": "DAMAGED_BY",
+   "object": "Kangra earthquake (4 April 1905)",
+   "subject_id": "bajreshri-temple",
+   "object_id": "kangra-earthquake-1905",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.95,
+   "source_id": "eb1911-kangra",
+   "passage_id": "p1",
+   "quote": "It was destroyed, together with the fort and the town, by an earthquake on the 4th of April 1905",
+   "date": "1905-04-04",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "DAMAGED_BY fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-kangra#p1 (p. 652)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "bajreshri-temple -> kangra-earthquake-1905"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-kangra"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.95 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "652",
+   "source_title": "Kangra",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "15",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Kangra&oldid=7271320",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1",
+   "citation_ref": "eb1911-kangra#p1",
+   "source": "bajreshri-temple",
+   "target": "kangra-earthquake-1905"
+  },
+  {
+   "id": 15,
+   "subject": "Kangra Fort",
+   "predicate": "DAMAGED_BY",
+   "object": "Kangra earthquake (4 April 1905)",
+   "subject_id": "kangra-fort",
+   "object_id": "kangra-earthquake-1905",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.9,
+   "source_id": "eb1911-kangra",
+   "passage_id": "p1",
+   "quote": "It was destroyed, together with the fort and the town, by an earthquake on the 4th of April 1905",
+   "date": "1905-04-04",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "DAMAGED_BY fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-kangra#p1 (p. 652)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "kangra-fort -> kangra-earthquake-1905"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-kangra"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.90 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "652",
+   "source_title": "Kangra",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "15",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Kangra&oldid=7271320",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1",
+   "citation_ref": "eb1911-kangra#p1",
+   "source": "kangra-fort",
+   "target": "kangra-earthquake-1905"
+  },
+  {
+   "id": 16,
+   "subject": "Kangra Fort",
+   "predicate": "LOCATED_IN",
+   "object": "Kangra",
+   "subject_id": "kangra-fort",
+   "object_id": "kangra",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.9,
+   "source_id": "eb1911-kangra",
+   "passage_id": "p1",
+   "quote": "The Katoch rajas had a stronghold here, with a fort and rich temples.",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "LOCATED_IN fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-kangra#p1 (p. 652)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "kangra-fort -> kangra"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-kangra"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.90 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "652",
+   "source_title": "Kangra",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "15",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Kangra&oldid=7271320",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1",
+   "citation_ref": "eb1911-kangra#p1",
+   "source": "kangra-fort",
+   "target": "kangra"
+  },
+  {
+   "id": 17,
+   "subject": "Temple of Devi Bajreshri",
+   "predicate": "LOCATED_IN",
+   "object": "Kangra",
+   "subject_id": "bajreshri-temple",
+   "object_id": "kangra",
+   "kind": "Inferred",
+   "status": "review_needed",
+   "confidence": 0.8,
+   "source_id": "eb1911-kangra",
+   "passage_id": "p1",
+   "quote": "The temple of Devi Bajreshri was one of the oldest and wealthiest in northern India.",
+   "date": null,
+   "rationale": "The sentence sits in the Kangra town entry, right after the town's 'rich temples', but does not itself say the temple is in Kangra.",
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "LOCATED_IN fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-kangra#p1 (p. 652)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "bajreshri-temple -> kangra"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-kangra"
+    },
+    {
+     "gate": "kind",
+     "ok": false,
+     "detail": "Inferred link: needs human sign-off"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.80 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "652",
+   "source_title": "Kangra",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "15",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Kangra&oldid=7271320",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1",
+   "citation_ref": "eb1911-kangra#p1",
+   "source": "bajreshri-temple",
+   "target": "kangra"
+  },
+  {
+   "id": 18,
+   "subject": "Kangra Fort",
+   "predicate": "RULED_BY",
+   "object": "Katoch dynasty",
+   "subject_id": "kangra-fort",
+   "object_id": "katoch",
+   "kind": "Inferred",
+   "status": "review_needed",
+   "confidence": 0.7,
+   "source_id": "eb1911-kangra",
+   "passage_id": "p1",
+   "quote": "The Katoch rajas had a stronghold here, with a fort and rich temples.",
+   "date": null,
+   "rationale": "Having a stronghold with a fort implies holding it, but the text does not say the Katoch rajas ruled it or when.",
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "RULED_BY fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-kangra#p1 (p. 652)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "kangra-fort -> katoch"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-kangra"
+    },
+    {
+     "gate": "kind",
+     "ok": false,
+     "detail": "Inferred link: needs human sign-off"
+    },
+    {
+     "gate": "confidence",
+     "ok": false,
+     "detail": "0.70 < 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "652",
+   "source_title": "Kangra",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "15",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Kangra&oldid=7271320",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1",
+   "citation_ref": "eb1911-kangra#p1",
+   "source": "kangra-fort",
+   "target": "katoch"
+  },
+  {
+   "id": 19,
+   "subject": "Dharmsala",
+   "predicate": "HEADQUARTERS_OF",
+   "object": "Kangra District",
+   "subject_id": "dharmsala",
+   "object_id": "kangra-district",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.95,
+   "source_id": "eb1911-kangra",
+   "passage_id": "p1",
+   "quote": "In 1855 the headquarters of the district were removed to the sanitarium of Dharmsala.",
+   "date": "1855",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "HEADQUARTERS_OF fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-kangra#p1 (p. 652)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "dharmsala -> kangra-district"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-kangra"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.95 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "652",
+   "source_title": "Kangra",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "15",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Kangra&oldid=7271320",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1",
+   "citation_ref": "eb1911-kangra#p1",
+   "source": "dharmsala",
+   "target": "kangra-district"
+  },
+  {
+   "id": 23,
+   "subject": "Mandi State",
+   "predicate": "UNDER_INFLUENCE_OF",
+   "object": "British India",
+   "subject_id": "mandi-state",
+   "object_id": "british-india",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.9,
+   "source_id": "eb1911-mandi",
+   "passage_id": "p1",
+   "quote": "the hill states to which British influence extended in 1846 after the first Sikh War",
+   "date": "1846",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "UNDER_INFLUENCE_OF fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-mandi#p1 (p. 564)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "mandi-state -> british-india"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-mandi"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.90 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "564",
+   "source_title": "Mandi",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "17",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Mandi&oldid=10830073",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 17 (1911), “Mandi”, p. 564, passage p1",
+   "citation_ref": "eb1911-mandi#p1",
+   "source": "mandi-state",
+   "target": "british-india"
+  },
+  {
+   "id": 24,
+   "subject": "Mandi State",
+   "predicate": "PARTICIPANT_IN",
+   "object": "First Sikh War (1845-46)",
+   "subject_id": "mandi-state",
+   "object_id": "first-sikh-war",
+   "kind": "Inferred",
+   "status": "review_needed",
+   "confidence": 0.4,
+   "source_id": "eb1911-mandi",
+   "passage_id": "p1",
+   "quote": "British influence extended in 1846 after the first Sikh War",
+   "date": null,
+   "rationale": "The text only says British influence followed the war; it does not say Mandi took part. Low confidence, kept for review.",
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "PARTICIPANT_IN fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-mandi#p1 (p. 564)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "mandi-state -> first-sikh-war"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-mandi"
+    },
+    {
+     "gate": "kind",
+     "ok": false,
+     "detail": "Inferred link: needs human sign-off"
+    },
+    {
+     "gate": "confidence",
+     "ok": false,
+     "detail": "0.40 < 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "564",
+   "source_title": "Mandi",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "17",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Mandi&oldid=10830073",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 17 (1911), “Mandi”, p. 564, passage p1",
+   "citation_ref": "eb1911-mandi#p1",
+   "source": "mandi-state",
+   "target": "first-sikh-war"
+  },
+  {
+   "id": 25,
+   "subject": "Mandi (town)",
+   "predicate": "LOCATED_IN",
+   "object": "Mandi State",
+   "subject_id": "mandi-town",
+   "object_id": "mandi-state",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.85,
+   "source_id": "eb1911-mandi",
+   "passage_id": "p2",
+   "quote": "The town of Mandi is on the Beas",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "LOCATED_IN fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in eb1911-mandi#p2 (p. 564)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "mandi-town -> mandi-state"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in eb1911-mandi"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.85 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-29T18:36:52+00:00",
+   "updated_at": "2026-11-29T18:36:52+00:00",
+   "page": "564",
+   "source_title": "Mandi",
+   "work": "Encyclopædia Britannica, 11th edition",
+   "volume": "17",
+   "year": 1911,
+   "url": "https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Mandi&oldid=10830073",
+   "source_kind": "secondary",
+   "citation": "Encyclopædia Britannica, 11th edition, vol. 17 (1911), “Mandi”, p. 564, passage p2",
+   "citation_ref": "eb1911-mandi#p2",
+   "source": "mandi-town",
+   "target": "mandi-state"
+  }
+ ]
+}

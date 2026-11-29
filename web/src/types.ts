@@ -1,0 +1,60 @@
+export type EntityType =
+  | "Ruler" | "Dynasty" | "PrincelyState" | "Polity" | "Place" | "ArchaeologicalSite"
+  | "Event" | "Treaty" | "CulturalReligiousFigure" | "BritishOfficial" | "Document";
+
+export interface GateResult { gate: string; ok: boolean; detail: string }
+
+export interface Entity {
+  id: string;
+  name: string;
+  type: EntityType;
+  aliases: string[];
+  evidence: string;
+  evidence_citation: string | null;
+  // added by the force layout
+  x?: number; y?: number; z?: number;
+}
+
+export interface Claim {
+  id: number;
+  subject: string;
+  predicate: string;
+  object: string;
+  subject_id: string;
+  object_id: string;
+  kind: "Fact" | "Inferred";
+  status: "published" | "review_needed" | "rejected";
+  confidence: number;
+  source_id: string;
+  passage_id: string;
+  page: string;
+  quote: string;
+  date: string | null;
+  rationale: string | null;
+  extractor: string;
+  gate_log: GateResult[];
+  reviewer: string | null;
+  review_note: string | null;
+  updated_at: string;
+  source_title: string;
+  work: string;
+  volume: string;
+  year: number;
+  url: string;
+  source_kind: string;
+  citation: string;
+  citation_ref: string;
+  // force-graph link ends (ids, or node objects once laid out)
+  source: string | Entity;
+  target: string | Entity;
+}
+
+export interface Passage { id: string; page: string; text: string }
+export interface Source {
+  id: string; title: string; work: string; volume: string; year: number; kind: string;
+  license: string; url: string; notes: string; passages: Passage[];
+}
+
+export interface Graph { nodes: Entity[]; links: Claim[]; sources: Source[] }
+
+export type DisplayStatus = "verified" | "linked" | "inferred" | "review" | "disputed";

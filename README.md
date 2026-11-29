@@ -1,0 +1,98 @@
+# Himachali Atlas
+
+**The Himalayan Historical Atlas.** Every connection tells a story. Every story has a source.
+
+An evidence-backed knowledge graph of the history of Himachal Pradesh, with a web atlas on top and an MCP
+server so AI agents can query it and cite their sources. Every relationship in the graph carries the source,
+page, passage and the exact words it rests on. Nothing is published as fact unless the source states it.
+
+This is an MVP. The sample data is deliberately small and fully sourced.
+
+```
+data/            sources (verbatim passages), master entity list, extracted claims
+histgraph/       Python engine: ontology, extraction, verification gates, graph store, MCP server, CLI
+web/             React + TypeScript atlas (home, graph, profiles, timeline, ledger, archive, Historian)
+tests/           pytest suite for the pipeline and the MCP server
+```
+
+## Quick start
+
+```bash
+pip install -e ".[dev]"            # add ",llm" for the Claude extractor
+histgraph build --fresh            # extract -> verify -> load; writes build/ and web/public/graph.json
+pytest -q
+
+cd web && npm install && npm run dev   # open http://localhost:5173
+```
+
+## How a claim gets in: the receipt pipeline
+
+1. **Extract.** A historian (`data/claims/*.yaml`) or Claude (`histgraph build --llm`) proposes a relationship
+   from a passage, with a verbatim quote, a confidence score, and `kind: Fact` or `kind: Inferred`.
+2. **Verify.** `histgraph/verify.py` runs six gates and logs each result on the claim:
+
+| Gate | Checks | On failure |
+| --- | --- | --- |
+| schema | predicate exists and fits both entity types | rejected |
+| citation | passage exists; quote is verbatim in it | rejected |
+| entity | both entities are in the master list (`data/entities.yaml`) | review_needed, or rejected if the source never names it |
+| grounding | both entities are named in the cited source | review_needed |
+| kind | Inferred links need a rationale and human sign-off | review_needed |
+| confidence | at least 0.75 (`--threshold`) | review_needed |
+
+3. **Review.** `histgraph review list`, then `histgraph review approve <id> --note "..."` or `reject`.
+   Approving an Inferred link publishes it but it stays Inferred.
+
+The sample run gives 17 published claims, 5 held for review, and 3 rejected test claims that prove the gates work
+(a misquote, a schema violation, and an invented ruler).
+
+## Data sources in this MVP
+
+Three public-domain entries from the *Encyclopædia Britannica*, 11th edition (1911): "Kangra" (vol. 15, pp. 652-653),
+"Mandi" (vol. 17, p. 564) and "Chamba" (vol. 5, p. 813), transcribed from Wikisource. Those entries cite the
+*Kangra District Gazetteer* (1906) and the *Mandi State Gazetteer* (1908), which are the next texts to add.
+
+To add a source, drop a JSON file in `data/sources/` (see the existing ones: one object per passage with its page),
+add any new entities to `data/entities.yaml` with the passage that attests them, and add claims.
+
+## MCP server
+
+```bash
+histgraph --db build/graph.db mcp
+```
+
+Claude Desktop / Claude Code config:
+
+```json
+{ "mcpServers": { "himachali-atlas": { "command": "histgraph", "args": ["--db", "/abs/path/build/graph.db", "mcp"] } } }
+```
+
+Tools: `search_entities`, `get_relationships`, `find_connection`, `get_source_passage`, `review_queue`, `ontology`.
+Every relationship returned includes `citation`, `quote`, `kind` and `status`, and the server instructions tell the
+agent to cite them, label inferences, and say so when the graph has no answer.
+
+## Neo4j
+
+`build/graph.cypher` is regenerated on every build. Load it with `cypher-shell -f build/graph.cypher`.
+
+## Web atlas
+
+`web/` is a static Vite + React + TypeScript app that reads `web/public/graph.json`. `npm run build` produces
+`web/dist/`, which can be hosted anywhere (GitHub Pages works; routes use the URL hash).
+
+Design system: parchment and pine-forest palette, Cormorant Garamond for headings, Inter for UI, tokens in
+`web/src/theme.css`. The graph is 2D by default with an optional 3D view. The full UI/UX blueprint lives in the
+project's design doc.
+
+## Ontology
+
+Entity types: Ruler, Dynasty, PrincelyState, Polity, Place, ArchaeologicalSite, Event, Treaty,
+CulturalReligiousFigure, BritishOfficial, Document. Relationship types (see `histgraph/ontology.py`): RULED_BY,
+SIGNED_TREATY_WITH, BATTLE_OCCURRED_AT, ANCESTOR_OF, VISITED_BY, FOUNDED_BY, PARTICIPANT_IN, LOCATED_IN, DAMAGED_BY,
+TRIBUTARY_OF, UNDER_INFLUENCE_OF, SUCCEEDED_AS_RULER_OF, MEMBER_OF_DYNASTY, HEADQUARTERS_OF, RECORDED_IN,
+CONSEQUENCE_OF.
+
+## Not built yet
+
+Map (waits for sourced coordinates), OCR ingestion of scanned gazetteers, page images, accounts, the admin review UI
+in the browser, the AI Historian endpoint, disputed-claim handling, and everything in the monetization roadmap.
