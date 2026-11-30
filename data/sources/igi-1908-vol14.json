@@ -1,0 +1,33 @@
+{
+ "id": "igi-1908-vol14",
+ "title": "The Imperial Gazetteer of India, Volume XIV: Jaisalmer to Kara",
+ "work": "The Imperial Gazetteer of India (new edition)",
+ "volume": "XIV",
+ "year": 1908,
+ "kind": "secondary",
+ "license": "Public domain (Government of India / Clarendon Press, 1908; Digital Library scan on the Internet Archive)",
+ "url": "https://archive.org/details/imperialgazettee14grea",
+ "notes": "Machine OCR of the Internet Archive scan, kept as it reads. The OCR renders the degree sign as a zero, so \"310 52'\" is 31 degrees 52 minutes, and it occasionally damages digits. Only the opening lines of the entries named below are ingested, for their stated coordinates. Entries: Jawala Mukhi, Kangra District, Kangra Tahsil, Kangra Town. The printed page numbers of Jawala Mukhi (86) and Kangra District (380) are inferred from the running headers the OCR did read (86 JAWAD and 88 JAWHAR; 378 KANDHLA and 381 KANGRA DISTRICT); the page numbers of the Kangra Tahsil (396) and Kangra Town (397) entries follow directly from the headers 396 and 397.",
+ "passages": [
+  {
+   "id": "p86",
+   "page": "86",
+   "text": "Jawala Mukhi. — -Ancient site in the Dera Gopipur tahsll of Kan- gra District, Punjab, situated in 310 52' N. and 760 20' E., on the road from Kangra town to Nadaun, at the foot of a precipitous range of hills, which forms the northern limit of the Beas valley. Population (1901), 1,021. Once a considerable and opulent town, as its ruins testify, it is now chiefly famous for the temple of the goddess Jawala Mukhi, ' she of the flaming mouth,' which lies in the Beas valley and is built over some natural jets of combustible gas, believed to be a manifestation of the goddess Devi."
+  },
+  {
+   "id": "p380",
+   "page": "380",
+   "text": "Kangra District.— North-easternmost District of the Jullundur Division, Punjab, lying between 310 21' and 320 59' N. and 750 37' and 780 42' E., with an estimated area of 9,978 square miles. It is bounded on the north-west by Chamba State ; on the north by Kash mir territory ; on the east by Tibet ; on the south-east by Bashahr State ;"
+  },
+  {
+   "id": "p396",
+   "page": "396",
+   "text": "Kangra Tahsil. Tahsil of Kangra District, Punjab, lying between 310 54' and 320 23' N. and 760 8' and 760 41' E., with an area of 429 square miles. The tahsil lies entirely in the hills, between the Dhaola Dhar, which separates it from Chamba on the north, and the"
+  },
+  {
+   "id": "p397",
+   "page": "397",
+   "text": "Kangra Town {Nagarkot^ or Kot Kangra). Town in Kangra District, Punjab, formerly the head-quarters of the District and still the head-quarters of the Kangra tahsil, situated in 300 5' N. and 760 16' E. Population (1901), 4,746. Lying on the northern slope of the low ranges which run through the centre of the District, it faces Dharmsala and commands a fine view of the Kangra valley."
+  }
+ ]
+}

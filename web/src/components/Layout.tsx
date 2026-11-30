@@ -4,6 +4,7 @@ import SearchBox from "./SearchBox";
 
 const NAV = [
   { to: "/explore", label: "Explore", icon: "M12 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4Zm-7 12a2 2 0 1 1 0 4 2 2 0 0 1 0-4Zm14 0a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM11 7l-5 8m7-8 5 8M7 17h10" },
+  { to: "/map", label: "Map", icon: "M9 4 3 6v14l6-2 6 2 6-2V4l-6 2zm0 0v14m6-12v14" },
   { to: "/timeline", label: "Timeline", icon: "M3 12h18M6 8v8m6-6v4m6-6v8" },
   { to: "/ledger", label: "Ledger", icon: "M6 3h9l3 3v15H6zM9 9h6m-6 4h6m-6 4h4" },
   { to: "/archive", label: "Archive", icon: "M4 5h16v4H4zm1 4h14v10H5zm5 4h4" },

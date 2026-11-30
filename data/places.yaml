@@ -1,0 +1,67 @@
+# Map points and boxes. Every entry cites a gazetteer passage and quotes the
+# coordinates verbatim as the scan reads them (the OCR renders the degree sign as
+# a zero: "310 52'" is 31 degrees 52 minutes). The numbers declared here are the
+# degrees and minutes of that quote; the build re-reads the quote and checks they
+# agree, and checks the result falls inside Himachal Pradesh. Decimals are computed.
+# Nothing here is looked up elsewhere or estimated.
+places:
+  - id: mandi-town
+    name: Mandi Town
+    entity: mandi-town
+    kind: point
+    source: igi-1908-vol17
+    passage: p158
+    quote: "situated in 31° 43' N. and 76° 58' E."
+    lat: [31, 43]
+    lon: [76, 58]
+
+  - id: jawala-mukhi
+    name: Jawala Mukhi
+    kind: point
+    source: igi-1908-vol14
+    passage: p86
+    quote: "situated in 310 52' N. and 760 20' E."
+    lat: [31, 52]
+    lon: [76, 20]
+
+  - id: kangra-town
+    name: Kangra Town
+    entity: kangra
+    kind: point
+    source: igi-1908-vol14
+    passage: p397
+    quote: "situated in 300 5' N. and 760 16' E."
+    lat: [30, 5]
+    lon: [76, 16]
+    note: >-
+      The scan reads 30 degrees 5 minutes, which is outside Himachal Pradesh and south of the
+      31 degrees 54 minutes the same gazetteer gives as the southern edge of Kangra Tahsil. The
+      OCR has probably misread the degrees. It is held until someone checks the page image.
+
+  - id: chamba-town
+    name: Chamba Town
+    kind: point
+    source: igi-1908-vol10
+    passage: p133
+    quote: "situated in 320 29' N. and 760 n' E."
+    lat: [32, 29]
+    lon: [76, null]
+    note: The longitude minutes are damaged in the scan (read as "n'"). Held until someone reads the page image.
+
+  - id: kangra-tahsil
+    name: Kangra Tahsil
+    kind: box
+    source: igi-1908-vol14
+    passage: p396
+    quote: "lying between 310 54' and 320 23' N. and 760 8' and 760 41' E."
+    lat: [[31, 54], [32, 23]]
+    lon: [[76, 8], [76, 41]]
+
+  - id: kangra-district
+    name: Kangra District
+    kind: box
+    source: igi-1908-vol14
+    passage: p380
+    quote: "lying between 310 21' and 320 59' N. and 750 37' and 780 42' E."
+    lat: [[31, 21], [32, 59]]
+    lon: [[75, 37], [78, 42]]
