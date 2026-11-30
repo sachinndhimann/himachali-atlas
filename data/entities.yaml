@@ -26,3 +26,11 @@ entities:
   - {id: marut, name: Marut, type: Ruler, aliases: [Raja Marut, Maru], evidence: eb1911-chamba#p2}
   - {id: bhuri-singh, name: Bhuri Singh, type: Ruler, aliases: [Raja Bhuri Singh], evidence: eb1911-chamba#p2}
   - {id: chamba-copper-plates, name: Chamba copper-plate inscriptions, type: Document, aliases: [Chamba copper plates], evidence: eb1911-chamba#p2}
+  # Added from the Kangra District Gazetteer (1883-4)
+  - {id: sansar-chand, name: Sansar Chand, type: Ruler, aliases: [], evidence: kangra-gazetteer-1884#p39}
+  - {id: ranjit-singh, name: Ranjit Singh, type: Ruler, aliases: [], evidence: kangra-gazetteer-1884#p40}
+  - {id: jai-singh-kanheya, name: Jai Singh Kanheya, type: Ruler, aliases: [Jai Singh, Sirdar Jai Singh Kanheya], evidence: kangra-gazetteer-1884#p39}
+  - {id: sikh-empire, name: Sikh power, type: Polity, aliases: [the Sikhs, Sikhs], evidence: kangra-gazetteer-1884#p40}
+  - {id: gurkhas, name: Gurkhas, type: Polity, aliases: [Gurkha army], evidence: kangra-gazetteer-1884#p40}
+  - {id: battle-of-kangra-1809, name: Battle of Kangra (August 1809), type: Event, aliases: [], evidence: kangra-gazetteer-1884#p40}
+  - {id: rihlu, name: Rihlu, type: Place, aliases: [taluka Rihlu], evidence: kangra-gazetteer-1884#p44}

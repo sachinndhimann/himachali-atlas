@@ -43,14 +43,19 @@ cd web && npm install && npm run dev   # open http://localhost:5173
 3. **Review.** `histgraph review list`, then `histgraph review approve <id> --note "..."` or `reject`.
    Approving an Inferred link publishes it but it stays Inferred.
 
-The sample run gives 17 published claims, 5 held for review, and 3 rejected test claims that prove the gates work
+The sample run gives 26 published claims, 7 held for review, and 3 rejected test claims that prove the gates work
 (a misquote, a schema violation, and an invented ruler).
 
 ## Data sources in this MVP
 
 Three public-domain entries from the *Encyclopædia Britannica*, 11th edition (1911): "Kangra" (vol. 15, pp. 652-653),
 "Mandi" (vol. 17, p. 564) and "Chamba" (vol. 5, p. 813), transcribed from Wikisource. Those entries cite the
-*Kangra District Gazetteer* (1906) and the *Mandi State Gazetteer* (1908), which are the next texts to add.
+*Kangra District Gazetteer* (1906) and the *Mandi State Gazetteer* (1908), which are still to be added.
+
+Excerpts from the *Gazetteer of the Kangra District, Part I: Kangra Proper* (Punjab Government, 1883-4), Chapter II, pp. 39, 40 and 44,
+taken from the Digital Library of India scan on the Internet Archive. The text is machine OCR kept as it reads, so quotes
+avoid damaged words. It covers Sansar Chand, the Sikh and Gurkha fight over Kangra in 1809, and Rihlu. Claims are in
+`data/claims/kangra-gazetteer.yaml`.
 
 To add a source, drop a JSON file in `data/sources/` (see the existing ones: one object per passage with its page),
 add any new entities to `data/entities.yaml` with the passage that attests them, and add claims.

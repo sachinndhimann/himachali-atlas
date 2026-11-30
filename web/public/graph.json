@@ -12,6 +12,14 @@
    "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1"
   },
   {
+   "id": "battle-of-kangra-1809",
+   "name": "Battle of Kangra (August 1809)",
+   "type": "Event",
+   "aliases": [],
+   "evidence": "kangra-gazetteer-1884#p40",
+   "evidence_citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 40, passage p40"
+  },
+  {
    "id": "bhuri-singh",
    "name": "Bhuri Singh",
    "type": "Ruler",
@@ -103,6 +111,27 @@
    ],
    "evidence": "eb1911-mandi#p1",
    "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 17 (1911), “Mandi”, p. 564, passage p1"
+  },
+  {
+   "id": "gurkhas",
+   "name": "Gurkhas",
+   "type": "Polity",
+   "aliases": [
+    "Gurkha army"
+   ],
+   "evidence": "kangra-gazetteer-1884#p40",
+   "evidence_citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 40, passage p40"
+  },
+  {
+   "id": "jai-singh-kanheya",
+   "name": "Jai Singh Kanheya",
+   "type": "Ruler",
+   "aliases": [
+    "Jai Singh",
+    "Sirdar Jai Singh Kanheya"
+   ],
+   "evidence": "kangra-gazetteer-1884#p39",
+   "evidence_citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 39, passage p39"
   },
   {
    "id": "kangra",
@@ -225,6 +254,43 @@
    "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1"
   },
   {
+   "id": "ranjit-singh",
+   "name": "Ranjit Singh",
+   "type": "Ruler",
+   "aliases": [],
+   "evidence": "kangra-gazetteer-1884#p40",
+   "evidence_citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 40, passage p40"
+  },
+  {
+   "id": "rihlu",
+   "name": "Rihlu",
+   "type": "Place",
+   "aliases": [
+    "taluka Rihlu"
+   ],
+   "evidence": "kangra-gazetteer-1884#p44",
+   "evidence_citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 44, passage p44"
+  },
+  {
+   "id": "sansar-chand",
+   "name": "Sansar Chand",
+   "type": "Ruler",
+   "aliases": [],
+   "evidence": "kangra-gazetteer-1884#p39",
+   "evidence_citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 39, passage p39"
+  },
+  {
+   "id": "sikh-empire",
+   "name": "Sikh power",
+   "type": "Polity",
+   "aliases": [
+    "the Sikhs",
+    "Sikhs"
+   ],
+   "evidence": "kangra-gazetteer-1884#p40",
+   "evidence_citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 40, passage p40"
+  },
+  {
    "id": "sikh-wars",
    "name": "Sikh wars",
    "type": "Event",
@@ -236,6 +302,34 @@
   }
  ],
  "sources": [
+  {
+   "id": "kangra-gazetteer-1884",
+   "title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "kind": "secondary",
+   "license": "Public domain (Punjab Government publication, 1884; marked public domain by the Digital Library of India)",
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "notes": "Chapter II, History. Text is the machine OCR of the Digital Library of India scan, kept as it reads, including OCR errors (for example 'Edja' for 'Raja'). Only excerpts from printed pages 39, 40 and 44 are ingested. Quotes must match the OCR text.",
+   "passages": [
+    {
+     "id": "p39",
+     "page": "39",
+     "text": "Saif Ali Khan died in 1774 *,and Sansar Chand, who was at this time Edja of. Kangra, immediately laid siege to the fort, but was unable to reduce it* He then invited Sirdar Jai Singh Kanheya, the Sikh chieftain who then ruled the Bari Doafa between Batata and l . the hills, and who had already reduced the hill states west of Kangra to the position of tributaries! to assist him, and the latter sent a considerable force under Gurbakhsh Singh to take part in the attack. With characteristic Sikh adroitness Gurbalrfish Singh procured the surrender of the fortress to himself for his master, not to Sansar Chand. Jai Singh held Kangra until 1784-5, when having been defeated near Batila by Mahan Singh, Sukarchakia, aided among others by Sansar Chand, he withdrew from the hills, leaving Kangra in the hands of its legitimate prince, to whom it was thus restored about two centuries after its occupation by Akbar. Sansar Chand, a man of considerable ambition and no small ability, was now in a position for which he had long been striving. The acquisition of this celebrated stronghold completed the integrity of his ancient dominions ; and the prestige which attached to the possession of the fort from its reputed strength and its long association with imperial power, favoured his schemes of aggrandisement. He arrogated to himself the paramount authority in these hills, and re- vived the local tradition which placed Kingra at the head of the eleven Jalandhar principalities."
+    },
+    {
+     "id": "p40",
+     "page": "40",
+     "text": "The Gurkhas gladly responded to the call, and crossed the Satlaj. The first action was fought at Mahal Mori in May 1806. The Kato- ches were signally defeated and fled in confusion to Tfra, where there were fortified palaces belonging to the Raja. But the Gurkhas pressed on for Kot Kangra, keeping up their communication with Bilaspur on the Satlaj. For three years this state of anarchy continued in the fertile valleys of Kangra : not a blade of cultivation was to be seen : grass grew up in the towns, and tigresses whelped in the streets of Nadaun. At last, rendered desperate by his circum- stances, the Katoch chief invoked the succour of Ranjit Singh. The Sikhs entered Kangra and gave battle to the Gurkhas in August 1809. The Gurkha army, exposed to the malaria of the valley, had suffered severely from sickness. At last fortune declared in favour of the Sikhs, and the Gurkhas were obliged to abandon their conquests on this side of the Satlaj. With this battle the indepen- dence of Sansar Chand ceased for ever. Ranjit Singh was not the man to confer so large a favour for nothing. The hill Raja and his Sikh Ally started for Jawala Mukhi, and there in the holy temple Ranjit Singh executed an agreement, stamped with his own hand dyed in saffron. He reserved to himself the fort of Kangra, and the sixty-six villages from the valley allotted by ancient usage for the maintenance of the garrison ; but in other respects guaranteed to Sansar Ohand all his hereditary dominions, and all his conquests free from any condition of service."
+    },
+    {
+     "id": "p44",
+     "page": "44",
+     "text": "But there was one part of the territory which equalled in richness the most eligible districts in the hills. This was taluka Rihlu, an open and accessible plateau stretching far into the valley of Kan- gra, of which indeed it formed a natural portion. The possession of this tract had always been a bone of contention. The Mughals ap- propriated it as an Imperial appanage, and on the decline of their power, the Chainba chief re-asserted his hereditary claim. When Sansar Chand rose to eminence he attempted to seize it, but Raja Rai Singh of Chamba advanced in person to the defence, and lost bis life in the battle-field of Nerd, a frontier village. Sansar Chand succeeded only in retaining a few of the border villages, but Ranjlt Singh, after the cession of the fort of Kangra, annexed the whole taluka; and from the Sikhs it has descended to us and forms a part of the district of Kangra proper. Chamba keeps tbe rest of her territory, subject to a yearly tribute."
+    }
+   ]
+  },
   {
    "id": "eb1911-chamba",
    "title": "Chamba",
@@ -358,8 +452,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "813",
    "source_title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -423,8 +517,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "813",
    "source_title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -488,8 +582,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "813",
    "source_title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -553,8 +647,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "813",
    "source_title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -618,8 +712,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "813",
    "source_title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -683,8 +777,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "813",
    "source_title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -748,8 +842,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "813",
    "source_title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -813,8 +907,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "813",
    "source_title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -878,8 +972,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "813",
    "source_title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -943,8 +1037,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1008,8 +1102,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1073,8 +1167,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1138,8 +1232,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1203,8 +1297,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1268,8 +1362,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1333,8 +1427,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1398,8 +1492,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1463,8 +1557,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1528,8 +1622,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1593,8 +1687,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "564",
    "source_title": "Mandi",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1658,8 +1752,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "564",
    "source_title": "Mandi",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1723,8 +1817,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-29T18:36:52+00:00",
-   "updated_at": "2026-11-29T18:36:52+00:00",
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
    "page": "564",
    "source_title": "Mandi",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1736,6 +1830,721 @@
    "citation_ref": "eb1911-mandi#p2",
    "source": "mandi-town",
    "target": "mandi-state"
+  },
+  {
+   "id": 26,
+   "subject": "Sikh power",
+   "predicate": "PARTICIPANT_IN",
+   "object": "Battle of Kangra (August 1809)",
+   "subject_id": "sikh-empire",
+   "object_id": "battle-of-kangra-1809",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.9,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p40",
+   "quote": "The Sikhs entered Kangra and gave battle to the Gurkhas in August 1809.",
+   "date": "1809-08",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "PARTICIPANT_IN fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p40 (p. 40)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "sikh-empire -> battle-of-kangra-1809"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.90 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
+   "page": "40",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 40, passage p40",
+   "citation_ref": "kangra-gazetteer-1884#p40",
+   "source": "sikh-empire",
+   "target": "battle-of-kangra-1809"
+  },
+  {
+   "id": 27,
+   "subject": "Gurkhas",
+   "predicate": "PARTICIPANT_IN",
+   "object": "Battle of Kangra (August 1809)",
+   "subject_id": "gurkhas",
+   "object_id": "battle-of-kangra-1809",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.9,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p40",
+   "quote": "The Sikhs entered Kangra and gave battle to the Gurkhas in August 1809.",
+   "date": "1809-08",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "PARTICIPANT_IN fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p40 (p. 40)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "gurkhas -> battle-of-kangra-1809"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.90 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
+   "page": "40",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 40, passage p40",
+   "citation_ref": "kangra-gazetteer-1884#p40",
+   "source": "gurkhas",
+   "target": "battle-of-kangra-1809"
+  },
+  {
+   "id": 28,
+   "subject": "Battle of Kangra (August 1809)",
+   "predicate": "BATTLE_OCCURRED_AT",
+   "object": "Kangra",
+   "subject_id": "battle-of-kangra-1809",
+   "object_id": "kangra",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.85,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p40",
+   "quote": "The Sikhs entered Kangra and gave battle to the Gurkhas in August 1809.",
+   "date": "1809-08",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "BATTLE_OCCURRED_AT fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p40 (p. 40)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "battle-of-kangra-1809 -> kangra"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.85 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
+   "page": "40",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 40, passage p40",
+   "citation_ref": "kangra-gazetteer-1884#p40",
+   "source": "battle-of-kangra-1809",
+   "target": "kangra"
+  },
+  {
+   "id": 29,
+   "subject": "Ranjit Singh",
+   "predicate": "SIGNED_TREATY_WITH",
+   "object": "Sansar Chand",
+   "subject_id": "ranjit-singh",
+   "object_id": "sansar-chand",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.85,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p40",
+   "quote": "Ranjit Singh executed an agreement, stamped with his own hand dyed in saffron.",
+   "date": "1809",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "SIGNED_TREATY_WITH fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p40 (p. 40)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "ranjit-singh -> sansar-chand"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.85 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
+   "page": "40",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 40, passage p40",
+   "citation_ref": "kangra-gazetteer-1884#p40",
+   "source": "ranjit-singh",
+   "target": "sansar-chand"
+  },
+  {
+   "id": 30,
+   "subject": "Kangra Fort",
+   "predicate": "RULED_BY",
+   "object": "Ranjit Singh",
+   "subject_id": "kangra-fort",
+   "object_id": "ranjit-singh",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.85,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p40",
+   "quote": "He reserved to himself the fort of Kangra",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "RULED_BY fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p40 (p. 40)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "kangra-fort -> ranjit-singh"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.85 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
+   "page": "40",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 40, passage p40",
+   "citation_ref": "kangra-gazetteer-1884#p40",
+   "source": "kangra-fort",
+   "target": "ranjit-singh"
+  },
+  {
+   "id": 31,
+   "subject": "Kangra",
+   "predicate": "RULED_BY",
+   "object": "Jai Singh Kanheya",
+   "subject_id": "kangra",
+   "object_id": "jai-singh-kanheya",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.85,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p39",
+   "quote": "Jai Singh held Kangra until 1784-5",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "RULED_BY fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p39 (p. 39)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "kangra -> jai-singh-kanheya"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.85 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
+   "page": "39",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 39, passage p39",
+   "citation_ref": "kangra-gazetteer-1884#p39",
+   "source": "kangra",
+   "target": "jai-singh-kanheya"
+  },
+  {
+   "id": 32,
+   "subject": "Kangra Fort",
+   "predicate": "RULED_BY",
+   "object": "Sansar Chand",
+   "subject_id": "kangra-fort",
+   "object_id": "sansar-chand",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.8,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p39",
+   "quote": "The acquisition of this celebrated stronghold completed the integrity of his ancient dominions",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "RULED_BY fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p39 (p. 39)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "kangra-fort -> sansar-chand"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.80 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
+   "page": "39",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 39, passage p39",
+   "citation_ref": "kangra-gazetteer-1884#p39",
+   "source": "kangra-fort",
+   "target": "sansar-chand"
+  },
+  {
+   "id": 33,
+   "subject": "Rihlu",
+   "predicate": "LOCATED_IN",
+   "object": "Kangra District",
+   "subject_id": "rihlu",
+   "object_id": "kangra-district",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.85,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p44",
+   "quote": "forms a part of the district of Kangra proper",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "LOCATED_IN fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p44 (p. 44)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "rihlu -> kangra-district"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.85 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
+   "page": "44",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 44, passage p44",
+   "citation_ref": "kangra-gazetteer-1884#p44",
+   "source": "rihlu",
+   "target": "kangra-district"
+  },
+  {
+   "id": 34,
+   "subject": "Rihlu",
+   "predicate": "RULED_BY",
+   "object": "Ranjit Singh",
+   "subject_id": "rihlu",
+   "object_id": "ranjit-singh",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.85,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p44",
+   "quote": "annexed the whole taluka",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "RULED_BY fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p44 (p. 44)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "rihlu -> ranjit-singh"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.85 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
+   "page": "44",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 44, passage p44",
+   "citation_ref": "kangra-gazetteer-1884#p44",
+   "source": "rihlu",
+   "target": "ranjit-singh"
+  },
+  {
+   "id": 35,
+   "subject": "Sansar Chand",
+   "predicate": "MEMBER_OF_DYNASTY",
+   "object": "Katoch dynasty",
+   "subject_id": "sansar-chand",
+   "object_id": "katoch",
+   "kind": "Inferred",
+   "status": "review_needed",
+   "confidence": 0.8,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p40",
+   "quote": "With this battle the indepen- dence of Sansar Chand ceased for ever.",
+   "date": null,
+   "rationale": "The passage calls the beleaguered chief 'the Katoch chief' and then speaks of Sansar Chand's independence, but never says outright that Sansar Chand was a Katoch.",
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "MEMBER_OF_DYNASTY fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p40 (p. 40)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "sansar-chand -> katoch"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": false,
+     "detail": "Inferred link: needs human sign-off"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.80 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
+   "page": "40",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 40, passage p40",
+   "citation_ref": "kangra-gazetteer-1884#p40",
+   "source": "sansar-chand",
+   "target": "katoch"
+  },
+  {
+   "id": 36,
+   "subject": "Chamba State",
+   "predicate": "TRIBUTARY_OF",
+   "object": "Sikh power",
+   "subject_id": "chamba-state",
+   "object_id": "sikh-empire",
+   "kind": "Inferred",
+   "status": "review_needed",
+   "confidence": 0.7,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p44",
+   "quote": "Chamba keeps tbe rest of her territory, subject to a yearly tribute.",
+   "date": null,
+   "rationale": "The sentence follows Ranjit Singh's annexation of Rihlu, but does not name who receives the tribute.",
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "TRIBUTARY_OF fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p44 (p. 44)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "chamba-state -> sikh-empire"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": false,
+     "detail": "Inferred link: needs human sign-off"
+    },
+    {
+     "gate": "confidence",
+     "ok": false,
+     "detail": "0.70 < 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T03:08:03+00:00",
+   "updated_at": "2026-11-30T03:08:03+00:00",
+   "page": "44",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 44, passage p44",
+   "citation_ref": "kangra-gazetteer-1884#p44",
+   "source": "chamba-state",
+   "target": "sikh-empire"
   }
  ]
 }

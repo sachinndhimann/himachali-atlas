@@ -1,0 +1,28 @@
+# Claims from the Kangra District Gazetteer (1883-4), Chapter II, History.
+# Quotes are matched against the OCR text, so they avoid OCR damage.
+extractor: manual-curation
+claims:
+  - {subject: Sikh power, predicate: PARTICIPANT_IN, object: Battle of Kangra (August 1809), kind: Fact, confidence: 0.9,
+     citation: kangra-gazetteer-1884#p40, quote: "The Sikhs entered Kangra and gave battle to the Gurkhas in August 1809.", date: "1809-08"}
+  - {subject: Gurkhas, predicate: PARTICIPANT_IN, object: Battle of Kangra (August 1809), kind: Fact, confidence: 0.9,
+     citation: kangra-gazetteer-1884#p40, quote: "The Sikhs entered Kangra and gave battle to the Gurkhas in August 1809.", date: "1809-08"}
+  - {subject: Battle of Kangra (August 1809), predicate: BATTLE_OCCURRED_AT, object: Kangra, kind: Fact, confidence: 0.85,
+     citation: kangra-gazetteer-1884#p40, quote: "The Sikhs entered Kangra and gave battle to the Gurkhas in August 1809.", date: "1809-08"}
+  - {subject: Ranjit Singh, predicate: SIGNED_TREATY_WITH, object: Sansar Chand, kind: Fact, confidence: 0.85,
+     citation: kangra-gazetteer-1884#p40, quote: "Ranjit Singh executed an agreement, stamped with his own hand dyed in saffron.", date: "1809"}
+  - {subject: Kangra Fort, predicate: RULED_BY, object: Ranjit Singh, kind: Fact, confidence: 0.85,
+     citation: kangra-gazetteer-1884#p40, quote: "He reserved to himself the fort of Kangra"}
+  - {subject: Kangra, predicate: RULED_BY, object: Jai Singh Kanheya, kind: Fact, confidence: 0.85,
+     citation: kangra-gazetteer-1884#p39, quote: "Jai Singh held Kangra until 1784-5"}
+  - {subject: Kangra Fort, predicate: RULED_BY, object: Sansar Chand, kind: Fact, confidence: 0.8,
+     citation: kangra-gazetteer-1884#p39, quote: "The acquisition of this celebrated stronghold completed the integrity of his ancient dominions"}
+  - {subject: Rihlu, predicate: LOCATED_IN, object: Kangra District, kind: Fact, confidence: 0.85,
+     citation: kangra-gazetteer-1884#p44, quote: "forms a part of the district of Kangra proper"}
+  - {subject: Rihlu, predicate: RULED_BY, object: Ranjit Singh, kind: Fact, confidence: 0.85,
+     citation: kangra-gazetteer-1884#p44, quote: "annexed the whole taluka"}
+  - {subject: Sansar Chand, predicate: MEMBER_OF_DYNASTY, object: Katoch dynasty, kind: Inferred, confidence: 0.8,
+     citation: kangra-gazetteer-1884#p40, quote: "With this battle the indepen- dence of Sansar Chand ceased for ever.",
+     rationale: "The passage calls the beleaguered chief 'the Katoch chief' and then speaks of Sansar Chand's independence, but never says outright that Sansar Chand was a Katoch."}
+  - {subject: Chamba State, predicate: TRIBUTARY_OF, object: Sikh power, kind: Inferred, confidence: 0.7,
+     citation: kangra-gazetteer-1884#p44, quote: "Chamba keeps tbe rest of her territory, subject to a yearly tribute.",
+     rationale: "The sentence follows Ranjit Singh's annexation of Rihlu, but does not name who receives the tribute."}
