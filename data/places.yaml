@@ -83,3 +83,33 @@ places:
     quote: "lying between 31° 58' and 32° 24' N. and 75° 37' and 76° 9' E."
     lat: [[31, 58], [32, 24]]
     lon: [[75, 37], [76, 9]]
+
+  - id: simla-town
+    name: Simla Town
+    entity: simla
+    kind: point
+    source: igi-1908-vol22
+    passage: p382
+    quote: "in 31° 6' N. and 77° 10' E."
+    lat: [31, 6]
+    lon: [77, 10]
+
+  - id: simla-district
+    name: Simla District
+    entity: simla-district
+    kind: box
+    source: igi-1908-vol22
+    passage: p376
+    quote: "between 30° 58' and 31° 22' N. and 77° 7' and 77° 43' E."
+    lat: [[30, 58], [31, 22]]
+    lon: [[77, 7], [77, 43]]
+
+  - id: sangri
+    name: Sangri State
+    entity: sangri
+    kind: box
+    source: igi-1908-vol22
+    passage: p55
+    quote: "lying between 31° 16' and 31° 22' N. and 77° 22' and 77° 28' E."
+    lat: [[31, 16], [31, 22]]
+    lon: [[77, 22], [77, 28]]

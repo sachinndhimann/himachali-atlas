@@ -1,0 +1,33 @@
+{
+ "id": "igi-1908-vol22",
+ "title": "The Imperial Gazetteer of India, Volume XXII: Samalkot to Sikkim",
+ "work": "The Imperial Gazetteer of India (new edition)",
+ "volume": "XXII",
+ "year": 1908,
+ "kind": "secondary",
+ "license": "Public domain (Government of India / Clarendon Press, 1908; Cornell/Internet Archive scan)",
+ "url": "https://archive.org/details/imperialgazettee22grea",
+ "notes": "Machine OCR of the Internet Archive scan, kept as it reads. Only the opening lines of Simla District, Simla Town and Sangri, and the history paragraph of Simla Town, are ingested. Printed page numbers are the archive leaf index minus 12: the header 'SIMLA TOWN 383' on page 383 was read directly, and pages 376 (Simla District), 382 (Simla Town) and 55 (Sangri) are inferred from that fixed offset, because their headers were not read.",
+ "passages": [
+  {
+   "id": "p55",
+   "page": "55",
+   "text": "Sangri.— One of the Simla Hill States, Punjab, lying between 31° 16' and 31° 22' N. and 77° 22' and 77° 28' E., on the south bank of the Sutlej, with an area of 16 square miles."
+  },
+  {
+   "id": "p376",
+   "page": "376",
+   "text": "Simla District {Sham la). — District in the Delhi Division of the Punjab, consisting of nine small tracts lying among the Simla Hill States, between 30° 58' and 31° 22' N. and 77° 7' and 77° 43' E., with a total area of tot square miles."
+  },
+  {
+   "id": "p382",
+   "page": "382",
+   "text": "Simla Town. — Head-quarters of Simla District, Punjab, and summer capital of the Government of India, situated on a transverse spur of the Central Himalayan system, in 31° 6' N. and 77° 10' E., at a mean elevation above sea-level of 7,084 feet."
+  },
+  {
+   "id": "p383",
+   "page": "383",
+   "text": "A tract of land, including part of the hill now crowned by the station, was retained by the British Government at the close of the Gurkha War in 1816. Lieutenant Ross, Assistant Political Agent for the Hill States, erected the first residence, a thatched wooden cottage, in 1819. Three years afterwards, his successor. Lieutenant Kennedy, built a permanent house. Officers from Ambala and neighbouring stations followed the example, and in 1826 the new settlement had acquired a name. A year later, Lord Amherst, the Governor-General, after completing his progress through the North-West on the conclusion of the successful Bharatpur campaign, spent the summer at Simla. From that date the sanitarium rose rapidly into favour with the European population of Northern India."
+  }
+ ]
+}

@@ -122,7 +122,7 @@ def main(argv: list[str] | None = None) -> int:
 
     b = sub.add_parser("build", help="extract, verify and load claims into the graph")
     b.add_argument("--data", default="data")
-    b.add_argument("--claims", nargs="*", default=["data/claims/curated.yaml", "data/claims/kangra-gazetteer.yaml", "data/claims/mandi-gazetteer.yaml"])
+    b.add_argument("--claims", nargs="*", default=["data/claims/curated.yaml", "data/claims/kangra-gazetteer.yaml", "data/claims/mandi-gazetteer.yaml", "data/claims/simla-gazetteer.yaml"])
     b.add_argument("--llm", action="store_true", help="also extract with Claude (needs ANTHROPIC_API_KEY)")
     b.add_argument("--model", default="claude-opus-5-5")
     b.add_argument("--threshold", type=float, default=0.75)

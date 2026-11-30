@@ -1,0 +1,38 @@
+# Claims from the Simla District Gazetteer (1904), Chapter I B, History, and the
+# Imperial Gazetteer of India vol. XXII (Simla entries).
+extractor: manual-curation
+claims:
+  - {subject: British India, predicate: PARTICIPANT_IN, object: Gurkha War (1814-16), kind: Fact, confidence: 0.9,
+     citation: simla-gazetteer-1904#p10, quote: "in the war between the British Government and Nepal", date: "1814"}
+  - {subject: Gurkhas, predicate: PARTICIPANT_IN, object: Gurkha War (1814-16), kind: Fact, confidence: 0.9,
+     citation: simla-gazetteer-1904#p10, quote: "expel the Gurkhas from the hill territories they had conquered", date: "1814"}
+  - {subject: David Ochterlony, predicate: PARTICIPANT_IN, object: Gurkha War (1814-16), kind: Fact, confidence: 0.85,
+     citation: simla-gazetteer-1904#p11, quote: "a single division under Major General Sir David Ochterlony"}
+  - {subject: Patiala, predicate: PARTICIPANT_IN, object: Transfer of Baghat and Keonthal territory to Patiala, kind: Fact, confidence: 0.85,
+     citation: simla-gazetteer-1904#p11, quote: "Three-fourths, therefore, of the Baghat and a portion of the Keonthal territories were taken from them and transferred partly to Sirmir, but for the most part to Patidla"}
+  - {subject: Baghat, predicate: PARTICIPANT_IN, object: Transfer of Baghat and Keonthal territory to Patiala, kind: Fact, confidence: 0.85,
+     citation: simla-gazetteer-1904#p11, quote: "Three-fourths, therefore, of the Baghat and a portion of the Keonthal territories were taken from them"}
+  - {subject: Keonthal, predicate: PARTICIPANT_IN, object: Transfer of Baghat and Keonthal territory to Patiala, kind: Fact, confidence: 0.85,
+     citation: simla-gazetteer-1904#p11, quote: "a portion of the Keonthal territories were taken from them"}
+  - {subject: Kotgarh, predicate: RULED_BY, object: Gurkhas, kind: Fact, confidence: 0.85,
+     citation: simla-gazetteer-1904#p12, quote: "until the invasion by the Gurkhas, who seized the puryana and established them- selves therein"}
+  - {subject: Kotgarh, predicate: RULED_BY, object: British India, kind: Fact, confidence: 0.85,
+     citation: simla-gazetteer-1904#p13, quote: "Kotgurt was then formall taken possession of by our Government"}
+  - {subject: Kot Khai, predicate: TRIBUTARY_OF, object: Gurkhas, kind: Fact, confidence: 0.8,
+     citation: simla-gazetteer-1904#p13, quote: "It was occupied by the Nipalese, who received from it a tribute annually of Rs. 6,600",
+     note: "The passage says 'Nipalese'; the Gurkhas of the surrounding war narrative are the Nepalese power."}
+  - {subject: Bhagwan Singh, predicate: SUCCEEDED_AS_RULER_OF, object: Kot Khai, kind: Fact, confidence: 0.9,
+     citation: simla-gazetteer-1904#p13, quote: "Ranjit Singh died in 1821, and was succeeded by his son, Bhagwan Singh", date: "1821"}
+  - {subject: Bhagwan Singh, predicate: PARTICIPANT_IN, object: Transfer of Kot Khai to the British (1827), kind: Fact, confidence: 0.9,
+     citation: simla-gazetteer-1904#p14, quote: "Bhagwan Singh’s voluntary abdication and transfer of his State to the British Government in September 1827", date: "1827-09"}
+  - {subject: British India, predicate: PARTICIPANT_IN, object: Transfer of Kot Khai to the British (1827), kind: Fact, confidence: 0.9,
+     citation: simla-gazetteer-1904#p14, quote: "transfer of his State to the British Government in September 1827", date: "1827-09"}
+  - {subject: Kot Khai, predicate: RULED_BY, object: British India, kind: Fact, confidence: 0.9,
+     citation: simla-gazetteer-1904#p14, quote: "Kot Khai incorporated with British territory in January 1828", date: "1828-01"}
+  - {subject: Sabathu, predicate: RULED_BY, object: British India, kind: Fact, confidence: 0.85,
+     citation: simla-gazetteer-1904#p15, quote: "The Sabathii hill was retained as a military fort by the British Government at the close of the Gurkha war"}
+  - {subject: Simla, predicate: HEADQUARTERS_OF, object: Simla District, kind: Fact, confidence: 0.95,
+     citation: igi-1908-vol22#p382, quote: "Head-quarters of Simla District, Punjab, and summer capital of the Government of India"}
+  - {subject: Simla, predicate: VISITED_BY, object: Lord Amherst, kind: Fact, confidence: 0.85,
+     citation: igi-1908-vol22#p383, quote: "Lord Amherst, the Governor-General, after completing his progress through the North-West on the conclusion of the successful Bharatpur campaign, spent the summer at Simla", date: "1827",
+     note: "The passage says 'A year later' than 1826; the year 1827 is that arithmetic, not a printed date."}
