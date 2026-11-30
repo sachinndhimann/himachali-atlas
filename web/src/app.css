@@ -268,3 +268,15 @@ main { flex: 1; }
   .answer { padding: var(--s4); }
   .receipt-links { margin-left: 0; }
 }
+
+/* Review queue */
+.review-bar { display: flex; align-items: end; gap: var(--s4); flex-wrap: wrap; padding: var(--s3) var(--s4); margin: var(--s4) 0 var(--s2); }
+.review-bar label { display: grid; gap: 4px; font-size: 13px; font-weight: 600; flex: 1 1 220px; }
+.review-bar input, .review-actions input { padding: 10px 12px; border: 1px solid var(--rule); border-radius: var(--radius-sm); background: var(--paper); font: inherit; color: var(--ink); }
+.review-card .source-quote { margin: var(--s3) 0; }
+.review-actions { display: flex; gap: var(--s2); flex-wrap: wrap; align-items: center; }
+.review-actions input { flex: 1 1 240px; }
+.review-card.decided-approve { border-left-style: solid; border-left-color: var(--brand-2); }
+.review-card.decided-reject { border-left-style: solid; border-left-color: var(--event); }
+@media (max-width: 720px) { .review-actions .btn { flex: 1 1 40%; justify-content: center; } }
+.review-page .stack { margin-top: var(--s5, 24px); }

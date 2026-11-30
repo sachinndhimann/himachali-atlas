@@ -40,7 +40,11 @@ cd web && npm install && npm run dev   # open http://localhost:5173
 | kind | Inferred links need a rationale and human sign-off | review_needed |
 | confidence | at least 0.75 (`--threshold`) | review_needed |
 
-3. **Review.** `histgraph review list`, then `histgraph review approve <id> --note "..."` or `reject`.
+3. **Review.** In the atlas, open `/#/review`: each held claim shows the passage with the quote highlighted, the gate that
+   held it and the rationale. Choose approve or reject, then download `decisions.json` and run
+   `histgraph review apply decisions.json`. Or use the terminal: `histgraph review list`, then
+   `histgraph review approve <id> --note "..."` or `reject`. Decisions are saved in `data/reviews.yaml` against a stable
+   claim key and re-applied on every build; a claim that fails a hard gate can never be approved this way.
    Approving an Inferred link publishes it but it stays Inferred.
 
 The sample run gives 56 published claims, 11 held for review, and 3 rejected test claims that prove the gates work

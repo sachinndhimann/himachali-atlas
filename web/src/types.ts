@@ -17,6 +17,8 @@ export interface Entity {
 
 export interface Claim {
   id: number;
+  /** Stable across rebuilds; what a review decision is saved against. */
+  key: string;
   subject: string;
   predicate: string;
   object: string;

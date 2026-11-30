@@ -13,6 +13,7 @@ from collections import deque
 from datetime import datetime, timezone
 from pathlib import Path
 
+from .keys import claim_key
 from .models import Claim, Entity, Source
 from .ontology import Status
 
@@ -242,4 +243,5 @@ class GraphStore:
         d["citation"] = self._format_cite(d["work"], d["volume"], d["year"], d["source_title"],
                                           d["page"], d["passage_id"]) if d.get("work") else None
         d["citation_ref"] = f"{d['source_id']}#{d['passage_id']}"
+        d["key"] = claim_key(d)
         return d
