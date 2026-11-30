@@ -92,6 +92,12 @@ Design system: parchment and pine-forest palette, Cormorant Garamond for heading
 `web/src/theme.css`. The graph is 2D by default with an optional 3D view. The full UI/UX blueprint lives in the
 project's design doc.
 
+## Deploying on Vercel
+
+`vercel.json` deploys the atlas as one Vercel project with a single public service, `web` (the Vite app in `web/`), served at `/`.
+The Python engine is a build-time and command-line tool (`histgraph build` writes `web/public/graph.json`, which is committed), and the MCP
+server talks over stdio, so neither runs as a Vercel service. Nothing calls another service, so there are no bindings.
+
 ## Ontology
 
 Entity types: Ruler, Dynasty, PrincelyState, Polity, Place, ArchaeologicalSite, Event, Treaty,
