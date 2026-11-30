@@ -47,7 +47,7 @@ cd web && npm install && npm run dev   # open http://localhost:5173
    claim key and re-applied on every build; a claim that fails a hard gate can never be approved this way.
    Approving an Inferred link publishes it but it stays Inferred.
 
-The sample run gives 56 published claims, 11 held for review, and 3 rejected test claims that prove the gates work
+The sample run gives 70 published claims, 14 held for review, and 3 rejected test claims that prove the gates work
 (a misquote, a schema violation, and an invented ruler).
 
 ## Data sources in this MVP

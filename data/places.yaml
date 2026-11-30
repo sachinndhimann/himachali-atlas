@@ -65,3 +65,21 @@ places:
     quote: "lying between 310 21' and 320 59' N. and 750 37' and 780 42' E."
     lat: [[31, 21], [32, 59]]
     lon: [[75, 37], [78, 42]]
+
+  - id: nurpur-town
+    name: Nurpur Town
+    kind: point
+    source: igi-1908-vol19
+    passage: p232
+    quote: "situated in 32° 18' N. and 75° 55' E."
+    lat: [32, 18]
+    lon: [75, 55]
+
+  - id: nurpur-tahsil
+    name: Nurpur Tahsil
+    kind: box
+    source: igi-1908-vol19
+    passage: p232
+    quote: "lying between 31° 58' and 32° 24' N. and 75° 37' and 76° 9' E."
+    lat: [[31, 58], [32, 24]]
+    lon: [[75, 37], [76, 9]]

@@ -39,7 +39,7 @@ entities:
   - {id: dharm-chand, name: Dharm Chand, type: Ruler, aliases: [], evidence: kangra-gazetteer-1884#p37}
   - {id: akbar-expedition-kangra-1556, name: Akbar's expedition against Kangra (1556), type: Event, aliases: [], evidence: kangra-gazetteer-1884#p37}
   - {id: hari-chand, name: Hari Chand, type: Ruler, aliases: [], evidence: kangra-gazetteer-1884#p35}
-  - {id: haripur, name: Haripur, type: Place, aliases: [Goler], evidence: kangra-gazetteer-1884#p35}
+  - {id: haripur, name: Haripur, type: Place, aliases: [Goler, Harlpur], evidence: kangra-gazetteer-1884#p35}
   # Added from the Mandi State Gazetteer (1920)
   - {id: narayan-sen, name: Narayan Sen, type: Ruler, aliases: [], evidence: mandi-gazetteer-1920#p30}
   - {id: narayangarh-fort, name: Narayangarh fort, type: ArchaeologicalSite, aliases: [fort of Narayangarh], evidence: mandi-gazetteer-1920#p30}
@@ -62,3 +62,18 @@ entities:
   - {id: john-lawrence, name: John Lawrence, type: BritishOfficial, aliases: [Mr. John Lawrence, Lord Lawrence], evidence: mandi-gazetteer-1920#p52}
   - {id: lord-mayo, name: Lord Mayo, type: BritishOfficial, aliases: [Viceroy Lord Mayo], evidence: mandi-gazetteer-1920#p54}
   - {id: kangra-rising-1848, name: Kangra hill rising (1848-49), type: Event, aliases: [], evidence: kangra-gazetteer-1884#p44c}
+  # Added from further pages of the Kangra District Gazetteer (1883-4), pp. 38-43
+  - {id: bir-singh, name: Bir Singh of Nurpur, type: Ruler, aliases: [Bir Singh, Blr Singh], evidence: kangra-gazetteer-1884#p41}
+  - {id: nurpur, name: Nurpur State, type: PrincelyState, aliases: [Nurpur, Niirpur], evidence: kangra-gazetteer-1884#p41}
+  - {id: ghamand-chand, name: Ghamand Chand, type: Ruler, aliases: [], evidence: kangra-gazetteer-1884#p42}
+  - {id: anirudh-chand, name: Anirudh Chand, type: Ruler, aliases: [Anrud Chand], evidence: kangra-gazetteer-1884#p43}
+  - {id: ahmad-shah-durrani, name: Ahmad Shah Durrani, type: Ruler, aliases: [Ahmad Shah], evidence: kangra-gazetteer-1884#p38}
+  - {id: sikh-annexation-haripur, name: Sikh annexation of Haripur (1813-14), type: Event, aliases: [], evidence: kangra-gazetteer-1884#p41}
+  - {id: bir-singh-rising-1826, name: Bir Singh's rising against the Sikhs (1826), type: Event, aliases: [], evidence: kangra-gazetteer-1884#p41}
+  - {id: sikh-attachment-kangra, name: Sikh attachment of Kangra after Anirudh Chand's flight, type: Event, aliases: [], evidence: kangra-gazetteer-1884#p43}
+  # Added from further pages of the Mandi State Gazetteer (1920), pp. 44-48
+  - {id: ishwari-sen, name: Ishwari Sen, type: Ruler, aliases: [], evidence: mandi-gazetteer-1920#p44}
+  - {id: zalim-sen, name: Zalim Sen, type: Ruler, aliases: [Zalim Singh], evidence: mandi-gazetteer-1920#p47}
+  - {id: balbir-sen, name: Balbir Sen, type: Ruler, aliases: [], evidence: mandi-gazetteer-1920#p48}
+  - {id: mahal-mori, name: Mahal Mori, type: Place, aliases: [], evidence: mandi-gazetteer-1920#p44}
+  - {id: battle-mahal-mori, name: Battle of Mahal Mori, type: Event, aliases: [], evidence: mandi-gazetteer-1920#p44}

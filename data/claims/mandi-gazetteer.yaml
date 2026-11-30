@@ -46,3 +46,22 @@ claims:
      citation: mandi-gazetteer-1920#p52, quote: "In the autumn of 1846, he visited 'Mandi", date: "1846"}
   - {subject: Mandi State, predicate: VISITED_BY, object: Lord Mayo, kind: Fact, confidence: 0.9,
      citation: mandi-gazetteer-1920#p54, quote: "In October 1871 Lord Mayo, Viceroy of India, paid a visit to Mandi", date: "1871-10"}
+  # Pages 44-48 (third gazetteer pass)
+  - {subject: Mandi State, predicate: TRIBUTARY_OF, object: Gurkhas, kind: Fact, confidence: 0.78,
+     citation: mandi-gazetteer-1920#p44, quote: "Ishwari Sen of Mandi was liberated from his confinement and gave in his submission to the Gurkhas"}
+  - {subject: Sansar Chand, predicate: PARTICIPANT_IN, object: Battle of Mahal Mori, kind: Fact, confidence: 0.9,
+     citation: mandi-gazetteer-1920#p44, quote: "Sansar Chand was defeated at Mahal Mori, and had to retreat to Kangra, pursued by the Gurkhas"}
+  - {subject: Gurkhas, predicate: PARTICIPANT_IN, object: Battle of Mahal Mori, kind: Fact, confidence: 0.85,
+     citation: mandi-gazetteer-1920#p44, quote: "Sansar Chand was defeated at Mahal Mori, and had to retreat to Kangra, pursued by the Gurkhas"}
+  - {subject: Battle of Mahal Mori, predicate: BATTLE_OCCURRED_AT, object: Mahal Mori, kind: Fact, confidence: 0.9,
+     citation: mandi-gazetteer-1920#p44, quote: "Sansar Chand was defeated at Mahal Mori"}
+  - {subject: Ranjit Singh, predicate: SIGNED_TREATY_WITH, object: Sansar Chand, kind: Fact, confidence: 0.8,
+     citation: mandi-gazetteer-1920#p44, quote: "A treaty having been concluded at Jawala Mukhi, Ranjit Singh, in May 1809, advanced into the hills with a large army", date: "1809-05",
+     rationale: "Sansar Chand is not named in the quote; the preceding sentences of the same passage say he asked Ranjit Singh for help against the Gurkhas on condition that Kangra fort be ceded."}
+  - {subject: Zalim Sen, predicate: SUCCEEDED_AS_RULER_OF, object: Mandi State, kind: Fact, confidence: 0.85,
+     citation: mandi-gazetteer-1920#p47, quote: "his brother, Zalim Sen, succeeded to the gacldi", date: "1826"}
+  - {subject: Balbir Sen, predicate: SUCCEEDED_AS_RULER_OF, object: Mandi State, kind: Fact, confidence: 0.85,
+     citation: mandi-gazetteer-1920#p48, quote: "The succession of Balbir Sen was keenly resented by the Mians", date: "1839"}
+  - {subject: Ishwari Sen, predicate: ANCESTOR_OF, object: Balbir Sen, kind: Inferred, confidence: 0.8,
+     citation: mandi-gazetteer-1920#p48, quote: "sons of Ishwari Sen by a concubine, to the exclusion of his uncle.",
+     rationale: "The page opens mid-sentence; the sentence on the previous printed page says Zalim Sen handed the administration to his nephew, one of the younger sons of Ishwari Sen by a concubine, and the succession that follows is Balbir Sen's."}

@@ -1,6 +1,16 @@
 {
  "nodes": [
   {
+   "id": "ahmad-shah-durrani",
+   "name": "Ahmad Shah Durrani",
+   "type": "Ruler",
+   "aliases": [
+    "Ahmad Shah"
+   ],
+   "evidence": "kangra-gazetteer-1884#p38",
+   "evidence_citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 38, passage p38"
+  },
+  {
    "id": "akbar",
    "name": "Akbar",
    "type": "Ruler",
@@ -19,6 +29,16 @@
    "evidence_citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 37, passage p37"
   },
   {
+   "id": "anirudh-chand",
+   "name": "Anirudh Chand",
+   "type": "Ruler",
+   "aliases": [
+    "Anrud Chand"
+   ],
+   "evidence": "kangra-gazetteer-1884#p43",
+   "evidence_citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 43, passage p43"
+  },
+  {
    "id": "bajreshri-temple",
    "name": "Temple of Devi Bajreshri",
    "type": "ArchaeologicalSite",
@@ -28,6 +48,22 @@
    ],
    "evidence": "eb1911-kangra#p1",
    "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 15 (1911), “Kangra”, p. 652, passage p1"
+  },
+  {
+   "id": "balbir-sen",
+   "name": "Balbir Sen",
+   "type": "Ruler",
+   "aliases": [],
+   "evidence": "mandi-gazetteer-1920#p48",
+   "evidence_citation": "Punjab States Gazetteers (Punjab Government), vol. XII-A (1920), “Punjab States Gazetteers, Volume XII-A: Mandi State, 1920”, p. 48, passage p48"
+  },
+  {
+   "id": "battle-mahal-mori",
+   "name": "Battle of Mahal Mori",
+   "type": "Event",
+   "aliases": [],
+   "evidence": "mandi-gazetteer-1920#p44",
+   "evidence_citation": "Punjab States Gazetteers (Punjab Government), vol. XII-A (1920), “Punjab States Gazetteers, Volume XII-A: Mandi State, 1920”, p. 44, passage p44"
   },
   {
    "id": "battle-of-kangra-1809",
@@ -56,6 +92,25 @@
    ],
    "evidence": "eb1911-chamba#p2",
    "evidence_citation": "Encyclopædia Britannica, 11th edition, vol. 5 (1911), “Chamba”, p. 813, passage p2"
+  },
+  {
+   "id": "bir-singh",
+   "name": "Bir Singh of Nurpur",
+   "type": "Ruler",
+   "aliases": [
+    "Bir Singh",
+    "Blr Singh"
+   ],
+   "evidence": "kangra-gazetteer-1884#p41",
+   "evidence_citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 41, passage p41"
+  },
+  {
+   "id": "bir-singh-rising-1826",
+   "name": "Bir Singh's rising against the Sikhs (1826)",
+   "type": "Event",
+   "aliases": [],
+   "evidence": "kangra-gazetteer-1884#p41",
+   "evidence_citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 41, passage p41"
   },
   {
    "id": "british-india",
@@ -168,6 +223,14 @@
    "evidence_citation": "Punjab States Gazetteers (Punjab Government), vol. XII-A (1920), “Punjab States Gazetteers, Volume XII-A: Mandi State, 1920”, p. 37, passage p37"
   },
   {
+   "id": "ghamand-chand",
+   "name": "Ghamand Chand",
+   "type": "Ruler",
+   "aliases": [],
+   "evidence": "kangra-gazetteer-1884#p42",
+   "evidence_citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 42, passage p42"
+  },
+  {
    "id": "gurkhas",
    "name": "Gurkhas",
    "type": "Polity",
@@ -201,10 +264,19 @@
    "name": "Haripur",
    "type": "Place",
    "aliases": [
-    "Goler"
+    "Goler",
+    "Harlpur"
    ],
    "evidence": "kangra-gazetteer-1884#p35",
    "evidence_citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 35, passage p35"
+  },
+  {
+   "id": "ishwari-sen",
+   "name": "Ishwari Sen",
+   "type": "Ruler",
+   "aliases": [],
+   "evidence": "mandi-gazetteer-1920#p44",
+   "evidence_citation": "Punjab States Gazetteers (Punjab Government), vol. XII-A (1920), “Punjab States Gazetteers, Volume XII-A: Mandi State, 1920”, p. 44, passage p44"
   },
   {
    "id": "jahangir",
@@ -327,6 +399,14 @@
    "evidence_citation": "Punjab States Gazetteers (Punjab Government), vol. XII-A (1920), “Punjab States Gazetteers, Volume XII-A: Mandi State, 1920”, p. 54, passage p54"
   },
   {
+   "id": "mahal-mori",
+   "name": "Mahal Mori",
+   "type": "Place",
+   "aliases": [],
+   "evidence": "mandi-gazetteer-1920#p44",
+   "evidence_citation": "Punjab States Gazetteers (Punjab Government), vol. XII-A (1920), “Punjab States Gazetteers, Volume XII-A: Mandi State, 1920”, p. 44, passage p44"
+  },
+  {
    "id": "mahmud-of-ghazni",
    "name": "Mahmud of Ghazni",
    "type": "Ruler",
@@ -420,6 +500,17 @@
    "evidence_citation": "Punjab States Gazetteers (Punjab Government), vol. XII-A (1920), “Punjab States Gazetteers, Volume XII-A: Mandi State, 1920”, p. 30, passage p30"
   },
   {
+   "id": "nurpur",
+   "name": "Nurpur State",
+   "type": "PrincelyState",
+   "aliases": [
+    "Nurpur",
+    "Niirpur"
+   ],
+   "evidence": "kangra-gazetteer-1884#p41",
+   "evidence_citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 41, passage p41"
+  },
+  {
    "id": "plunder-of-kangra-1360",
    "name": "Plunder of Kangra (1360)",
    "type": "Event",
@@ -501,6 +592,22 @@
    "evidence_citation": "Punjab States Gazetteers (Punjab Government), vol. XII-A (1920), “Punjab States Gazetteers, Volume XII-A: Mandi State, 1920”, p. 39, passage p39"
   },
   {
+   "id": "sikh-annexation-haripur",
+   "name": "Sikh annexation of Haripur (1813-14)",
+   "type": "Event",
+   "aliases": [],
+   "evidence": "kangra-gazetteer-1884#p41",
+   "evidence_citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 41, passage p41"
+  },
+  {
+   "id": "sikh-attachment-kangra",
+   "name": "Sikh attachment of Kangra after Anirudh Chand's flight",
+   "type": "Event",
+   "aliases": [],
+   "evidence": "kangra-gazetteer-1884#p43",
+   "evidence_citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 43, passage p43"
+  },
+  {
    "id": "sikh-empire",
    "name": "Sikh power",
    "type": "Polity",
@@ -538,6 +645,16 @@
    ],
    "evidence": "mandi-gazetteer-1920#p39",
    "evidence_citation": "Punjab States Gazetteers (Punjab Government), vol. XII-A (1920), “Punjab States Gazetteers, Volume XII-A: Mandi State, 1920”, p. 39, passage p39"
+  },
+  {
+   "id": "zalim-sen",
+   "name": "Zalim Sen",
+   "type": "Ruler",
+   "aliases": [
+    "Zalim Singh"
+   ],
+   "evidence": "mandi-gazetteer-1920#p47",
+   "evidence_citation": "Punjab States Gazetteers (Punjab Government), vol. XII-A (1920), “Punjab States Gazetteers, Volume XII-A: Mandi State, 1920”, p. 47, passage p47"
   }
  ],
  "sources": [
@@ -550,7 +667,7 @@
    "kind": "secondary",
    "license": "Public domain (Punjab Government publication, 1884; marked public domain by the Digital Library of India)",
    "url": "https://archive.org/details/in.ernet.dli.2015.281431",
-   "notes": "Chapter II, History. Text is the machine OCR of the Digital Library of India scan, kept as it reads, including OCR errors (for example 'Edja' for 'Raja'). Only excerpts from printed pages 35, 36, 37, 39, 40, 44 and 46 are ingested. Quotes must match the OCR text.",
+   "notes": "Chapter II, History. Text is the machine OCR of the Digital Library of India scan, kept as it reads, including OCR errors (for example 'Edja' for 'Raja'). Only excerpts from printed pages 35 to 44 and 46 are ingested (excerpts of pp. 38, 41, 42 and 43 added later). Marginal side-headings that the OCR interleaves with the text of pp. 41-43 are left out of those excerpts; the sentences are otherwise as the OCR reads. Quotes must match the OCR text.",
    "passages": [
     {
      "id": "p35",
@@ -568,6 +685,11 @@
      "text": "thirty-five years later, in A.D. 1044, it is stated that the Hindu prin- ces, under the guidance of the Baja of Delhi, after a siege of tour mouths regained possession of the fort, and re-instated a fac-simile of the idol which Mahmud had carried away. From this time, K angra does not again find mention in general history until A.D. I860, in which year the Emperor Firoz Tu glxlak marched against it. The Raja wisely submitted, and was restored to his dominions; but the temple was again given over to plunder and desecration, while the fa- mous idol was despatched to Mecca, and thrown on the high road to be trodden under foot of the faithful. On this occasion the Emperor, though he restored the territory, probably retained and occupied the fort; for 28 j^ears later in (A.D, 1388) Prince Mahmud Tughlak, when a fugitive from Delhi, found a ready asylum at Kangra, where he remained in safety till called to the throne in A.D. 1390. The hills, however, do not appear to have been thoroughly subjected to the Imperial rule until the time of the Great Akbar in A.D. 1556. Ferishta narrates that in that year the young Emperor himself headed an expedition against Kangra, subduing the country and receiving the Katoch Chief, Dharm Chand, with favour and liberality. In his reign the fort of Kangra was permanently occupied by Imperial troops, the fruitful valley was reserved as an Imperial demesne, and similar confiscations, proportioned to their means were made in the territories of the other hill chiefs. Still the remote- ness of the Imperial capital and the natural strength of the country must have encouraged the Rajputs to rebel ; for in A.D. 1615 and 1628, we find the Emperor Jahangir engaged in chastising the hill princes, and in reducing the hills to proper subjection. Twenty-two chieftains on this occasion promised obedience and tri- bute, and agreed to send hostages to Agra. A gate of the town of Kangra is still called, in memory of this visit, the Jahangiri Darwaza . So fascinated was the emperor with the beauty of the valley, that he intended at one time to build in it a summer residence."
     },
     {
+     "id": "p38",
+     "page": "38",
+     "text": "The Kangra hills had nominally come into the hands of Ahmad Shah six years before this event, being included in the cession to him of the Punjab by his namesake, the Delhi emperor. Kangra itself, however, remained still in the. possession of Nawab Saif All Khan, the commandant nominated by the Mughal court, who, not- withstanding the cession, continued to correspond with Delhi ; while the hill chiefs, emboldened by the general anarchy that prevailed, practically resumed their ancient independence, leaving nothing to Ahmad Shah, and to the Nawab only the lands immediately under the walls of the fort."
+    },
+    {
      "id": "p39",
      "page": "39",
      "text": "Saif Ali Khan died in 1774 *,and Sansar Chand, who was at this time Edja of. Kangra, immediately laid siege to the fort, but was unable to reduce it* He then invited Sirdar Jai Singh Kanheya, the Sikh chieftain who then ruled the Bari Doafa between Batata and l . the hills, and who had already reduced the hill states west of Kangra to the position of tributaries! to assist him, and the latter sent a considerable force under Gurbakhsh Singh to take part in the attack. With characteristic Sikh adroitness Gurbalrfish Singh procured the surrender of the fortress to himself for his master, not to Sansar Chand. Jai Singh held Kangra until 1784-5, when having been defeated near Batila by Mahan Singh, Sukarchakia, aided among others by Sansar Chand, he withdrew from the hills, leaving Kangra in the hands of its legitimate prince, to whom it was thus restored about two centuries after its occupation by Akbar. Sansar Chand, a man of considerable ambition and no small ability, was now in a position for which he had long been striving. The acquisition of this celebrated stronghold completed the integrity of his ancient dominions ; and the prestige which attached to the possession of the fort from its reputed strength and its long association with imperial power, favoured his schemes of aggrandisement. He arrogated to himself the paramount authority in these hills, and re- vived the local tradition which placed Kingra at the head of the eleven Jalandhar principalities."
@@ -576,6 +698,21 @@
      "id": "p40",
      "page": "40",
      "text": "The Gurkhas gladly responded to the call, and crossed the Satlaj. The first action was fought at Mahal Mori in May 1806. The Kato- ches were signally defeated and fled in confusion to Tfra, where there were fortified palaces belonging to the Raja. But the Gurkhas pressed on for Kot Kangra, keeping up their communication with Bilaspur on the Satlaj. For three years this state of anarchy continued in the fertile valleys of Kangra : not a blade of cultivation was to be seen : grass grew up in the towns, and tigresses whelped in the streets of Nadaun. At last, rendered desperate by his circum- stances, the Katoch chief invoked the succour of Ranjit Singh. The Sikhs entered Kangra and gave battle to the Gurkhas in August 1809. The Gurkha army, exposed to the malaria of the valley, had suffered severely from sickness. At last fortune declared in favour of the Sikhs, and the Gurkhas were obliged to abandon their conquests on this side of the Satlaj. With this battle the indepen- dence of Sansar Chand ceased for ever. Ranjit Singh was not the man to confer so large a favour for nothing. The hill Raja and his Sikh Ally started for Jawala Mukhi, and there in the holy temple Ranjit Singh executed an agreement, stamped with his own hand dyed in saffron. He reserved to himself the fort of Kangra, and the sixty-six villages from the valley allotted by ancient usage for the maintenance of the garrison ; but in other respects guaranteed to Sansar Ohand all his hereditary dominions, and all his conquests free from any condition of service."
+    },
+    {
+     "id": "p41",
+     "page": "41",
+     "text": "Singh began to disclose his designs upon the hills in 1813-14, the first victim to his rapacity being Raja Rhtip Singh of Harlpur. The plan was skilfully and deliberately laid. The Raja was directed to raise a large force to assist in some operations on the Indus ; and when the military strength of the population was drained off and the country lay defenceless, he was summoned to Lahore. On the day that he expected leave to return, he was shamelessly arrested, and told that he would not be allowed to go until he surrendered his kingdom, in exchange for a jdgvr grant. Without waiting for a reply, Desa Singh was sent off with an army of ten thousand Sikhs, and the territory was quietly annexed. The Raja was restored to liberty, but spurned the offer of a jdgii\\ But Raja Blr Singh, of Niirpur, was made of sterner stuff. After vainly endeavouring to raise the iniquitous demand, even by the sale of his sacrificial vessels, he was sent to Nurpur accompanied by a Sikh army and obliged to give up the fort. In A, D. 1826, encouraged probably by the dangerous illness of Ranjit Singh, the Raja determined on another struggle for his principality."
+    },
+    {
+     "id": "p42",
+     "page": "42",
+     "text": "In A.D. 1846, when the British and the Sikhs met in hostile array on the Banks of the Satlaj, Bir Singh again raised the standard of revolt and besieged Nurpur. The excitement was too much for a frame broken by age and the vicissitudes of fortune ; and he died before the walls of the fort, with the consolatory assurance that his enemies were overthrown aud. his wrongs avenged. In the time of the Katoch chief Ghamand Chand, grandfather of Sanskr Chand, the talika of Ohauki, forming half of the principality, had been annexed to Kangra"
+    },
+    {
+     "id": "p43",
+     "page": "43",
+     "text": "Raja Stmsar Chand died in 1824. Twenty years before, he was the lord paramount of the hills, and at one time a formidable rival to the power of Ranjit Singh himself. His son, Anrud Chand succeeded him, the Sikhs exacting a lakh of rupees as the fee of investiture. His mind, however, was made up, and seeing the folly, of resistance, he determined to sacrifice his kingdom, and to live an exile from his native hills, rather than compromise the honour of his ancient house. The young prince was inexorable; he crossed the Satlaj with all his household and retainers, and sought a refuge from oppression within British territory. Ranjit Singh and his ministers were foiled and enraged ; but the person and honour of the Katoeh Raja were safe beyond their reach. His country lay defenceless at their feet, and was immediately attached in the name of the Khalsa."
     },
     {
      "id": "p44",
@@ -669,6 +806,24 @@
    ]
   },
   {
+   "id": "igi-1908-vol19",
+   "title": "The Imperial Gazetteer of India, Volume XIX: Nayakanhatti to Parbhani",
+   "work": "The Imperial Gazetteer of India (new edition)",
+   "volume": "XIX",
+   "year": 1908,
+   "kind": "secondary",
+   "license": "Public domain (Government of India / Clarendon Press, 1908; Digital Library scan on the Internet Archive)",
+   "url": "https://archive.org/details/imperialgazettee19grea",
+   "notes": "Machine OCR of the Internet Archive scan, kept as it reads. The OCR renders the degree sign as a zero in some volumes, and occasionally damages digits. Only the opening lines of the entries named below are ingested, for their stated coordinates. Entries: Nurpur Tahsil and Nurpur Town, both on printed page 232 (they follow the running header 232 NURMAHAL by a few lines).",
+   "passages": [
+    {
+     "id": "p232",
+     "page": "232",
+     "text": "Nurpur Tahsil. — Tahsil of Kangra District, Punjab, lying between 31° 58' and 32° 24' N. and 75° 37' and 76° 9' E., with an area of 525 square miles. It consists of a confused mass of hills, mostly forest- clad, and is bounded on the north-east by the Dhaola Dhar range which divides it from Chamba. Nurpur Town. — Head-quarters of the tahsil of the same name in Kangra District, Punjab, situated in 32° 18' N. and 75° 55' E., 37 miles west of Dharmsala on the road to Pathankot, on the western side of a hill which rises sharply from the plain. Population (1901), 4,462. Nurpur was anciently called Dhameri (or Temmery by the old travel- lers), and was renamed Nurpur in honour of the emperor Nur-ud-din Jahangir."
+    }
+   ]
+  },
+  {
    "id": "eb1911-chamba",
    "title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -746,7 +901,7 @@
    "kind": "secondary",
    "license": "Public domain (Punjab Government publication, 1920; marked out of copyright by the Digital Library of India)",
    "url": "https://archive.org/details/in.ernet.dli.2015.105638",
-   "notes": "Chapter I, Section C, History. Machine OCR of the Digital Library of India scan, kept as it reads, including OCR errors (for example 'sjn' for 'son'). Only excerpts from printed pages 30, 37, 39, 40, 45, 50, 52 and 54 are ingested. Page 45 quotes William Moorcroft's travel narrative (1820) as printed in the gazetteer.",
+   "notes": "Chapter I, Section C, History. Machine OCR of the Digital Library of India scan, kept as it reads, including OCR errors (for example 'sjn' for 'son'). Only excerpts from printed pages 30, 37, 39, 40, 44, 45, 47, 48, 50, 52 and 54 are ingested (44, 47 and 48 added later). Marginal side-headings and footnotes interleaved by the OCR are left out of the 44, 47 and 48 excerpts; the sentences are otherwise as the OCR reads. Page 48 begins mid-sentence: the sons of Ishwari Sen are those of the preceding page's sentence about Balbir Sen. Page 45 quotes William Moorcroft's travel narrative (1820) as printed in the gazetteer.",
    "passages": [
     {
      "id": "p30",
@@ -769,9 +924,24 @@
      "text": "Shamsher Sen, A.D. 1727. He was the son of Shiv Jawala Sen and succeeded to the ga^di at the age of five, his reign being thus a very long one. During his minority the admin- istration was carried on by Mian Juppu, an illegitimate brother of Sidh Sen, and to him was entrusted the tutelage of the young Chief. Soon after his accession a matrimonial alliance was arranged between Shamsher Sen and a daughter of Raja Ugar Singh of Chamba (A.D. 1720-351."
     },
     {
+     "id": "p44",
+     "page": "44",
+     "text": "These all formed a confederation against Sansar Chand, and took an oath of fidelity to Amar Singh Thapa, the Command- er of the Gurkha forces, and sent their contingents to the number of 10,000 men to help in the war. Sansar Chand was defeated at Mahal Mori, and had to retreat to Kangra, pursued by the Gurkhas. On their advance, Ishwari Sen of Mandi was liberated from his confinement and gave in his submission to the Gurkhas, on condition of being left in unmolested possession of his territory, and promising, on his part, to make no opposition to the occupation of Kangra. The siege of Kangra fort lasted for four years, but the Gurkhas were unable to capture it. They laid waste the country and reduced Sansar Chand to such ex- tremities that he was constrained to ask help from Ranjit Singh. This was agreed to on condition that Kangra fort and the district of Bandhota should be ceded. A treaty having been concluded at Jawala Mukhi, Ranjit Singh, in May 1809, advanced into the hills with a large army and compelled the Gurkhas to retire across the Sutlej."
+    },
+    {
      "id": "p45",
      "page": "45",
      "text": "William Moorcroft, the traveller, was the first European to visit Mandi, in March 1820. He came by way of Bilaspur and Suket. “ In the evening the messenger returned with informa- tion that some Sikhs, who were at Mandi for the purpose of re- ceiving tribute, had threatened the Raja with the displeasure of Ranjit Singh if he suffered us to pass through his country, and shortly afterwards came a letter from the Sikh Sirddrs desiring us to remain where we were until an answer from their master, to whom information of our coming had been communi- cated, could be received.”"
+    },
+    {
+     "id": "p47",
+     "page": "47",
+     "text": "Zalim Sen, A. D. 1826 —On the death of Ishwari Sen without legitimate male heirs, his brother, Zalim Sen, succeeded to the gacldi. He had, however, to pay a lakh of rupees as succession duty to Lahore, and the tribute was fixed at Rs. 75,000. Zalim Sen was cruel and capricious and his oppressive methods in extorting money from his people have become proverbial."
+    },
+    {
+     "id": "p48",
+     "page": "48",
+     "text": "sons of Ishwari Sen by a concubine, to the exclusion of his uncle. This act is all the more remarkable that it deprived Zalim Sen’s own illegitimate son of the right of succession. Zalim Sen died in 1839. Balbir Sen , A.D. 1839 . — The succession of Balbir Sen was keenly resented by the Mians and more especially by the descendants of Dhur Jatiya, the younger brother of Shamsher Sen, who were in the legitimate line of descent. The R&ja was twenty-two years of age at the time of his accession"
     },
     {
      "id": "p50",
@@ -1036,6 +1206,88 @@
     }
    ],
    "status": "published"
+  },
+  {
+   "id": "nurpur-tahsil",
+   "name": "Nurpur Tahsil",
+   "entity": null,
+   "kind": "box",
+   "source_id": "igi-1908-vol19",
+   "passage_id": "p232",
+   "quote": "lying between 31° 58' and 32° 24' N. and 75° 37' and 76° 9' E.",
+   "page": "232",
+   "note": "",
+   "citation": "The Imperial Gazetteer of India (new edition), vol. XIX (1908), “The Imperial Gazetteer of India, Volume XIX: Nayakanhatti to Parbhani”, p. 232, passage p232",
+   "source_title": "The Imperial Gazetteer of India, Volume XIX: Nayakanhatti to Parbhani",
+   "url": "https://archive.org/details/imperialgazettee19grea",
+   "bbox": [
+    31.9667,
+    75.6167,
+    32.4,
+    76.15
+   ],
+   "gate_log": [
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "source and passage exist"
+    },
+    {
+     "gate": "quote",
+     "ok": true,
+     "detail": "quote is verbatim in the passage"
+    },
+    {
+     "gate": "reading",
+     "ok": true,
+     "detail": "declared degrees and minutes match the quote"
+    },
+    {
+     "gate": "range",
+     "ok": true,
+     "detail": "inside Himachal Pradesh"
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "nurpur-town",
+   "name": "Nurpur Town",
+   "entity": null,
+   "kind": "point",
+   "source_id": "igi-1908-vol19",
+   "passage_id": "p232",
+   "quote": "situated in 32° 18' N. and 75° 55' E.",
+   "page": "232",
+   "note": "",
+   "citation": "The Imperial Gazetteer of India (new edition), vol. XIX (1908), “The Imperial Gazetteer of India, Volume XIX: Nayakanhatti to Parbhani”, p. 232, passage p232",
+   "source_title": "The Imperial Gazetteer of India, Volume XIX: Nayakanhatti to Parbhani",
+   "url": "https://archive.org/details/imperialgazettee19grea",
+   "lat": 32.3,
+   "lon": 75.9167,
+   "gate_log": [
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "source and passage exist"
+    },
+    {
+     "gate": "quote",
+     "ok": true,
+     "detail": "quote is verbatim in the passage"
+    },
+    {
+     "gate": "reading",
+     "ok": true,
+     "detail": "declared degrees and minutes match the quote"
+    },
+    {
+     "gate": "range",
+     "ok": true,
+     "detail": "inside Himachal Pradesh"
+    }
+   ],
+   "status": "published"
   }
  ],
  "links": [
@@ -1090,8 +1342,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "813",
    "source_title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1156,8 +1408,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "813",
    "source_title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1222,8 +1474,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "813",
    "source_title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1288,8 +1540,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "813",
    "source_title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1354,8 +1606,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "813",
    "source_title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1420,8 +1672,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "813",
    "source_title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1486,8 +1738,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "813",
    "source_title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1552,8 +1804,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "813",
    "source_title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1618,8 +1870,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "813",
    "source_title": "Chamba",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1684,8 +1936,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1750,8 +2002,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1816,8 +2068,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1882,8 +2134,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -1948,8 +2200,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -2014,8 +2266,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -2080,8 +2332,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -2146,8 +2398,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -2212,8 +2464,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -2278,8 +2530,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "652",
    "source_title": "Kangra",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -2344,8 +2596,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "564",
    "source_title": "Mandi",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -2410,8 +2662,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "564",
    "source_title": "Mandi",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -2476,8 +2728,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "564",
    "source_title": "Mandi",
    "work": "Encyclopædia Britannica, 11th edition",
@@ -2542,8 +2794,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "40",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -2608,8 +2860,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "40",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -2674,8 +2926,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "40",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -2740,8 +2992,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "40",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -2806,8 +3058,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:35+00:00",
+   "updated_at": "2026-11-30T09:51:35+00:00",
    "page": "40",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -2872,8 +3124,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "39",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -2938,8 +3190,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "39",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -3004,8 +3256,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "44",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -3070,8 +3322,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "44",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -3136,8 +3388,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "40",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -3202,8 +3454,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "44",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -3268,8 +3520,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "36",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -3334,8 +3586,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "37",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -3400,8 +3652,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "37",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -3466,8 +3718,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "37",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -3532,8 +3784,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "37",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -3598,8 +3850,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "37",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -3664,8 +3916,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "37",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -3730,8 +3982,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "35",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -3796,8 +4048,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "35",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -3862,8 +4114,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "44",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -3928,8 +4180,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "44",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -3994,8 +4246,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "44",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -4060,8 +4312,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "46",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -4126,8 +4378,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "46",
    "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
    "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
@@ -4143,6 +4395,600 @@
   },
   {
    "id": 51,
+   "subject": "Sikh power",
+   "predicate": "PARTICIPANT_IN",
+   "object": "Sikh annexation of Haripur (1813-14)",
+   "subject_id": "sikh-empire",
+   "object_id": "sikh-annexation-haripur",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.85,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p41",
+   "quote": "Desa Singh was sent off with an army of ten thousand Sikhs, and the territory was quietly annexed.",
+   "date": "1813-14",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "PARTICIPANT_IN fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p41 (p. 41)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "sikh-empire -> sikh-annexation-haripur"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.85 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
+   "page": "41",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 41, passage p41",
+   "citation_ref": "kangra-gazetteer-1884#p41",
+   "key": "4c453a6b1651",
+   "source": "sikh-empire",
+   "target": "sikh-annexation-haripur"
+  },
+  {
+   "id": 52,
+   "subject": "Sikh annexation of Haripur (1813-14)",
+   "predicate": "BATTLE_OCCURRED_AT",
+   "object": "Haripur",
+   "subject_id": "sikh-annexation-haripur",
+   "object_id": "haripur",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.8,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p41",
+   "quote": "the first victim to his rapacity being Raja Rhtip Singh of Harlpur",
+   "date": "1813-14",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "BATTLE_OCCURRED_AT fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p41 (p. 41)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "sikh-annexation-haripur -> haripur"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.80 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
+   "page": "41",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 41, passage p41",
+   "citation_ref": "kangra-gazetteer-1884#p41",
+   "key": "4b03cad449b5",
+   "source": "sikh-annexation-haripur",
+   "target": "haripur"
+  },
+  {
+   "id": 53,
+   "subject": "Nurpur State",
+   "predicate": "RULED_BY",
+   "object": "Bir Singh of Nurpur",
+   "subject_id": "nurpur",
+   "object_id": "bir-singh",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.85,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p41",
+   "quote": "But Raja Blr Singh, of Niirpur, was made of sterner stuff.",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "RULED_BY fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p41 (p. 41)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "nurpur -> bir-singh"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.85 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
+   "page": "41",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 41, passage p41",
+   "citation_ref": "kangra-gazetteer-1884#p41",
+   "key": "f9d5732d6bc7",
+   "source": "nurpur",
+   "target": "bir-singh"
+  },
+  {
+   "id": 54,
+   "subject": "Bir Singh of Nurpur",
+   "predicate": "PARTICIPANT_IN",
+   "object": "Bir Singh's rising against the Sikhs (1826)",
+   "subject_id": "bir-singh",
+   "object_id": "bir-singh-rising-1826",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.85,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p41",
+   "quote": "In A, D. 1826, encouraged probably by the dangerous illness of Ranjit Singh, the Raja determined on another struggle for his principality.",
+   "date": "1826",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "PARTICIPANT_IN fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p41 (p. 41)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "bir-singh -> bir-singh-rising-1826"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.85 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
+   "page": "41",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 41, passage p41",
+   "citation_ref": "kangra-gazetteer-1884#p41",
+   "key": "520b2c79035e",
+   "source": "bir-singh",
+   "target": "bir-singh-rising-1826"
+  },
+  {
+   "id": 55,
+   "subject": "Ghamand Chand",
+   "predicate": "MEMBER_OF_DYNASTY",
+   "object": "Katoch dynasty",
+   "subject_id": "ghamand-chand",
+   "object_id": "katoch",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.85,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p42",
+   "quote": "the Katoch chief Ghamand Chand, grandfather of Sanskr Chand",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "MEMBER_OF_DYNASTY fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p42 (p. 42)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "ghamand-chand -> katoch"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.85 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
+   "page": "42",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 42, passage p42",
+   "citation_ref": "kangra-gazetteer-1884#p42",
+   "key": "32e45463c3bd",
+   "source": "ghamand-chand",
+   "target": "katoch"
+  },
+  {
+   "id": 56,
+   "subject": "Ghamand Chand",
+   "predicate": "ANCESTOR_OF",
+   "object": "Sansar Chand",
+   "subject_id": "ghamand-chand",
+   "object_id": "sansar-chand",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.85,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p42",
+   "quote": "the Katoch chief Ghamand Chand, grandfather of Sanskr Chand",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "ANCESTOR_OF fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p42 (p. 42)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "ghamand-chand -> sansar-chand"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.85 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
+   "page": "42",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 42, passage p42",
+   "citation_ref": "kangra-gazetteer-1884#p42",
+   "key": "f93f36852c85",
+   "source": "ghamand-chand",
+   "target": "sansar-chand"
+  },
+  {
+   "id": 57,
+   "subject": "Sansar Chand",
+   "predicate": "ANCESTOR_OF",
+   "object": "Anirudh Chand",
+   "subject_id": "sansar-chand",
+   "object_id": "anirudh-chand",
+   "kind": "Inferred",
+   "status": "review_needed",
+   "confidence": 0.8,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p43",
+   "quote": "His son, Anrud Chand succeeded him, the Sikhs exacting a lakh of rupees as the fee of investiture.",
+   "date": null,
+   "rationale": "The quote says 'his son'; the father is Raja Sansar Chand, named in the preceding sentence of the same page ('Raja Stmsar Chand died in 1824'), not in the quote itself.",
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "ANCESTOR_OF fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p43 (p. 43)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "sansar-chand -> anirudh-chand"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": false,
+     "detail": "Inferred link: needs human sign-off"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.80 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
+   "page": "43",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 43, passage p43",
+   "citation_ref": "kangra-gazetteer-1884#p43",
+   "key": "601383f4fc36",
+   "source": "sansar-chand",
+   "target": "anirudh-chand"
+  },
+  {
+   "id": 58,
+   "subject": "Sikh power",
+   "predicate": "PARTICIPANT_IN",
+   "object": "Sikh attachment of Kangra after Anirudh Chand's flight",
+   "subject_id": "sikh-empire",
+   "object_id": "sikh-attachment-kangra",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.8,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p43",
+   "quote": "His country lay defenceless at their feet, and was immediately attached in the name of the Khalsa.",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "PARTICIPANT_IN fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p43 (p. 43)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "sikh-empire -> sikh-attachment-kangra"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.80 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
+   "page": "43",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 43, passage p43",
+   "citation_ref": "kangra-gazetteer-1884#p43",
+   "key": "2a059087f174",
+   "source": "sikh-empire",
+   "target": "sikh-attachment-kangra"
+  },
+  {
+   "id": 59,
+   "subject": "Kangra",
+   "predicate": "RULED_BY",
+   "object": "Ahmad Shah Durrani",
+   "subject_id": "kangra",
+   "object_id": "ahmad-shah-durrani",
+   "kind": "Fact",
+   "status": "review_needed",
+   "confidence": 0.7,
+   "source_id": "kangra-gazetteer-1884",
+   "passage_id": "p38",
+   "quote": "The Kangra hills had nominally come into the hands of Ahmad Shah",
+   "date": null,
+   "rationale": "The gazetteer says 'nominally': the hills were ceded to Ahmad Shah on paper while Kangra fort stayed with Nawab Saif Ali Khan and the hill chiefs ruled themselves.",
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "RULED_BY fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in kangra-gazetteer-1884#p38 (p. 38)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "kangra -> ahmad-shah-durrani"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in kangra-gazetteer-1884"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": false,
+     "detail": "0.70 < 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
+   "page": "38",
+   "source_title": "Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4",
+   "work": "Punjab District Gazetteers, Kangra District (Punjab Government)",
+   "volume": "I",
+   "year": 1884,
+   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
+   "source_kind": "secondary",
+   "citation": "Punjab District Gazetteers, Kangra District (Punjab Government), vol. I (1884), “Gazetteer of the Kangra District, Part I: Kangra Proper, 1883-4”, p. 38, passage p38",
+   "citation_ref": "kangra-gazetteer-1884#p38",
+   "key": "35aec3d5ae1f",
+   "source": "kangra",
+   "target": "ahmad-shah-durrani"
+  },
+  {
+   "id": 60,
    "subject": "Narayangarh fort",
    "predicate": "FOUNDED_BY",
    "object": "Narayan Sen",
@@ -4192,8 +5038,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "30",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -4208,7 +5054,7 @@
    "target": "narayan-sen"
   },
   {
-   "id": 52,
+   "id": 61,
    "subject": "Mandi State",
    "predicate": "TRIBUTARY_OF",
    "object": "Mughal Empire",
@@ -4258,8 +5104,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "30",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -4274,7 +5120,7 @@
    "target": "mughal-empire"
   },
   {
-   "id": 53,
+   "id": 62,
    "subject": "Temple of Shyama Kali",
    "predicate": "FOUNDED_BY",
    "object": "Shyam Sen",
@@ -4324,8 +5170,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "37",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -4340,7 +5186,7 @@
    "target": "shyam-sen"
   },
   {
-   "id": 54,
+   "id": 63,
    "subject": "Gaur Sen",
    "predicate": "SUCCEEDED_AS_RULER_OF",
    "object": "Mandi State",
@@ -4390,8 +5236,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "37",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -4406,7 +5252,7 @@
    "target": "mandi-state"
   },
   {
-   "id": 55,
+   "id": 64,
    "subject": "Mandi State",
    "predicate": "PARTICIPANT_IN",
    "object": "Battle of Lohara",
@@ -4456,8 +5302,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "37",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -4472,7 +5318,7 @@
    "target": "battle-of-lohara"
   },
   {
-   "id": 56,
+   "id": 65,
    "subject": "Mughal Empire",
    "predicate": "PARTICIPANT_IN",
    "object": "Mughal invasion of Mandi under Jafir Beg",
@@ -4522,8 +5368,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "37",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -4538,7 +5384,7 @@
    "target": "mughal-invasion-of-mandi"
   },
   {
-   "id": 57,
+   "id": 66,
    "subject": "Mughal invasion of Mandi under Jafir Beg",
    "predicate": "BATTLE_OCCURRED_AT",
    "object": "Mandi State",
@@ -4588,8 +5434,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "37",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -4604,7 +5450,7 @@
    "target": "mandi-state"
   },
   {
-   "id": 58,
+   "id": 67,
    "subject": "Mandi State",
    "predicate": "TRIBUTARY_OF",
    "object": "Sikh power",
@@ -4654,8 +5500,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "45",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -4670,7 +5516,7 @@
    "target": "sikh-empire"
   },
   {
-   "id": 59,
+   "id": 68,
    "subject": "Mandi State",
    "predicate": "VISITED_BY",
    "object": "William Moorcroft",
@@ -4720,8 +5566,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "45",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -4736,7 +5582,7 @@
    "target": "moorcroft"
   },
   {
-   "id": 60,
+   "id": 69,
    "subject": "Mandi State",
    "predicate": "VISITED_BY",
    "object": "Vigne",
@@ -4786,8 +5632,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "39",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -4802,7 +5648,7 @@
    "target": "vigne"
   },
   {
-   "id": 61,
+   "id": 70,
    "subject": "Mandi State",
    "predicate": "VISITED_BY",
    "object": "Guru Gobind Singh",
@@ -4852,8 +5698,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "39",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -4868,7 +5714,7 @@
    "target": "guru-gobind-singh"
   },
   {
-   "id": 62,
+   "id": 71,
    "subject": "Temple of Sidh Ganesh",
    "predicate": "FOUNDED_BY",
    "object": "Sidh Sen",
@@ -4918,8 +5764,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "39",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -4934,7 +5780,7 @@
    "target": "sidh-sen"
   },
   {
-   "id": 63,
+   "id": 72,
    "subject": "Shamsher Sen",
    "predicate": "SUCCEEDED_AS_RULER_OF",
    "object": "Mandi State",
@@ -4984,8 +5830,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "40",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -5000,7 +5846,7 @@
    "target": "mandi-state"
   },
   {
-   "id": 64,
+   "id": 73,
    "subject": "Sikh power",
    "predicate": "PARTICIPANT_IN",
    "object": "Sikh expedition to Mandi (1840)",
@@ -5050,8 +5896,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "50",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -5066,7 +5912,7 @@
    "target": "sikh-expedition-mandi-1840"
   },
   {
-   "id": 65,
+   "id": 74,
    "subject": "Sikh expedition to Mandi (1840)",
    "predicate": "BATTLE_OCCURRED_AT",
    "object": "Mandi State",
@@ -5116,8 +5962,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "50",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -5132,7 +5978,7 @@
    "target": "mandi-state"
   },
   {
-   "id": 66,
+   "id": 75,
    "subject": "Kamlah fort",
    "predicate": "DAMAGED_BY",
    "object": "Sikh expedition to Mandi (1840)",
@@ -5182,8 +6028,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "50",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -5198,7 +6044,7 @@
    "target": "sikh-expedition-mandi-1840"
   },
   {
-   "id": 67,
+   "id": 76,
    "subject": "Mandi State",
    "predicate": "TRIBUTARY_OF",
    "object": "Sikh power",
@@ -5248,8 +6094,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "50",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -5264,7 +6110,7 @@
    "target": "sikh-empire"
   },
   {
-   "id": 68,
+   "id": 77,
    "subject": "Mandi State",
    "predicate": "UNDER_INFLUENCE_OF",
    "object": "British India",
@@ -5314,8 +6160,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "52",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -5330,7 +6176,7 @@
    "target": "british-india"
   },
   {
-   "id": 69,
+   "id": 78,
    "subject": "Mandi State",
    "predicate": "VISITED_BY",
    "object": "John Lawrence",
@@ -5380,8 +6226,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "52",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -5396,7 +6242,7 @@
    "target": "john-lawrence"
   },
   {
-   "id": 70,
+   "id": 79,
    "subject": "Mandi State",
    "predicate": "VISITED_BY",
    "object": "Lord Mayo",
@@ -5446,8 +6292,8 @@
    ],
    "reviewer": null,
    "review_note": null,
-   "created_at": "2026-11-30T09:13:31+00:00",
-   "updated_at": "2026-11-30T09:13:31+00:00",
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
    "page": "54",
    "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
    "work": "Punjab States Gazetteers (Punjab Government)",
@@ -5460,6 +6306,534 @@
    "key": "88ebf3f68ead",
    "source": "mandi-state",
    "target": "lord-mayo"
+  },
+  {
+   "id": 80,
+   "subject": "Mandi State",
+   "predicate": "TRIBUTARY_OF",
+   "object": "Gurkhas",
+   "subject_id": "mandi-state",
+   "object_id": "gurkhas",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.78,
+   "source_id": "mandi-gazetteer-1920",
+   "passage_id": "p44",
+   "quote": "Ishwari Sen of Mandi was liberated from his confinement and gave in his submission to the Gurkhas",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "TRIBUTARY_OF fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in mandi-gazetteer-1920#p44 (p. 44)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "mandi-state -> gurkhas"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in mandi-gazetteer-1920"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.78 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
+   "page": "44",
+   "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
+   "work": "Punjab States Gazetteers (Punjab Government)",
+   "volume": "XII-A",
+   "year": 1920,
+   "url": "https://archive.org/details/in.ernet.dli.2015.105638",
+   "source_kind": "secondary",
+   "citation": "Punjab States Gazetteers (Punjab Government), vol. XII-A (1920), “Punjab States Gazetteers, Volume XII-A: Mandi State, 1920”, p. 44, passage p44",
+   "citation_ref": "mandi-gazetteer-1920#p44",
+   "key": "37b4052f4119",
+   "source": "mandi-state",
+   "target": "gurkhas"
+  },
+  {
+   "id": 81,
+   "subject": "Sansar Chand",
+   "predicate": "PARTICIPANT_IN",
+   "object": "Battle of Mahal Mori",
+   "subject_id": "sansar-chand",
+   "object_id": "battle-mahal-mori",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.9,
+   "source_id": "mandi-gazetteer-1920",
+   "passage_id": "p44",
+   "quote": "Sansar Chand was defeated at Mahal Mori, and had to retreat to Kangra, pursued by the Gurkhas",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "PARTICIPANT_IN fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in mandi-gazetteer-1920#p44 (p. 44)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "sansar-chand -> battle-mahal-mori"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in mandi-gazetteer-1920"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.90 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
+   "page": "44",
+   "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
+   "work": "Punjab States Gazetteers (Punjab Government)",
+   "volume": "XII-A",
+   "year": 1920,
+   "url": "https://archive.org/details/in.ernet.dli.2015.105638",
+   "source_kind": "secondary",
+   "citation": "Punjab States Gazetteers (Punjab Government), vol. XII-A (1920), “Punjab States Gazetteers, Volume XII-A: Mandi State, 1920”, p. 44, passage p44",
+   "citation_ref": "mandi-gazetteer-1920#p44",
+   "key": "162022f9978a",
+   "source": "sansar-chand",
+   "target": "battle-mahal-mori"
+  },
+  {
+   "id": 82,
+   "subject": "Gurkhas",
+   "predicate": "PARTICIPANT_IN",
+   "object": "Battle of Mahal Mori",
+   "subject_id": "gurkhas",
+   "object_id": "battle-mahal-mori",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.85,
+   "source_id": "mandi-gazetteer-1920",
+   "passage_id": "p44",
+   "quote": "Sansar Chand was defeated at Mahal Mori, and had to retreat to Kangra, pursued by the Gurkhas",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "PARTICIPANT_IN fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in mandi-gazetteer-1920#p44 (p. 44)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "gurkhas -> battle-mahal-mori"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in mandi-gazetteer-1920"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.85 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
+   "page": "44",
+   "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
+   "work": "Punjab States Gazetteers (Punjab Government)",
+   "volume": "XII-A",
+   "year": 1920,
+   "url": "https://archive.org/details/in.ernet.dli.2015.105638",
+   "source_kind": "secondary",
+   "citation": "Punjab States Gazetteers (Punjab Government), vol. XII-A (1920), “Punjab States Gazetteers, Volume XII-A: Mandi State, 1920”, p. 44, passage p44",
+   "citation_ref": "mandi-gazetteer-1920#p44",
+   "key": "ef43c9300b83",
+   "source": "gurkhas",
+   "target": "battle-mahal-mori"
+  },
+  {
+   "id": 83,
+   "subject": "Battle of Mahal Mori",
+   "predicate": "BATTLE_OCCURRED_AT",
+   "object": "Mahal Mori",
+   "subject_id": "battle-mahal-mori",
+   "object_id": "mahal-mori",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.9,
+   "source_id": "mandi-gazetteer-1920",
+   "passage_id": "p44",
+   "quote": "Sansar Chand was defeated at Mahal Mori",
+   "date": null,
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "BATTLE_OCCURRED_AT fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in mandi-gazetteer-1920#p44 (p. 44)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "battle-mahal-mori -> mahal-mori"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in mandi-gazetteer-1920"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.90 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
+   "page": "44",
+   "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
+   "work": "Punjab States Gazetteers (Punjab Government)",
+   "volume": "XII-A",
+   "year": 1920,
+   "url": "https://archive.org/details/in.ernet.dli.2015.105638",
+   "source_kind": "secondary",
+   "citation": "Punjab States Gazetteers (Punjab Government), vol. XII-A (1920), “Punjab States Gazetteers, Volume XII-A: Mandi State, 1920”, p. 44, passage p44",
+   "citation_ref": "mandi-gazetteer-1920#p44",
+   "key": "f85142ec4f29",
+   "source": "battle-mahal-mori",
+   "target": "mahal-mori"
+  },
+  {
+   "id": 84,
+   "subject": "Ranjit Singh",
+   "predicate": "SIGNED_TREATY_WITH",
+   "object": "Sansar Chand",
+   "subject_id": "ranjit-singh",
+   "object_id": "sansar-chand",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.8,
+   "source_id": "mandi-gazetteer-1920",
+   "passage_id": "p44",
+   "quote": "A treaty having been concluded at Jawala Mukhi, Ranjit Singh, in May 1809, advanced into the hills with a large army",
+   "date": "1809-05",
+   "rationale": "Sansar Chand is not named in the quote; the preceding sentences of the same passage say he asked Ranjit Singh for help against the Gurkhas on condition that Kangra fort be ceded.",
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "SIGNED_TREATY_WITH fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in mandi-gazetteer-1920#p44 (p. 44)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "ranjit-singh -> sansar-chand"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in mandi-gazetteer-1920"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.80 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
+   "page": "44",
+   "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
+   "work": "Punjab States Gazetteers (Punjab Government)",
+   "volume": "XII-A",
+   "year": 1920,
+   "url": "https://archive.org/details/in.ernet.dli.2015.105638",
+   "source_kind": "secondary",
+   "citation": "Punjab States Gazetteers (Punjab Government), vol. XII-A (1920), “Punjab States Gazetteers, Volume XII-A: Mandi State, 1920”, p. 44, passage p44",
+   "citation_ref": "mandi-gazetteer-1920#p44",
+   "key": "f73ffd61e8c2",
+   "source": "ranjit-singh",
+   "target": "sansar-chand"
+  },
+  {
+   "id": 85,
+   "subject": "Zalim Sen",
+   "predicate": "SUCCEEDED_AS_RULER_OF",
+   "object": "Mandi State",
+   "subject_id": "zalim-sen",
+   "object_id": "mandi-state",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.85,
+   "source_id": "mandi-gazetteer-1920",
+   "passage_id": "p47",
+   "quote": "his brother, Zalim Sen, succeeded to the gacldi",
+   "date": "1826",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "SUCCEEDED_AS_RULER_OF fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in mandi-gazetteer-1920#p47 (p. 47)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "zalim-sen -> mandi-state"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in mandi-gazetteer-1920"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.85 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
+   "page": "47",
+   "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
+   "work": "Punjab States Gazetteers (Punjab Government)",
+   "volume": "XII-A",
+   "year": 1920,
+   "url": "https://archive.org/details/in.ernet.dli.2015.105638",
+   "source_kind": "secondary",
+   "citation": "Punjab States Gazetteers (Punjab Government), vol. XII-A (1920), “Punjab States Gazetteers, Volume XII-A: Mandi State, 1920”, p. 47, passage p47",
+   "citation_ref": "mandi-gazetteer-1920#p47",
+   "key": "c4675b0afd27",
+   "source": "zalim-sen",
+   "target": "mandi-state"
+  },
+  {
+   "id": 86,
+   "subject": "Balbir Sen",
+   "predicate": "SUCCEEDED_AS_RULER_OF",
+   "object": "Mandi State",
+   "subject_id": "balbir-sen",
+   "object_id": "mandi-state",
+   "kind": "Fact",
+   "status": "published",
+   "confidence": 0.85,
+   "source_id": "mandi-gazetteer-1920",
+   "passage_id": "p48",
+   "quote": "The succession of Balbir Sen was keenly resented by the Mians",
+   "date": "1839",
+   "rationale": null,
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "SUCCEEDED_AS_RULER_OF fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in mandi-gazetteer-1920#p48 (p. 48)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "balbir-sen -> mandi-state"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in mandi-gazetteer-1920"
+    },
+    {
+     "gate": "kind",
+     "ok": true,
+     "detail": "Fact: quote states the relationship"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.85 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
+   "page": "48",
+   "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
+   "work": "Punjab States Gazetteers (Punjab Government)",
+   "volume": "XII-A",
+   "year": 1920,
+   "url": "https://archive.org/details/in.ernet.dli.2015.105638",
+   "source_kind": "secondary",
+   "citation": "Punjab States Gazetteers (Punjab Government), vol. XII-A (1920), “Punjab States Gazetteers, Volume XII-A: Mandi State, 1920”, p. 48, passage p48",
+   "citation_ref": "mandi-gazetteer-1920#p48",
+   "key": "fa8183301fab",
+   "source": "balbir-sen",
+   "target": "mandi-state"
+  },
+  {
+   "id": 87,
+   "subject": "Ishwari Sen",
+   "predicate": "ANCESTOR_OF",
+   "object": "Balbir Sen",
+   "subject_id": "ishwari-sen",
+   "object_id": "balbir-sen",
+   "kind": "Inferred",
+   "status": "review_needed",
+   "confidence": 0.8,
+   "source_id": "mandi-gazetteer-1920",
+   "passage_id": "p48",
+   "quote": "sons of Ishwari Sen by a concubine, to the exclusion of his uncle.",
+   "date": null,
+   "rationale": "The page opens mid-sentence; the sentence on the previous printed page says Zalim Sen handed the administration to his nephew, one of the younger sons of Ishwari Sen by a concubine, and the succession that follows is Balbir Sen's.",
+   "note": null,
+   "extractor": "manual-curation",
+   "gate_log": [
+    {
+     "gate": "schema",
+     "ok": true,
+     "detail": "ANCESTOR_OF fits the ontology"
+    },
+    {
+     "gate": "citation",
+     "ok": true,
+     "detail": "quote found verbatim in mandi-gazetteer-1920#p48 (p. 48)"
+    },
+    {
+     "gate": "entity",
+     "ok": true,
+     "detail": "ishwari-sen -> balbir-sen"
+    },
+    {
+     "gate": "grounding",
+     "ok": true,
+     "detail": "both entities named in mandi-gazetteer-1920"
+    },
+    {
+     "gate": "kind",
+     "ok": false,
+     "detail": "Inferred link: needs human sign-off"
+    },
+    {
+     "gate": "confidence",
+     "ok": true,
+     "detail": "0.80 >= 0.75"
+    }
+   ],
+   "reviewer": null,
+   "review_note": null,
+   "created_at": "2026-11-30T09:51:36+00:00",
+   "updated_at": "2026-11-30T09:51:36+00:00",
+   "page": "48",
+   "source_title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
+   "work": "Punjab States Gazetteers (Punjab Government)",
+   "volume": "XII-A",
+   "year": 1920,
+   "url": "https://archive.org/details/in.ernet.dli.2015.105638",
+   "source_kind": "secondary",
+   "citation": "Punjab States Gazetteers (Punjab Government), vol. XII-A (1920), “Punjab States Gazetteers, Volume XII-A: Mandi State, 1920”, p. 48, passage p48",
+   "citation_ref": "mandi-gazetteer-1920#p48",
+   "key": "3bb182033f21",
+   "source": "ishwari-sen",
+   "target": "balbir-sen"
   }
  ]
 }
