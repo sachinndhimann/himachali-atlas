@@ -12,6 +12,7 @@ export function laneOf(c: Claim): string {
   if (id.includes("kangra")) return "Kangra";
   if (id.includes("mandi")) return "Mandi";
   if (id.includes("chamba")) return "Chamba";
+  if (id.includes("simla")) return "Simla";
   return c.source_title;
 }
 export const markKey = (c: Claim) => `${laneOf(c)}|${c.date}`;

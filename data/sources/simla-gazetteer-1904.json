@@ -1,0 +1,43 @@
+{
+ "id": "simla-gazetteer-1904",
+ "title": "Punjab District Gazetteers, Volume VIII A: Simla District, 1904",
+ "work": "Punjab District Gazetteers (Punjab Government)",
+ "volume": "VIII A",
+ "year": 1904,
+ "kind": "secondary",
+ "license": "Public domain (Punjab Government publication, printed Lahore 1908; Google Books scan from the University of California, on the Internet Archive)",
+ "url": "https://archive.org/details/gazetteer-simla-1904",
+ "notes": "Chapter I, Section B, History. Machine OCR of the Internet Archive scan, kept as it reads, including OCR errors (for example 'resql¥ed', 'Patidla' for Patiala, 'Kotgurt' for Kotgarh, 'Sirmir' for Sirmur). Page numbers come from the running headers in the OCR (10, 11, 12, 'Sma District. | Kot Khat' = 13, 14 and the header ending 'The mutiny' = 15; the headers for 13 and 15 are damaged and are read from their neighbours). Marginal side-headings interleaved by the OCR are left out. Only excerpts from pages 10, 11, 12, 13, 14 and 15 are ingested.",
+ "passages": [
+  {
+   "id": "p10",
+   "page": "10",
+   "text": "Section B.—History. Our connection with these hills began in 1814, when, in the war between the British Government and Nepal, it was resql¥ed to expel the Gurkhas from the hill territories they had conquered"
+  },
+  {
+   "id": "p11",
+   "page": "11",
+   "text": "between the Jumna and the Sutlej. The rugged nature of the country and the small British force—a single division under Major General Sir David Ochterlony—which could be spared made it imperative to secure the aid of the hillmen in the expulsion of the common enemy. The majority of the Hill chiefs responded to the call, and joined our army with all the strength they could muster. The military operations proved completely successful, and the Gurkhas were forced to evacuate the hills. Baghat, moreover, had shown himself unfriendly towards us; while Keonthal refused to bear any portion of the expenses of the war. Three-fourths, therefore, of the Baghat and a portion of the Keonthal territories were taken from them and transferred partly to Sirmir, but for the most part to Patidla on payment by the latter of a nazardna of Rs. 2,80,000, the Rana of Keonthal being excused from the payment of tribute for the portion of territory restored to him. Of the States restored, that of Garhwal is now attached as a dependency to the United Provinces : while the remainder (except Sirmtir) are included among the dependencies of the Punjab, and collectively known as the Simla Hill States."
+  },
+  {
+   "id": "p12",
+   "page": "12",
+   "text": "until the invasion by the Gurkhas, who seized the puryana and established them- selves therein. On the advance of the British force in 1815, to expel the Gurkhas from their possessions between tho Sutlej and the Jumna, the Rija of Kuli was, among the other chiefs of the hills, invited to co-operate with our troops on condition of having his ancient territorial possessions restored to him."
+  },
+  {
+   "id": "p13",
+   "page": "13",
+   "text": "Kotgurt was then formall taken possession of by our Government ; garrisons placed in thethree forts of Hatd, Shilajan, and Bagi; and a portion of the newly-raised Gurkha battalion permanently cantoned in the tract. The Kot Khai pargana les 32 miles north-east of Simla. It was occupied by the Nipalese, who received from it a tribute annually of Rs. 6,600, but it was considered capable of yielding Rs. 9,000. Upon the accession of the British power Rana Ranjit Singh was found in possession of the country, and as his rights appeared perfectly valid his original possessions, with the exception of Kotgtiri, were made over to him. Ranjit Singh died in 1821, and was succeeded by his son, Bhagwan Singh, a man of very disreputable character, under whom the State fell into still greater confusion."
+  },
+  {
+   "id": "p14",
+   "page": "14",
+   "text": "These measures were, however, rendered needless by Bhagwan Singh’s voluntary abdication and transfer of his State to the British Government in September 1827, as he found it impossi- ble to manage it himself. This transfer was accepted, and Kot Khai incorporated with British territory in January 1828. The lands forming the puryana and the present station of Simla originally belonged conjointly to the Mahdraja of Patidla and the Réna of Keonthal. As early as 1824 Kuropean gentlemen, chiefly invalids from the plains, had, with the permission of these chiefs, established themselves in this locality, building houses on sites granted them rent-free."
+  },
+  {
+   "id": "p15",
+   "page": "15",
+   "text": "The Sabathii hill was retained as a military fort by the British Government at the close of the Gurkha war. It originally belonged to Keonthal."
+  }
+ ]
+}

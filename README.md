@@ -63,6 +63,7 @@ avoid damaged words. It covers Sansar Chand, the Sikh and Gurkha fight over Kang
 
 Excerpts from the *Punjab States Gazetteers, Vol. XII-A: Mandi State* (1920), pp. 30, 37, 39, 40, 45, 50, 52 and 54 (Narayan Sen, Shyam Sen, Gaur Sen, Sidh Sen, Guru Gobind Singh's visit, the Mughal and Sikh
 links), from the same scan source. Claims are in `data/claims/mandi-gazetteer.yaml`.
+Simla District claims (Simla District Gazetteer 1904 and Imperial Gazetteer vol. XXII) are in `data/claims/simla-gazetteer.yaml`.
 
 To add a source, drop a JSON file in `data/sources/` (see the existing ones: one object per passage with its page),
 add any new entities to `data/entities.yaml` with the passage that attests them, and add claims.

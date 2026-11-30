@@ -77,3 +77,20 @@ entities:
   - {id: balbir-sen, name: Balbir Sen, type: Ruler, aliases: [], evidence: mandi-gazetteer-1920#p48}
   - {id: mahal-mori, name: Mahal Mori, type: Place, aliases: [], evidence: mandi-gazetteer-1920#p44}
   - {id: battle-mahal-mori, name: Battle of Mahal Mori, type: Event, aliases: [], evidence: mandi-gazetteer-1920#p44}
+
+  # Added from the Simla District Gazetteer (1904) and the Imperial Gazetteer vol. XXII
+  - {id: simla-district, name: Simla District, type: Place, aliases: [Simla district], evidence: igi-1908-vol22#p376}
+  - {id: simla, name: Simla, type: Place, aliases: [Simla Town, station of Simla], evidence: igi-1908-vol22#p382}
+  - {id: keonthal, name: Keonthal, type: PrincelyState, aliases: [Keonthal State], evidence: simla-gazetteer-1904#p11}
+  - {id: baghat, name: Baghat, type: PrincelyState, aliases: [Baghat State], evidence: simla-gazetteer-1904#p11}
+  - {id: patiala, name: Patiala, type: PrincelyState, aliases: [Patidla, Patiala State], evidence: simla-gazetteer-1904#p11}
+  - {id: kot-khai, name: Kot Khai, type: PrincelyState, aliases: [Kot Khai State], evidence: simla-gazetteer-1904#p13}
+  - {id: kotgarh, name: Kotgarh, type: Place, aliases: [Kotgurt, Kotgtiri], evidence: simla-gazetteer-1904#p13}
+  - {id: sabathu, name: Sabathu, type: ArchaeologicalSite, aliases: [Sabathii, Sabathu hill], evidence: simla-gazetteer-1904#p15}
+  - {id: sangri, name: Sangri, type: PrincelyState, aliases: [], evidence: igi-1908-vol22#p55}
+  - {id: gurkha-war, name: Gurkha War (1814-16), type: Event, aliases: [Gurkha war], evidence: simla-gazetteer-1904#p10}
+  - {id: transfer-baghat-keonthal-territory, name: Transfer of Baghat and Keonthal territory to Patiala, type: Event, aliases: [], evidence: simla-gazetteer-1904#p11}
+  - {id: transfer-of-kot-khai-1827, name: Transfer of Kot Khai to the British (1827), type: Event, aliases: [], evidence: simla-gazetteer-1904#p14}
+  - {id: david-ochterlony, name: David Ochterlony, type: BritishOfficial, aliases: [Sir David Ochterlony], evidence: simla-gazetteer-1904#p11}
+  - {id: bhagwan-singh, name: Bhagwan Singh, type: Ruler, aliases: [], evidence: simla-gazetteer-1904#p13}
+  - {id: lord-amherst, name: Lord Amherst, type: BritishOfficial, aliases: [Amherst], evidence: igi-1908-vol22#p383}
