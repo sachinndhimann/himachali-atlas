@@ -7,7 +7,7 @@
   "kind": "secondary",
   "license": "Public domain (Punjab Government publication, 1884; marked public domain by the Digital Library of India)",
   "url": "https://archive.org/details/in.ernet.dli.2015.281431",
-  "notes": "Chapter II, History. Text is the machine OCR of the Digital Library of India scan, kept as it reads, including OCR errors (for example 'Edja' for 'Raja'). Only excerpts from printed pages 35, 36, 37, 39, 40 and 44 are ingested. Quotes must match the OCR text.",
+  "notes": "Chapter II, History. Text is the machine OCR of the Digital Library of India scan, kept as it reads, including OCR errors (for example 'Edja' for 'Raja'). Only excerpts from printed pages 35, 36, 37, 39, 40, 44 and 46 are ingested. Quotes must match the OCR text.",
   "passages": [
     {
       "id": "p35",
@@ -43,6 +43,16 @@
       "id": "p44b",
       "page": "44",
       "text": "The district was visited by both the English travellers Forster and Moorcroft, during the period of native rule. Forster passed through it in 1783. His book of travels gives a vivid idea of the country at that time."
+    },
+    {
+      "id": "p44c",
+      "page": "44",
+      "text": "So strong was this feeling of disappointment, that three of the Kangra princes, as will be hereafter related, actually rose ia insurrection during the last Panjab war in 1848-49."
+    },
+    {
+      "id": "p46",
+      "page": "46",
+      "text": "In November of the same year, a band of four or five hundred plundering Sikhs under Basawa Singh besieged the fort of Pathiukot in the Gurdaspnr district, and before this insur- rection was finally quelled, intelligence was received that the Katoch chief had raised the standard of rebellion in the eastern extremity of the district. The insurgents were met by a well-directed volley ; their leader was Wounded, and after a short engagement they retreated and were chased by the British detachment to Within a few miles Of Tira. Two days afterwards the Raja’s followers deserted him, and he sent over word to the British camp that he was willing to give himself up. Next morning he was taken prisoner; the Fort of Riyah was dismantled, and four pieces of ordnance were seized."
     }
   ]
 }

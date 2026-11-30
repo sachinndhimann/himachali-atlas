@@ -52,3 +52,10 @@ claims:
      citation: kangra-gazetteer-1884#p44b, quote: "Forster passed through it in 1783", date: "1783"}
   - {subject: Kangra District, predicate: VISITED_BY, object: William Moorcroft, kind: Fact, confidence: 0.85,
      citation: kangra-gazetteer-1884#p44b, quote: "The district was visited by both the English travellers Forster and Moorcroft"}
+  # Rising of 1848-49 (pages 44, 46)
+  - {subject: Kangra hill rising (1848-49), predicate: BATTLE_OCCURRED_AT, object: Kangra District, kind: Fact, confidence: 0.85,
+     citation: kangra-gazetteer-1884#p44c, quote: "three of the Kangra princes, as will be hereafter related, actually rose ia insurrection during the last Panjab war in 1848-49", date: "1848"}
+  - {subject: Katoch dynasty, predicate: PARTICIPANT_IN, object: Kangra hill rising (1848-49), kind: Fact, confidence: 0.85,
+     citation: kangra-gazetteer-1884#p46, quote: "intelligence was received that the Katoch chief had raised the standard of rebellion", date: "1848"}
+  - {subject: British India, predicate: PARTICIPANT_IN, object: Kangra hill rising (1848-49), kind: Fact, confidence: 0.8,
+     citation: kangra-gazetteer-1884#p46, quote: "and were chased by the British detachment", date: "1848"}

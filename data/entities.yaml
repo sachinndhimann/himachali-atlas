@@ -56,3 +56,9 @@ entities:
   - {id: sidh-sen, name: Sidh Sen, type: Ruler, aliases: [Raja Sidh Sen], evidence: mandi-gazetteer-1920#p39}
   - {id: sidh-ganesh-temple, name: Temple of Sidh Ganesh, type: ArchaeologicalSite, aliases: [temple of Sidh Ganesh], evidence: mandi-gazetteer-1920#p39}
   - {id: shamsher-sen, name: Shamsher Sen, type: Ruler, aliases: [], evidence: mandi-gazetteer-1920#p40}
+  # Mandi 1840-1871 and the Kangra rising of 1848-49
+  - {id: sikh-expedition-mandi-1840, name: Sikh expedition to Mandi (1840), type: Event, aliases: [], evidence: mandi-gazetteer-1920#p50}
+  - {id: kamlah-fort, name: Kamlah fort, type: ArchaeologicalSite, aliases: [Kamlah], evidence: mandi-gazetteer-1920#p50}
+  - {id: john-lawrence, name: John Lawrence, type: BritishOfficial, aliases: [Mr. John Lawrence, Lord Lawrence], evidence: mandi-gazetteer-1920#p52}
+  - {id: lord-mayo, name: Lord Mayo, type: BritishOfficial, aliases: [Viceroy Lord Mayo], evidence: mandi-gazetteer-1920#p54}
+  - {id: kangra-rising-1848, name: Kangra hill rising (1848-49), type: Event, aliases: [], evidence: kangra-gazetteer-1884#p44c}

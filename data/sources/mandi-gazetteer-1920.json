@@ -7,7 +7,7 @@
   "kind": "secondary",
   "license": "Public domain (Punjab Government publication, 1920; marked out of copyright by the Digital Library of India)",
   "url": "https://archive.org/details/in.ernet.dli.2015.105638",
-  "notes": "Chapter I, Section C, History. Machine OCR of the Digital Library of India scan, kept as it reads, including OCR errors (for example 'sjn' for 'son'). Only excerpts from printed pages 30, 37, 39, 40 and 45 are ingested. Page 45 quotes William Moorcroft's travel narrative (1820) as printed in the gazetteer.",
+  "notes": "Chapter I, Section C, History. Machine OCR of the Digital Library of India scan, kept as it reads, including OCR errors (for example 'sjn' for 'son'). Only excerpts from printed pages 30, 37, 39, 40, 45, 50, 52 and 54 are ingested. Page 45 quotes William Moorcroft's travel narrative (1820) as printed in the gazetteer.",
   "passages": [
     {
       "id": "p30",
@@ -33,6 +33,22 @@
       "id": "p40",
       "page": "40",
       "text": "Shamsher Sen, A.D. 1727. He was the son of Shiv Jawala Sen and succeeded to the ga^di at the age of five, his reign being thus a very long one. During his minority the admin- istration was carried on by Mian Juppu, an illegitimate brother of Sidh Sen, and to him was entrusted the tutelage of the young Chief. Soon after his accession a matrimonial alliance was arranged between Shamsher Sen and a daughter of Raja Ugar Singh of Chamba (A.D. 1720-351."
+    },
+    {
+      "id": "p50",
+      "page": "50",
+      "text": "Accordingly in June 1840 a strong force under General Ventura was sent to Mandi and advanced to within seven miles of the capital. From there General Ventura sent to demand im- mediate payment of certain arrears of tribute, which formed the ostensible excuse for the expedition. This demand was at once complied with. Having paid the tribute, Balbir Sen was ordered to wait on the Sikh general in his camp, on the pretence of receiving a khilctt or dress of honour. On his arrival he was made prisoner and required to surrender all the forts in Mandi. Mandi town was occupied and Balbir Sen being helpless agreed to every demand, and the forts were surrendered after a feeble resistance. Even Kamlah was captured in November of the same year, after a three months’ siege. The Baja was sent as a prisoner to Amritsar and confined in the fort of Govindgarh."
+    },
+    {
+      "id": "p52",
+      "page": "52",
+      "text": "therefore, confirmed in his possessions, and on 24th October 1846 a sanad was granted him defining his rights and obligations By virtue of this sanad the suzerainty of Mandi State was finally transferred from the Sikh to the British Government. Mr. John Lawrence (afterwards Lord Lawrence) was then the Commissioner of Jullundur and Political Agent of the Hill States. In the autumn of 1846, he visited 'Mandi on his w r ay to Kulu and advised the Baja to make roads in the State.",
+      "note": "Printed page number is not legible in the OCR; 52 is read from the neighbouring leaves (pp. 50 and 54)."
+    },
+    {
+      "id": "p54",
+      "page": "54",
+      "text": "In October 1871 Lord Mayo, Viceroy of India, paid a visit to Mandi. His Excellency came via Bilaspur and Suket and the Nay a Mahal was prepared for his reception."
     }
   ]
 }
