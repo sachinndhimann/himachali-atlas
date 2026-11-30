@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: "3.13"
           cache: pip
-      - run: pip install -e ".[dev]"
+      - run: pip install -e ".[dev]" -r api/requirements.txt httpx
       - run: pytest -q
       - name: Build the graph from the data files
         run: histgraph build --fresh

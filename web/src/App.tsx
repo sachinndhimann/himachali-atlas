@@ -12,9 +12,12 @@ import Historian from "./pages/Historian";
 import Methodology from "./pages/Methodology";
 import Review from "./pages/Review";
 import MapPage from "./pages/Map";
+import Saved from "./pages/Saved";
+import { AuthProvider } from "./auth";
 
 export default function App() {
   return (
+    <AuthProvider>
     <AtlasProvider>
       <HashRouter>
         <Routes>
@@ -31,9 +34,11 @@ export default function App() {
             <Route path="methodology" element={<Methodology />} />
             <Route path="review" element={<Review />} />
             <Route path="map" element={<MapPage />} />
+            <Route path="saved" element={<Saved />} />
           </Route>
         </Routes>
       </HashRouter>
     </AtlasProvider>
+    </AuthProvider>
   );
 }

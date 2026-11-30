@@ -5,6 +5,7 @@ import { TYPE_META, displayStatus, idOf, yearOf } from "../meta";
 import GraphCanvas from "../components/GraphCanvas";
 import Receipt from "../components/Receipt";
 import TimelineStrip from "../components/TimelineStrip";
+import SaveButton from "../components/SaveButton";
 
 export default function EntityPage() {
   const { id = "" } = useParams();
@@ -36,7 +37,7 @@ export default function EntityPage() {
             <span className="chip">{claims.length} sourced links</span>
           </div>
           {e.aliases.length > 0 && <p className="muted">Also written {e.aliases.join(", ")}</p>}
-          <Link className="btn btn-brand" to={`/explore?focus=${e.id}`}>Explore in graph</Link>
+          <Link className="btn btn-brand" to={`/explore?focus=${e.id}`}>Explore in graph</Link> <SaveButton kind="entity" refId={e.id} />
         </div>
       </header>
       <div className="container entity-body">
