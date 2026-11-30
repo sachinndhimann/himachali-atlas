@@ -13,6 +13,7 @@ export const TYPE_META: Record<EntityType, { label: string; plural: string; colo
   Treaty: { label: "Treaty", plural: "Treaties", color: "#F2EBDD", shape: "diamond" },
   CulturalReligiousFigure: { label: "Cultural figure", plural: "Cultural figures", color: "#C99A9A", shape: "circle" },
   BritishOfficial: { label: "British official", plural: "British officials", color: "#B9BDB4", shape: "circle" },
+  Traveller: { label: "Traveller", plural: "Travellers", color: "#D0B27A", shape: "circle" },
   Document: { label: "Document", plural: "Archives & documents", color: "#9AA3A0", shape: "square" },
 };
 

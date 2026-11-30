@@ -43,7 +43,7 @@ cd web && npm install && npm run dev   # open http://localhost:5173
 3. **Review.** `histgraph review list`, then `histgraph review approve <id> --note "..."` or `reject`.
    Approving an Inferred link publishes it but it stays Inferred.
 
-The sample run gives 40 published claims, 10 held for review, and 3 rejected test claims that prove the gates work
+The sample run gives 46 published claims, 11 held for review, and 3 rejected test claims that prove the gates work
 (a misquote, a schema violation, and an invented ruler).
 
 ## Data sources in this MVP
@@ -57,7 +57,7 @@ taken from the Digital Library of India scan on the Internet Archive. The text i
 avoid damaged words. It covers Sansar Chand, the Sikh and Gurkha fight over Kangra in 1809, and Rihlu. Claims are in
 `data/claims/kangra-gazetteer.yaml`.
 
-Excerpts from the *Punjab States Gazetteers, Vol. XII-A: Mandi State* (1920), pp. 30, 37 and 45 (Narayan Sen, Shyam Sen, Gaur Sen, the Mughal and Sikh
+Excerpts from the *Punjab States Gazetteers, Vol. XII-A: Mandi State* (1920), pp. 30, 37, 39, 40 and 45 (Narayan Sen, Shyam Sen, Gaur Sen, Sidh Sen, Guru Gobind Singh's visit, the Mughal and Sikh
 links), from the same scan source. Claims are in `data/claims/mandi-gazetteer.yaml`.
 
 To add a source, drop a JSON file in `data/sources/` (see the existing ones: one object per passage with its page),
@@ -95,7 +95,7 @@ project's design doc.
 ## Ontology
 
 Entity types: Ruler, Dynasty, PrincelyState, Polity, Place, ArchaeologicalSite, Event, Treaty,
-CulturalReligiousFigure, BritishOfficial, Document. Relationship types (see `histgraph/ontology.py`): RULED_BY,
+CulturalReligiousFigure, BritishOfficial, Traveller, Document. Relationship types (see `histgraph/ontology.py`): RULED_BY,
 SIGNED_TREATY_WITH, BATTLE_OCCURRED_AT, ANCESTOR_OF, VISITED_BY, FOUNDED_BY, PARTICIPANT_IN, LOCATED_IN, DAMAGED_BY,
 TRIBUTARY_OF, UNDER_INFLUENCE_OF, SUCCEEDED_AS_RULER_OF, MEMBER_OF_DYNASTY, HEADQUARTERS_OF, RECORDED_IN,
 CONSEQUENCE_OF.

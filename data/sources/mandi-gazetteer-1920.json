@@ -7,7 +7,7 @@
   "kind": "secondary",
   "license": "Public domain (Punjab Government publication, 1920; marked out of copyright by the Digital Library of India)",
   "url": "https://archive.org/details/in.ernet.dli.2015.105638",
-  "notes": "Chapter I, Section C, History. Machine OCR of the Digital Library of India scan, kept as it reads, including OCR errors (for example 'sjn' for 'son'). Only excerpts from printed pages 30, 37 and 45 are ingested. Page 45 quotes William Moorcroft's travel narrative (1820) as printed in the gazetteer.",
+  "notes": "Chapter I, Section C, History. Machine OCR of the Digital Library of India scan, kept as it reads, including OCR errors (for example 'sjn' for 'son'). Only excerpts from printed pages 30, 37, 39, 40 and 45 are ingested. Page 45 quotes William Moorcroft's travel narrative (1820) as printed in the gazetteer.",
   "passages": [
     {
       "id": "p30",
@@ -23,6 +23,16 @@
       "id": "p45",
       "page": "45",
       "text": "William Moorcroft, the traveller, was the first European to visit Mandi, in March 1820. He came by way of Bilaspur and Suket. “ In the evening the messenger returned with informa- tion that some Sikhs, who were at Mandi for the purpose of re- ceiving tribute, had threatened the Raja with the displeasure of Ranjit Singh if he suffered us to pass through his country, and shortly afterwards came a letter from the Sikh Sirddrs desiring us to remain where we were until an answer from their master, to whom information of our coming had been communi- cated, could be received.”"
+    },
+    {
+      "id": "p39",
+      "page": "39",
+      "text": "GuruGobind Singh is said to have visited Mandi in the reign of Sidh Sen, towards the end of the 17th century. He was on his way back from Kulu, where he had gone to ask help against the Muhammadans, and was badly treated and imprisoned in a cage. The Mandi Raja gave him an honourable reception and entertained him hospitably. Mr. Vigne, the traveller, who visited Mandi soon after the accession of Raja Balbir Sen in 1S>9, states that, for some super- stitious notion connected with the saying of the Guru, no servant of Ranjit Singh had ever been sent to Mandi. Sidh Sen is believed to have been of enormous stature and some clothes said to have been his are still preserved in the Mandi palace, which could only have been worn by a giant. He built the temple of Sidh Ganesh, two miles from Mandi, and that of Sidhbhadra near the river. His reign lasted for f orty-one years and he is said to have been a hundred years old at the time of his death."
+    },
+    {
+      "id": "p40",
+      "page": "40",
+      "text": "Shamsher Sen, A.D. 1727. He was the son of Shiv Jawala Sen and succeeded to the ga^di at the age of five, his reign being thus a very long one. During his minority the admin- istration was carried on by Mian Juppu, an illegitimate brother of Sidh Sen, and to him was entrusted the tutelage of the young Chief. Soon after his accession a matrimonial alliance was arranged between Shamsher Sen and a daughter of Raja Ugar Singh of Chamba (A.D. 1720-351."
     }
   ]
 }

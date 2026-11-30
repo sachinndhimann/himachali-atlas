@@ -20,3 +20,14 @@ claims:
      citation: mandi-gazetteer-1920#p37, quote: "A Mughal army under Jafir Beg also invaded Mandi in this reign"}
   - {subject: Mandi State, predicate: TRIBUTARY_OF, object: Sikh power, kind: Fact, confidence: 0.85,
      citation: mandi-gazetteer-1920#p45, quote: "some Sikhs, who were at Mandi for the purpose of re- ceiving tribute", date: "1820"}
+  - {subject: Mandi State, predicate: VISITED_BY, object: William Moorcroft, kind: Fact, confidence: 0.9,
+     citation: mandi-gazetteer-1920#p45, quote: "William Moorcroft, the traveller, was the first European to visit Mandi, in March 1820", date: "1820-03"}
+  - {subject: Mandi State, predicate: VISITED_BY, object: Vigne, kind: Fact, confidence: 0.85,
+     citation: mandi-gazetteer-1920#p39, quote: "Mr. Vigne, the traveller, who visited Mandi soon after the accession of Raja Balbir Sen"}
+  - {subject: Mandi State, predicate: VISITED_BY, object: Guru Gobind Singh, kind: Fact, confidence: 0.7,
+     citation: mandi-gazetteer-1920#p39, quote: "GuruGobind Singh is said to have visited Mandi in the reign of Sidh Sen",
+     note: "A tradition ('is said to'), so the confidence is held below the publishing threshold for review."}
+  - {subject: Temple of Sidh Ganesh, predicate: FOUNDED_BY, object: Sidh Sen, kind: Fact, confidence: 0.85,
+     citation: mandi-gazetteer-1920#p39, quote: "He built the temple of Sidh Ganesh, two miles from Mandi"}
+  - {subject: Shamsher Sen, predicate: SUCCEEDED_AS_RULER_OF, object: Mandi State, kind: Fact, confidence: 0.8,
+     citation: mandi-gazetteer-1920#p40, quote: "He was the son of Shiv Jawala Sen and succeeded to the ga^di at the age of five", date: "1727"}

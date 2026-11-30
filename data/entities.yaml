@@ -48,3 +48,11 @@ entities:
   - {id: gaur-sen, name: Gaur Sen, type: Ruler, aliases: [], evidence: mandi-gazetteer-1920#p37}
   - {id: battle-of-lohara, name: Battle of Lohara, type: Event, aliases: [battle of Loliara], evidence: mandi-gazetteer-1920#p37}
   - {id: mughal-invasion-of-mandi, name: Mughal invasion of Mandi under Jafir Beg, type: Event, aliases: [], evidence: mandi-gazetteer-1920#p37}
+  # Travellers and further Mandi figures
+  - {id: moorcroft, name: William Moorcroft, type: Traveller, aliases: [Moorcroft, Mr. Moorcroft], evidence: mandi-gazetteer-1920#p45}
+  - {id: forster, name: Forster, type: Traveller, aliases: [Mr. Forster], evidence: kangra-gazetteer-1884#p44b}
+  - {id: vigne, name: Vigne, type: Traveller, aliases: [Mr. Vigne], evidence: mandi-gazetteer-1920#p39}
+  - {id: guru-gobind-singh, name: Guru Gobind Singh, type: CulturalReligiousFigure, aliases: [GuruGobind Singh, the Guru], evidence: mandi-gazetteer-1920#p39}
+  - {id: sidh-sen, name: Sidh Sen, type: Ruler, aliases: [Raja Sidh Sen], evidence: mandi-gazetteer-1920#p39}
+  - {id: sidh-ganesh-temple, name: Temple of Sidh Ganesh, type: ArchaeologicalSite, aliases: [temple of Sidh Ganesh], evidence: mandi-gazetteer-1920#p39}
+  - {id: shamsher-sen, name: Shamsher Sen, type: Ruler, aliases: [], evidence: mandi-gazetteer-1920#p40}

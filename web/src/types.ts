@@ -1,6 +1,6 @@
 export type EntityType =
   | "Ruler" | "Dynasty" | "PrincelyState" | "Polity" | "Place" | "ArchaeologicalSite"
-  | "Event" | "Treaty" | "CulturalReligiousFigure" | "BritishOfficial" | "Document";
+  | "Event" | "Treaty" | "CulturalReligiousFigure" | "BritishOfficial" | "Traveller" | "Document";
 
 export interface GateResult { gate: string; ok: boolean; detail: string }
 

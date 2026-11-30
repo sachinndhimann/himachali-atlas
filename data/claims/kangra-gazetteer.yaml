@@ -47,3 +47,8 @@ claims:
   - {subject: Hari Chand, predicate: MEMBER_OF_DYNASTY, object: Katoch dynasty, kind: Inferred, confidence: 0.8,
      citation: kangra-gazetteer-1884#p35, quote: "the younger brother sat, by an accident, on the hereditary throne of the Katochs",
      rationale: "The passage says Hari Chand's brother took the Katoch throne, which makes Hari Chand a member of the family, but the text does not say it of him outright."}
+  # Travellers (page 44)
+  - {subject: Kangra District, predicate: VISITED_BY, object: Forster, kind: Fact, confidence: 0.9,
+     citation: kangra-gazetteer-1884#p44b, quote: "Forster passed through it in 1783", date: "1783"}
+  - {subject: Kangra District, predicate: VISITED_BY, object: William Moorcroft, kind: Fact, confidence: 0.85,
+     citation: kangra-gazetteer-1884#p44b, quote: "The district was visited by both the English travellers Forster and Moorcroft"}

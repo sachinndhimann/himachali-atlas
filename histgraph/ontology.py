@@ -21,6 +21,7 @@ class EntityType(str, Enum):
     TREATY = "Treaty"
     FIGURE = "CulturalReligiousFigure"
     OFFICIAL = "BritishOfficial"
+    TRAVELLER = "Traveller"          # explorers, pilgrims and merchants who left an account of a place
     DOCUMENT = "Document"            # copper plates, chronicles, gazetteers as objects
 
 
@@ -62,7 +63,7 @@ PREDICATES: dict[str, Predicate] = {
         Predicate("ANCESTOR_OF", "Ruler or dynasty is an ancestor of another ruler.",
                   (T.RULER, T.DYNASTY), (T.RULER,)),
         Predicate("VISITED_BY", "Place was visited by a person.",
-                  _ANY_PLACE, (T.RULER, T.FIGURE, T.OFFICIAL)),
+                  _ANY_PLACE, (T.RULER, T.FIGURE, T.OFFICIAL, T.TRAVELLER)),
         # Supporting relationships needed to say what the sources actually say
         Predicate("FOUNDED_BY", "State, dynasty or place was founded by a person.",
                   (T.STATE, T.DYNASTY, T.PLACE, T.SITE), (T.RULER, T.FIGURE, T.OFFICIAL)),
