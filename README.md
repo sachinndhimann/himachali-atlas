@@ -114,3 +114,11 @@ CONSEQUENCE_OF.
 
 Map (waits for sourced coordinates), OCR ingestion of scanned gazetteers, page images, accounts, the admin review UI
 in the browser, the AI Historian endpoint, disputed-claim handling, and everything in the monetization roadmap.
+
+## Accounts (free tier)
+
+The evidence, graph, map and the graph.json download stay public with no sign-in. Signing in with
+Google adds a private "My atlas": saved people, places, sources and claims with your own notes.
+The accounts service is `api/` (FastAPI, deployed as a second Vercel service at `/api`). It is off
+until `GOOGLE_CLIENT_ID`, `SESSION_SECRET` and `DATABASE_URL` are set; see `api/.env.example`. Where it
+is off, the atlas works exactly as before and the sign-in button does not appear.

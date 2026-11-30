@@ -298,3 +298,18 @@ main { flex: 1; }
   .map-layout { grid-template-columns: 1fr; }
   .map-frame { height: 360px; }
 }
+
+/* Accounts */
+.account-menu { display: flex; align-items: center; gap: var(--s2); white-space: nowrap; }
+.account-link { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; font-weight: 600; }
+.account-link img { border-radius: 50%; }
+.account-out { padding: 6px 12px; }
+.account-signin { min-height: 32px; }
+.saved-list { list-style: none; padding: 0; margin: 0 0 var(--s4); display: grid; gap: var(--s3); }
+.saved-row { padding: var(--s3); display: grid; gap: var(--s2); }
+.saved-head { display: flex; align-items: center; gap: var(--s2); font-weight: 600; }
+.saved-row textarea { width: 100%; font: inherit; padding: 8px 10px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--paper); color: var(--ink); resize: vertical; }
+.saved-actions { display: flex; gap: var(--s2); flex-wrap: wrap; }
+@media (max-width: 720px) { .account-out { display: none; } .topbar-inner { flex-wrap: wrap; } }
+.saved-list { margin-top: var(--s4); }
+.mainnav a { white-space: nowrap; }

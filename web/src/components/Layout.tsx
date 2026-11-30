@@ -1,6 +1,7 @@
 import React from "react";
 import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 import SearchBox from "./SearchBox";
+import AccountMenu from "./AccountMenu";
 
 const NAV = [
   { to: "/explore", label: "Explore", icon: "M12 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4Zm-7 12a2 2 0 1 1 0 4 2 2 0 0 1 0-4Zm14 0a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM11 7l-5 8m7-8 5 8M7 17h10" },
@@ -49,6 +50,7 @@ export default function Layout() {
             ))}
           </nav>
           <div className="topbar-search"><SearchBox compact /></div>
+          <AccountMenu />
         </div>
       </header>
       <main id="main"><Outlet /></main>

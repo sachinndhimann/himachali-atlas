@@ -4,6 +4,7 @@ import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 import { useAtlas } from "../data";
 import type { Place } from "../types";
+import SaveButton from "../components/SaveButton";
 
 const HIMACHAL: L.LatLngBoundsExpression = [[30.4, 75.6], [33.2, 79.0]];
 
@@ -69,6 +70,7 @@ export default function MapPage() {
               <blockquote className="map-quote">“{current.quote}”</blockquote>
               <p className="muted small">{current.citation}</p>
               {current.url && <p className="small"><a href={current.url} target="_blank" rel="noreferrer">Open the scan on the Internet Archive</a></p>}
+              <p><SaveButton kind="place" refId={current.id} /></p>
               {current.entity && byId[current.entity] && <p className="small">In the graph: <Link to={`/entity/${current.entity}`}>{byId[current.entity].name}</Link></p>}
               {current.status !== "published" && (
                 <p className="map-held"><strong>Held.</strong> {current.gate_log.filter((g) => !g.ok).map((g) => g.detail).join("; ")}. {current.note}</p>
