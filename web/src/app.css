@@ -314,14 +314,30 @@ main { flex: 1; }
 .saved-list { margin-top: var(--s4); }
 .mainnav a { white-space: nowrap; }
 
-/* Dark "void" graph surfaces: near-black ground, soft vignette, glowing nodes */
+/* Graph surfaces. Three looks, chosen with data-gtheme on <html>: pahari (default), parchment, night. */
 :root { --void: #060807; --gold: #e3be7b; }
-.graph-frame, .hero-graph, .explore { background: radial-gradient(ellipse 80% 70% at 50% 45%, #121712 0%, #0a0d0b 55%, var(--void) 100%); }
 .graph-canvas { background-image: none; }
-.graph-frame::after, .hero-graph::after, .explore::after { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 1; background: radial-gradient(ellipse 75% 70% at 50% 50%, transparent 55%, rgba(0, 0, 0, 0.55) 100%); }
+.graph-frame::after, .hero-graph::after, .explore::after { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 1; }
+
+/* Pahari: lapis ground, gold-leaf contour lines, a soft vignette */
+:root, :root[data-gtheme="pahari"] { --g-ground: #1a2250; --g-ink: #f1e8d0; --g-muted: #aeb4d2; --g-panel: rgba(21, 28, 66, 0.92); --g-line: rgba(241, 232, 208, 0.22); --g-accent: #e0b65c; }
+.graph-frame, .hero-graph, .explore { --canvas: var(--g-ground); --canvas-ink: var(--g-ink); --canvas-muted: var(--g-muted); background: url(/contours-gold.svg) center / cover no-repeat, radial-gradient(ellipse 85% 75% at 50% 45%, #232d66 0%, #19214d 58%, #0f1536 100%); border-color: var(--g-line); }
+.graph-frame::after, .hero-graph::after, .explore::after { background: radial-gradient(ellipse 80% 75% at 50% 50%, transparent 60%, rgba(8, 11, 32, 0.5) 100%); }
+:root[data-gtheme="pahari"] .hero { background: #151b45; }
+
+/* Parchment: aged paper, ink contour lines */
+:root[data-gtheme="parchment"] { --g-ground: #efe3c8; --g-ink: #2b2118; --g-muted: #6b5a44; --g-panel: rgba(247, 239, 219, 0.95); --g-line: rgba(70, 48, 24, 0.28); --g-accent: #8c2f1b; }
+:root[data-gtheme="parchment"] .graph-frame, :root[data-gtheme="parchment"] .hero-graph, :root[data-gtheme="parchment"] .explore {
+  background: url(/contours-ink.svg) center / cover no-repeat, radial-gradient(ellipse 85% 75% at 50% 45%, #f6ecd3 0%, #eee0c1 62%, #e1d0aa 100%); }
+:root[data-gtheme="parchment"] .graph-frame::after, :root[data-gtheme="parchment"] .hero-graph::after, :root[data-gtheme="parchment"] .explore::after { background: radial-gradient(ellipse 80% 75% at 50% 50%, transparent 62%, rgba(120, 84, 36, 0.22) 100%); }
+
+/* Night: the original near-black ground with glowing nodes */
+:root[data-gtheme="night"] { --g-ground: #0a0d0b; --g-ink: #ece6d9; --g-muted: #a9b3a8; --g-panel: rgba(30, 43, 35, 0.95); --g-line: rgba(236, 230, 217, 0.22); --g-accent: #e3be7b; }
+:root[data-gtheme="night"] .graph-frame, :root[data-gtheme="night"] .hero-graph, :root[data-gtheme="night"] .explore { background: radial-gradient(ellipse 80% 70% at 50% 45%, #121712 0%, #0a0d0b 55%, var(--void) 100%); border-color: rgba(242, 235, 221, 0.14); }
+:root[data-gtheme="night"] .graph-frame::after, :root[data-gtheme="night"] .hero-graph::after, :root[data-gtheme="night"] .explore::after { background: radial-gradient(ellipse 75% 70% at 50% 50%, transparent 55%, rgba(0, 0, 0, 0.55) 100%); }
+
 .explore > * { z-index: 2; }
 .explore::after { z-index: 1; }
-.hero h1 em, .gold-em { color: var(--gold); font-style: italic; font-weight: 500; }
 
 /* MCP response card */
 .mcp-card { width: 360px; padding: 14px 16px 12px; border-radius: 10px; background: rgba(14, 18, 16, 0.78); border: 1px solid rgba(227, 190, 123, 0.18); backdrop-filter: blur(6px); color: #ece6d9; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
@@ -361,3 +377,20 @@ main { flex: 1; }
 .tl-tip-more { margin-top: 4px; color: var(--canvas-muted); font-size: 12px; }
 .tl-tip-src { margin-top: 6px; font-size: 11.5px; color: var(--canvas-muted); }
 @media (max-width: 720px) { .tl-hint { display: none; } .tl-tip { max-width: 220px; } }
+
+/* Chrome that floats over the graph follows the theme */
+.tool-btn, .seg button { border-color: var(--g-line); background: var(--g-panel); color: var(--g-ink); }
+.filter-drawer { background: var(--g-panel); border-color: var(--g-line); color: var(--g-ink); }
+.graph-legend .legend-sep { background: var(--g-line); }
+.graph-legend, .hero-graph-note { color: var(--g-muted); }
+.explore-caption { color: var(--g-ink); }
+.explore-caption em, .hero h1 em, .gold-em { color: var(--g-accent); font-style: italic; font-weight: 500; }
+.mcp-card { background: var(--g-panel); border-color: var(--g-line); color: var(--g-ink); }
+.mcp-title, .mcp-fact { color: var(--g-ink); }
+.mcp-head, .mcp-call, .mcp-more { color: var(--g-muted); }
+.mcp-rows li { border-top-color: var(--g-line); }
+.mcp-ref { color: var(--g-accent); }
+.look-seg { display: inline-flex; }
+.look-seg button { padding: 8px 12px; font-size: 13px; }
+.hero-look { position: absolute; right: 12px; bottom: 10px; z-index: 3; }
+.hero-look .seg button { padding: 4px 9px; font-size: 12px; }
