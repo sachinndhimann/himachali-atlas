@@ -9,7 +9,7 @@ entities:
   - {id: bajreshri-temple, name: Temple of Devi Bajreshri, type: ArchaeologicalSite, aliases: [Devi Bajreshri temple, Bajreshwari temple], evidence: eb1911-kangra#p1}
   - {id: katoch, name: Katoch dynasty, type: Dynasty, aliases: [Katoch rajas, Katoch], evidence: eb1911-kangra#p1}
   - {id: mahmud-of-ghazni, name: Mahmud of Ghazni, type: Ruler, aliases: [Mahmud Ghaznavi], evidence: eb1911-kangra#p1}
-  - {id: feroz-shah, name: Feroz Shah, type: Ruler, aliases: [Firoz Shah Tughlaq, Feroz Shah Tughlaq], evidence: eb1911-kangra#p1}
+  - {id: feroz-shah, name: Feroz Shah, type: Ruler, aliases: [Firoz Shah Tughlaq, Feroz Shah Tughlaq, Firoz], evidence: eb1911-kangra#p1}
   - {id: capture-of-kangra-1009, name: Capture of Kangra Fort (1009), type: Event, aliases: [], evidence: eb1911-kangra#p1}
   - {id: plunder-of-kangra-1360, name: Plunder of Kangra (1360), type: Event, aliases: [], evidence: eb1911-kangra#p1}
   - {id: kangra-earthquake-1905, name: Kangra earthquake (4 April 1905), type: Event, aliases: [1905 Kangra earthquake], evidence: eb1911-kangra#p1}
@@ -21,7 +21,7 @@ entities:
   - {id: mandi-town, name: Mandi (town), type: Place, aliases: [town of Mandi], evidence: eb1911-mandi#p2}
   - {id: chamba-state, name: Chamba State, type: PrincelyState, aliases: [Chamba], evidence: eb1911-chamba#p1}
   - {id: kashmir, name: Kashmir, type: Polity, aliases: [], evidence: eb1911-chamba#p2}
-  - {id: mughal-empire, name: Mughal Empire, type: Polity, aliases: [Mogul empire, Mughals], evidence: eb1911-chamba#p2}
+  - {id: mughal-empire, name: Mughal Empire, type: Polity, aliases: [Mogul empire, Mughals, Mughal power, Imperial power], evidence: eb1911-chamba#p2}
   - {id: chamba-rajas, name: Rajas of Chamba, type: Dynasty, aliases: [line of the rajas of Chamba], evidence: eb1911-chamba#p2}
   - {id: marut, name: Marut, type: Ruler, aliases: [Raja Marut, Maru], evidence: eb1911-chamba#p2}
   - {id: bhuri-singh, name: Bhuri Singh, type: Ruler, aliases: [Raja Bhuri Singh], evidence: eb1911-chamba#p2}
@@ -34,3 +34,9 @@ entities:
   - {id: gurkhas, name: Gurkhas, type: Polity, aliases: [Gurkha army], evidence: kangra-gazetteer-1884#p40}
   - {id: battle-of-kangra-1809, name: Battle of Kangra (August 1809), type: Event, aliases: [], evidence: kangra-gazetteer-1884#p40}
   - {id: rihlu, name: Rihlu, type: Place, aliases: [taluka Rihlu], evidence: kangra-gazetteer-1884#p44}
+  - {id: akbar, name: Akbar, type: Ruler, aliases: [Great Akbar], evidence: kangra-gazetteer-1884#p37}
+  - {id: jahangir, name: Jahangir, type: Ruler, aliases: [Emperor Jahangir], evidence: kangra-gazetteer-1884#p37}
+  - {id: dharm-chand, name: Dharm Chand, type: Ruler, aliases: [], evidence: kangra-gazetteer-1884#p37}
+  - {id: akbar-expedition-kangra-1556, name: Akbar's expedition against Kangra (1556), type: Event, aliases: [], evidence: kangra-gazetteer-1884#p37}
+  - {id: hari-chand, name: Hari Chand, type: Ruler, aliases: [], evidence: kangra-gazetteer-1884#p35}
+  - {id: haripur, name: Haripur, type: Place, aliases: [Goler], evidence: kangra-gazetteer-1884#p35}

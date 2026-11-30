@@ -26,3 +26,24 @@ claims:
   - {subject: Chamba State, predicate: TRIBUTARY_OF, object: Sikh power, kind: Inferred, confidence: 0.7,
      citation: kangra-gazetteer-1884#p44, quote: "Chamba keeps tbe rest of her territory, subject to a yearly tribute.",
      rationale: "The sentence follows Ranjit Singh's annexation of Rihlu, but does not name who receives the tribute."}
+  # Pages 35-37
+  - {subject: Mahmud of Ghazni, predicate: PARTICIPANT_IN, object: Capture of Kangra Fort (1009), kind: Fact, confidence: 0.95,
+     citation: kangra-gazetteer-1884#p36, quote: "he suddenly appeared at Kangra, seized the fort, and plundered the temple", date: "1009"}
+  - {subject: Feroz Shah, predicate: PARTICIPANT_IN, object: Plunder of Kangra (1360), kind: Fact, confidence: 0.85,
+     citation: kangra-gazetteer-1884#p37, quote: "the temple was again given over to plunder and desecration",
+     note: "The year is damaged in the OCR ('I860'); 1360 is read from the 28-years-later date of 1388 on the same page and from the Britannica entry.", date: "1360"}
+  - {subject: Kangra Fort, predicate: RULED_BY, object: Mughal Empire, kind: Fact, confidence: 0.8,
+     citation: kangra-gazetteer-1884#p37, quote: "In his reign the fort of Kangra was permanently occupied by Imperial troops"}
+  - {subject: Akbar, predicate: PARTICIPANT_IN, object: Akbar's expedition against Kangra (1556), kind: Fact, confidence: 0.9,
+     citation: kangra-gazetteer-1884#p37, quote: "the young Emperor himself headed an expedition against Kangra", date: "1556"}
+  - {subject: Akbar's expedition against Kangra (1556), predicate: BATTLE_OCCURRED_AT, object: Kangra, kind: Fact, confidence: 0.85,
+     citation: kangra-gazetteer-1884#p37, quote: "the young Emperor himself headed an expedition against Kangra", date: "1556"}
+  - {subject: Dharm Chand, predicate: MEMBER_OF_DYNASTY, object: Katoch dynasty, kind: Fact, confidence: 0.9,
+     citation: kangra-gazetteer-1884#p37, quote: "receiving the Katoch Chief, Dharm Chand, with favour and liberality"}
+  - {subject: Kangra, predicate: VISITED_BY, object: Jahangir, kind: Fact, confidence: 0.85,
+     citation: kangra-gazetteer-1884#p37, quote: "A gate of the town of Kangra is still called, in memory of this visit, the Jahangiri"}
+  - {subject: Haripur, predicate: FOUNDED_BY, object: Hari Chand, kind: Fact, confidence: 0.9,
+     citation: kangra-gazetteer-1884#p35, quote: "he built the town and fortress of Haripur, called after himself"}
+  - {subject: Hari Chand, predicate: MEMBER_OF_DYNASTY, object: Katoch dynasty, kind: Inferred, confidence: 0.8,
+     citation: kangra-gazetteer-1884#p35, quote: "the younger brother sat, by an accident, on the hereditary throne of the Katochs",
+     rationale: "The passage says Hari Chand's brother took the Katoch throne, which makes Hari Chand a member of the family, but the text does not say it of him outright."}
