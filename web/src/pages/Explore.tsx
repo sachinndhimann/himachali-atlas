@@ -6,11 +6,14 @@ import GraphCanvas from "../components/GraphCanvas";
 import Receipt, { StatusChip } from "../components/Receipt";
 import SearchBox from "../components/SearchBox";
 import McpCard from "../components/McpCard";
+import LookSwitch from "../components/LookSwitch";
+import { useGraphTheme } from "../graphTheme";
 import type { Claim, DisplayStatus, EntityType } from "../types";
 
 const ALL_STATUSES: DisplayStatus[] = ["verified", "linked", "inferred", "review"];
 
 export default function Explore() {
+  const theme = useGraphTheme();
   const { graph, byId, claimsOf } = useAtlas();
   const [params, setParams] = useSearchParams();
   const presentTypes = useMemo(() => [...new Set(graph.nodes.map((n) => n.type))] as EntityType[], [graph]);
@@ -64,8 +67,9 @@ export default function Explore() {
         <button className="tool-btn" onClick={() => setFiltersOpen((o) => !o)} aria-expanded={filtersOpen}>Filters</button>
         <div className="seg" role="group" aria-label="View">
           <button className={mode === "2d" ? "on" : ""} onClick={() => setMode("2d")}>2D</button>
-          <button className={mode === "3d" ? "on" : ""} onClick={() => setMode("3d")} title="Galaxy view">3D</button>
+          <button className={mode === "3d" ? "on" : ""} onClick={() => setMode("3d")} title="3D view">3D</button>
         </div>
+        <LookSwitch />
         <button className="tool-btn" onClick={() => { pickNode(null); setTypes(new Set(presentTypes)); setStatuses(new Set(ALL_STATUSES)); }}>Reset</button>
       </div>
 
@@ -75,7 +79,7 @@ export default function Explore() {
           {presentTypes.map((t) => (
             <label key={t} className={highlightTypes?.has(t) ? "hl" : ""}>
               <input type="checkbox" checked={types.has(t)} onChange={() => toggle(types, t, setTypes)} />
-              <span className="dot" style={{ background: TYPE_META[t].color }} /> {TYPE_META[t].label}
+              <span className="dot" style={{ background: theme.type[t] }} /> {TYPE_META[t].label}
             </label>
           ))}
           <h3>Verification</h3>
@@ -90,10 +94,10 @@ export default function Explore() {
       )}
 
       <div className="graph-legend" aria-hidden="true">
-        {presentTypes.map((t) => <span key={t}><i className="dot" style={{ background: TYPE_META[t].color }} />{TYPE_META[t].label}</span>)}
+        {presentTypes.map((t) => <span key={t}><i className="dot" style={{ background: theme.type[t] }} />{TYPE_META[t].label}</span>)}
         <span className="legend-sep" />
         {ALL_STATUSES.map((s) => (
-          <span key={s}><svg width="18" height="4"><line x1="0" y1="2" x2="18" y2="2" stroke={STATUS_META[s].color} strokeWidth="2" strokeDasharray={STATUS_META[s].dash?.join(" ")} /></svg>{STATUS_META[s].label}</span>
+          <span key={s}><svg width="18" height="4"><line x1="0" y1="2" x2="18" y2="2" stroke={theme.status[s]} strokeWidth="2" strokeDasharray={STATUS_META[s].dash?.join(" ")} /></svg>{STATUS_META[s].label}</span>
         ))}
       </div>
 

@@ -3,6 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { useAtlas } from "../data";
 import { TYPE_META, displayStatus, yearOf } from "../meta";
 import GraphCanvas from "../components/GraphCanvas";
+import LookSwitch from "../components/LookSwitch";
 import SearchBox from "../components/SearchBox";
 import Receipt, { StatusLegend } from "../components/Receipt";
 import TimelineStrip from "../components/TimelineStrip";
@@ -53,6 +54,7 @@ export default function Home() {
           </div>
           <div className="hero-graph" aria-label="A live view of the knowledge graph">
             <GraphCanvas nodes={graph.nodes} links={published} showLabels="all" interactive={false} />
+            <div className="hero-look"><LookSwitch /></div>
             <p className="hero-graph-note">{graph.nodes.length} entities · {published.length} sourced links</p>
           </div>
         </div>
