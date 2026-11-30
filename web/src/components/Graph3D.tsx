@@ -1,4 +1,6 @@
-import React, { useCallback } from "react";
+import React, { useCallback, useEffect, useRef } from "react";
+// @ts-ignore no bundled types
+import { forceX, forceY, forceZ } from "d3-force-3d";
 import ForceGraph3D from "react-force-graph-3d";
 import SpriteText from "three-spritetext";
 import { STATUS_META, TYPE_META, displayStatus } from "../meta";
@@ -9,6 +11,17 @@ export default function Graph3D({ data, width, height, selectedId, onSelectNode,
   data: { nodes: any[]; links: any[] }; width: number; height: number; selectedId: string | null;
   onSelectNode: (id: string) => void; onSelectLink: (c: Claim) => void;
 }) {
+  const ref = useRef<any>(null);
+  useEffect(() => {
+    const fg = ref.current;
+    if (!fg) return;
+    // pull loose clusters toward the centre so the galaxy stays compact
+    fg.d3Force("x", forceX(0).strength(0.08));
+    fg.d3Force("y", forceY(0).strength(0.08));
+    fg.d3Force("z", forceZ(0).strength(0.08));
+    fg.d3ReheatSimulation();
+  }, [data]);
+
   const nodeThreeObject = useCallback((node: any) => {
     const label = new SpriteText(node.name);
     label.color = node.id === selectedId ? "#F2EBDD" : TYPE_META[node.type as keyof typeof TYPE_META].color;
@@ -21,7 +34,10 @@ export default function Graph3D({ data, width, height, selectedId, onSelectNode,
 
   return (
     <ForceGraph3D
+      ref={ref}
       graphData={data}
+      cooldownTicks={120}
+      onEngineStop={() => ref.current?.zoomToFit(600, 20)}
       width={width}
       height={height}
       backgroundColor="#1E2B23"

@@ -16,7 +16,7 @@
     "react-force-graph-2d": "1.25.5",
     "react-force-graph-3d": "1.26.1",
     "react-router-dom": "6.28.0",
-    "three": "0.170.0",
+    "three": "0.187.0",
     "three-spritetext": "1.9.3"
   },
   "devDependencies": {
