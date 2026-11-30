@@ -4,6 +4,7 @@ import ForceGraph2D from "react-force-graph-2d";
 import { forceX, forceY } from "d3-force-3d";
 import { STATUS_META, TYPE_META, displayStatus, idOf, predicateLabel } from "../meta";
 import type { Claim, Entity } from "../types";
+import { DARK_LINK, GOLD, curveOf, degreeMap, hubSet, isHeld, rgba } from "../graphStyle";
 
 const ForceGraph3D = lazy(() => import("./Graph3D"));
 
@@ -52,11 +53,8 @@ export default function GraphCanvas({
     links: links.map((l) => ({ ...l, source: idOf(l.source), target: idOf(l.target) })),
   }), [nodes, links]);
 
-  const degree = useMemo(() => {
-    const d: Record<string, number> = {};
-    data.links.forEach((l) => { d[l.source as string] = (d[l.source as string] ?? 0) + 1; d[l.target as string] = (d[l.target as string] ?? 0) + 1; });
-    return d;
-  }, [data]);
+  const degree = useMemo(() => degreeMap(data.links), [data]);
+  const hubs = useMemo(() => hubSet(degree, data.nodes.length, interactive ? 9 : 4), [degree, data.nodes.length, interactive]);
 
   const focus = selectedId ?? hover;
   const neighbours = useMemo(() => {
@@ -73,8 +71,8 @@ export default function GraphCanvas({
   useEffect(() => {
     const fg = fgRef.current;
     if (!fg || mode !== "2d") return;
-    fg.d3Force("charge")?.strength(-140);
-    fg.d3Force("link")?.distance(50);
+    fg.d3Force("charge")?.strength(-170);
+    fg.d3Force("link")?.distance(46);
     // gentle pull to the centre keeps unconnected clusters on screen
     fg.d3Force("x", forceX(0).strength(0.06));
     fg.d3Force("y", forceY(0).strength(0.06));
@@ -99,33 +97,51 @@ export default function GraphCanvas({
   const linkLit = useCallback((l: Claim) => !focus || idOf(l.source) === focus || idOf(l.target) === focus, [focus]);
 
   const nodeCanvasObject = useCallback((node: any, ctx: CanvasRenderingContext2D, scale: number) => {
+    if (!Number.isFinite(node.x) || !Number.isFinite(node.y)) return; // not laid out yet
     const meta = TYPE_META[node.type as keyof typeof TYPE_META];
-    const r = 4 + Math.sqrt(degree[node.id] ?? 0) * 1.6;
+    const hub = hubs.has(node.id);
     const lit = isLit(node.id);
-    ctx.globalAlpha = lit ? 1 : 0.15;
+    const r = hub ? 4.2 + Math.sqrt(degree[node.id] ?? 0) * 1.5 : 2.4 + Math.sqrt(degree[node.id] ?? 0) * 1.0;
+    const color = hub ? GOLD : meta.color;
+    const boost = node.id === focus ? 1.5 : 1;
+    ctx.globalAlpha = lit ? 1 : 0.12;
+    // soft bloom
+    const reach = r * (hub ? 5.5 : 3.6) * boost;
+    const g = ctx.createRadialGradient(node.x, node.y, 0, node.x, node.y, reach);
+    g.addColorStop(0, rgba(color, hub ? 0.5 : 0.34));
+    g.addColorStop(0.35, rgba(color, hub ? 0.16 : 0.09));
+    g.addColorStop(1, rgba(color, 0));
+    ctx.fillStyle = g;
+    ctx.beginPath(); ctx.arc(node.x, node.y, reach, 0, 2 * Math.PI); ctx.fill();
+    // core, keeping the shape that encodes the entity type
     drawShape(ctx, meta.shape, node.x, node.y, r);
-    ctx.fillStyle = meta.color;
+    ctx.fillStyle = rgba(color, hub ? 1 : 0.9);
     ctx.fill();
-    if (node.id === selectedId) { ctx.lineWidth = 2 / scale; ctx.strokeStyle = "#F2EBDD"; ctx.stroke(); drawShape(ctx, meta.shape, node.x, node.y, r + 4 / scale); ctx.strokeStyle = "#B77939"; ctx.lineWidth = 1.5 / scale; ctx.stroke(); }
-    const showLabel = showLabels === "all" ? (scale > 0.6 || (lit && !!focus)) : lit && !!focus;
-    if (showLabel) {
-      const fs = Math.max(11 / scale, 2.5);
-      ctx.font = `${node.id === selectedId ? 600 : 500} ${fs}px Inter, sans-serif`;
-      ctx.textAlign = "center";
-      ctx.textBaseline = "top";
-      const w = ctx.measureText(node.name).width;
-      ctx.fillStyle = "rgba(30,43,35,0.78)";
-      ctx.fillRect(node.x - w / 2 - 2 / scale, node.y + r + 2 / scale, w + 4 / scale, fs + 3 / scale);
-      ctx.fillStyle = "#ECE6D9";
+    ctx.fillStyle = "rgba(255,248,230,0.85)";
+    ctx.beginPath(); ctx.arc(node.x - r * 0.18, node.y - r * 0.18, r * 0.38, 0, 2 * Math.PI); ctx.fill();
+    if (node.id === selectedId) {
+      ctx.lineWidth = 1.4 / scale; ctx.strokeStyle = GOLD;
+      ctx.beginPath(); ctx.arc(node.x, node.y, r + 5 / scale, 0, 2 * Math.PI); ctx.stroke();
+    }
+    // labels: hubs always, everything else only for the focused neighbourhood
+    const showLabel = hub ? scale > 0.35 || !!focus : lit && !!focus;
+    if (showLabel && (showLabels === "all" || (lit && !!focus))) {
+      const fs = Math.max((hub ? 14 : 11.5) / scale, 2.6);
+      ctx.font = `${hub ? "italic 600" : "500"} ${fs}px "Cormorant Garamond", Georgia, serif`;
+      ctx.textAlign = "center"; ctx.textBaseline = "top";
+      ctx.shadowColor = "rgba(0,0,0,0.9)"; ctx.shadowBlur = 5;
+      ctx.fillStyle = hub ? GOLD : "rgba(236,230,217,0.92)";
       ctx.fillText(node.name, node.x, node.y + r + 3 / scale);
+      ctx.shadowBlur = 0;
     }
     ctx.globalAlpha = 1;
-  }, [degree, isLit, selectedId, showLabels, focus]);
+  }, [degree, hubs, isLit, selectedId, showLabels, focus]);
 
   const linkColor = useCallback((l: any) => {
-    const c = STATUS_META[displayStatus(l)].color;
-    return linkLit(l) ? c : "rgba(197,209,216,0.08)";
-  }, [linkLit]);
+    if (!linkLit(l)) return "rgba(197,209,216,0.035)";
+    const c = DARK_LINK[displayStatus(l)];
+    return focus ? c.replace(/[\d.]+\)$/, "0.85)") : c;
+  }, [linkLit, focus]);
 
   const linkCanvasObjectMode = () => "after";
   const linkCanvasObject = useCallback((l: any, ctx: CanvasRenderingContext2D, scale: number) => {
@@ -139,7 +155,7 @@ export default function GraphCanvas({
     const label = predicateLabel(l.predicate);
     const x = (a.x + b.x) / 2, y = (a.y + b.y) / 2;
     const w = ctx.measureText(label).width;
-    ctx.fillStyle = "rgba(30,43,35,0.9)";
+    ctx.fillStyle = "rgba(6,8,7,0.82)";
     ctx.fillRect(x - w / 2 - 2 / scale, y - fs / 2 - 1.5 / scale, w + 4 / scale, fs + 3 / scale);
     ctx.fillStyle = STATUS_META[displayStatus(l)].color;
     ctx.fillText(label, x, y);
@@ -160,10 +176,13 @@ export default function GraphCanvas({
           nodeCanvasObject={nodeCanvasObject}
           nodePointerAreaPaint={(node: any, color, ctx) => { ctx.fillStyle = color; ctx.beginPath(); ctx.arc(node.x, node.y, 9, 0, 2 * Math.PI); ctx.fill(); }}
           linkColor={linkColor}
-          linkWidth={(l: any) => STATUS_META[displayStatus(l)].width * (focus && linkLit(l) ? 1.6 : 1)}
+          linkWidth={(l: any) => (focus && linkLit(l) ? 1.3 : 0.55)}
+          linkCurvature={(l: any) => (focus && linkLit(l) ? 0 : curveOf(l))}
           linkLineDash={(l: any) => STATUS_META[displayStatus(l)].dash}
-          linkDirectionalArrowLength={4}
-          linkDirectionalArrowRelPos={0.92}
+          linkDirectionalParticles={(l: any) => (isHeld(l) ? 2 : 0)}
+          linkDirectionalParticleWidth={2}
+          linkDirectionalParticleSpeed={0.006}
+          linkDirectionalParticleColor={(l: any) => STATUS_META[displayStatus(l)].color}
           linkLabel={(l: any) => `${predicateLabel(l.predicate)} · ${STATUS_META[displayStatus(l)].label}`}
           linkCanvasObjectMode={linkCanvasObjectMode}
           linkCanvasObject={linkCanvasObject}
@@ -179,7 +198,7 @@ export default function GraphCanvas({
         />
       ) : (
         <Suspense fallback={<div className="graph-loading">Loading the 3D view…</div>}>
-          <ForceGraph3D data={data} width={size.width} height={size.height} selectedId={selectedId}
+          <ForceGraph3D data={data} degree={degree} hubs={hubs} width={size.width} height={size.height} selectedId={selectedId}
                         onSelectNode={(id) => onSelectNode?.(id)} onSelectLink={(l) => onSelectLink?.(l)} />
         </Suspense>
       )}
