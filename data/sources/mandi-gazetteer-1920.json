@@ -1,0 +1,28 @@
+{
+  "id": "mandi-gazetteer-1920",
+  "title": "Punjab States Gazetteers, Volume XII-A: Mandi State, 1920",
+  "work": "Punjab States Gazetteers (Punjab Government)",
+  "volume": "XII-A",
+  "year": 1920,
+  "kind": "secondary",
+  "license": "Public domain (Punjab Government publication, 1920; marked out of copyright by the Digital Library of India)",
+  "url": "https://archive.org/details/in.ernet.dli.2015.105638",
+  "notes": "Chapter I, Section C, History. Machine OCR of the Digital Library of India scan, kept as it reads, including OCR errors (for example 'sjn' for 'son'). Only excerpts from printed pages 30, 37 and 45 are ingested. Page 45 quotes William Moorcroft's travel narrative (1820) as printed in the gazetteer.",
+  "passages": [
+    {
+      "id": "p30",
+      "page": "30",
+      "text": "Narayan Sen, c. A. D. 1575. — He was a son of the previous Raja and is said to have been of stunted growth as well as crippled and deformed. Further extensions of .territory were made during this reign ; the Ranas of Ner, Pandoli, and Chuhar were subdued, and seven garhs or ilciqas of Chuhar and five ga^hs of Pandoh were annexed to the State He built the fort of Narayangarh, and annexed a large portion of Suket, fixing the boundary at Bahl and Loliara. The whole country was still in the hands of Ranas and Thakurs. The Raja is said to have died of paralysis. Kesava or Keshah Sen, c. A. D. 1595— There is nothino special about this Raja on record, but it is probable that in this or the previous reign Mandi came under Mughal control. -'Early in Akbar’s reign all the Punjab Hill States were made tributary, but they were loft entirely free in the management of their internal affairs. All that seems to have been required of them was an acknowledgment of the Emperor’s supremacy by the annual payment of tribute, and the furnishing of a contingent for military expeditions when called upon to do so."
+    },
+    {
+      "id": "p37",
+      "page": "37",
+      "text": "plain, and in the battle of Loliara he completely routed the Suket Chief. Jit Sen fled towards his capital, but was pursued by a Katocli, or Kangra man, in the service of Mandi, who was about to kill him, when he begged for his life, as being a royal prince. His life was spared, but the Katoch snatched the insignia of royalty from his head-dress, which he carried back to his master, who assigned him and his descendants in perpetuity a quantity of salt from the Drang quarry, which is still duly paid. The Lohtra 'ilaqa was then annexed to Mandi. From this time onward Mandi gradually got the upper hand and gained possession of much of the territory which had till then been in the hands of the parent State. Shyam Sen built the famous temple of Shyama Kali on the hill overlooking Mandi town, at an altitude of 3,000 feet above sea level. There a fair is held for nine days annually in the month of Asuj, and all the children of the royal family are taken there for the ceremonies which are performed eight days after birth. Shyam Sen died in A.D. 1679 and was succeeded by his sjn, Gaur Sen. Gaur Sen, A D. 1679 . — Gaur Sen continued the work of con- quest begun by his father, and with the assistance of Bilaspur he conquered and annexed the garhs or districts of Dhanyara, Bera and Patri from Suket. A Mughal army under Jafir Beg also invaded Mandi in this reign, but, on hearing of the death of the Nawab of Sirhind, they retired in disorder."
+    },
+    {
+      "id": "p45",
+      "page": "45",
+      "text": "William Moorcroft, the traveller, was the first European to visit Mandi, in March 1820. He came by way of Bilaspur and Suket. “ In the evening the messenger returned with informa- tion that some Sikhs, who were at Mandi for the purpose of re- ceiving tribute, had threatened the Raja with the displeasure of Ranjit Singh if he suffered us to pass through his country, and shortly afterwards came a letter from the Sikh Sirddrs desiring us to remain where we were until an answer from their master, to whom information of our coming had been communi- cated, could be received.”"
+    }
+  ]
+}

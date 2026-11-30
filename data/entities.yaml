@@ -21,7 +21,7 @@ entities:
   - {id: mandi-town, name: Mandi (town), type: Place, aliases: [town of Mandi], evidence: eb1911-mandi#p2}
   - {id: chamba-state, name: Chamba State, type: PrincelyState, aliases: [Chamba], evidence: eb1911-chamba#p1}
   - {id: kashmir, name: Kashmir, type: Polity, aliases: [], evidence: eb1911-chamba#p2}
-  - {id: mughal-empire, name: Mughal Empire, type: Polity, aliases: [Mogul empire, Mughals, Mughal power, Imperial power], evidence: eb1911-chamba#p2}
+  - {id: mughal-empire, name: Mughal Empire, type: Polity, aliases: [Mogul empire, Mughals, Mughal power, Imperial power, Mughal army, Mughal control], evidence: eb1911-chamba#p2}
   - {id: chamba-rajas, name: Rajas of Chamba, type: Dynasty, aliases: [line of the rajas of Chamba], evidence: eb1911-chamba#p2}
   - {id: marut, name: Marut, type: Ruler, aliases: [Raja Marut, Maru], evidence: eb1911-chamba#p2}
   - {id: bhuri-singh, name: Bhuri Singh, type: Ruler, aliases: [Raja Bhuri Singh], evidence: eb1911-chamba#p2}
@@ -40,3 +40,11 @@ entities:
   - {id: akbar-expedition-kangra-1556, name: Akbar's expedition against Kangra (1556), type: Event, aliases: [], evidence: kangra-gazetteer-1884#p37}
   - {id: hari-chand, name: Hari Chand, type: Ruler, aliases: [], evidence: kangra-gazetteer-1884#p35}
   - {id: haripur, name: Haripur, type: Place, aliases: [Goler], evidence: kangra-gazetteer-1884#p35}
+  # Added from the Mandi State Gazetteer (1920)
+  - {id: narayan-sen, name: Narayan Sen, type: Ruler, aliases: [], evidence: mandi-gazetteer-1920#p30}
+  - {id: narayangarh-fort, name: Narayangarh fort, type: ArchaeologicalSite, aliases: [fort of Narayangarh], evidence: mandi-gazetteer-1920#p30}
+  - {id: shyam-sen, name: Shyam Sen, type: Ruler, aliases: [], evidence: mandi-gazetteer-1920#p37}
+  - {id: shyama-kali-temple, name: Temple of Shyama Kali, type: ArchaeologicalSite, aliases: [Shyama Kali, temple of Shyama Kali], evidence: mandi-gazetteer-1920#p37}
+  - {id: gaur-sen, name: Gaur Sen, type: Ruler, aliases: [], evidence: mandi-gazetteer-1920#p37}
+  - {id: battle-of-lohara, name: Battle of Lohara, type: Event, aliases: [battle of Loliara], evidence: mandi-gazetteer-1920#p37}
+  - {id: mughal-invasion-of-mandi, name: Mughal invasion of Mandi under Jafir Beg, type: Event, aliases: [], evidence: mandi-gazetteer-1920#p37}

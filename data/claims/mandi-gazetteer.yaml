@@ -1,0 +1,22 @@
+# Claims from the Mandi State Gazetteer (1920), Chapter I C, History.
+# Quotes are matched against the OCR text, so they avoid OCR damage.
+extractor: manual-curation
+claims:
+  - {subject: Narayangarh fort, predicate: FOUNDED_BY, object: Narayan Sen, kind: Fact, confidence: 0.85,
+     citation: mandi-gazetteer-1920#p30, quote: "He built the fort of Narayangarh"}
+  - {subject: Mandi State, predicate: TRIBUTARY_OF, object: Mughal Empire, kind: Inferred, confidence: 0.7,
+     citation: mandi-gazetteer-1920#p30, quote: "it is probable that in this or the previous reign Mandi came under Mughal control",
+     rationale: "The gazetteer hedges ('it is probable') and gives no record of tribute from Mandi itself; it generalises from the hill states as a whole."}
+  - {subject: Temple of Shyama Kali, predicate: FOUNDED_BY, object: Shyam Sen, kind: Fact, confidence: 0.9,
+     citation: mandi-gazetteer-1920#p37, quote: "Shyam Sen built the famous temple of Shyama Kali on the hill overlooking Mandi town"}
+  - {subject: Gaur Sen, predicate: SUCCEEDED_AS_RULER_OF, object: Mandi State, kind: Fact, confidence: 0.8,
+     citation: mandi-gazetteer-1920#p37, quote: "Shyam Sen died in A.D. 1679 and was succeeded by his", date: "1679"}
+  - {subject: Mandi State, predicate: PARTICIPANT_IN, object: Battle of Lohara, kind: Inferred, confidence: 0.7,
+     citation: mandi-gazetteer-1920#p37, quote: "in the battle of Loliara he completely routed the Suket",
+     rationale: "The page opens mid-sentence, so the victor ('he') is not named here; the Katoch pursuer 'in the service of Mandi' and the annexation of Lohtra to Mandi point to Mandi's ruler."}
+  - {subject: Mughal Empire, predicate: PARTICIPANT_IN, object: Mughal invasion of Mandi under Jafir Beg, kind: Fact, confidence: 0.85,
+     citation: mandi-gazetteer-1920#p37, quote: "A Mughal army under Jafir Beg also invaded Mandi in this reign"}
+  - {subject: Mughal invasion of Mandi under Jafir Beg, predicate: BATTLE_OCCURRED_AT, object: Mandi State, kind: Fact, confidence: 0.85,
+     citation: mandi-gazetteer-1920#p37, quote: "A Mughal army under Jafir Beg also invaded Mandi in this reign"}
+  - {subject: Mandi State, predicate: TRIBUTARY_OF, object: Sikh power, kind: Fact, confidence: 0.85,
+     citation: mandi-gazetteer-1920#p45, quote: "some Sikhs, who were at Mandi for the purpose of re- ceiving tribute", date: "1820"}
