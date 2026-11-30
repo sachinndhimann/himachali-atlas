@@ -41,7 +41,7 @@ export default function Home() {
         <div className="container hero-inner">
           <div className="hero-copy">
             <p className="eyebrow light">The Himalayan Historical Atlas</p>
-            <h1>Discover the stories hidden in the mountains.</h1>
+            <h1>Discover the stories <em>hidden in the mountains.</em></h1>
             <p className="hero-sub">
               Explore centuries of kingdoms, rulers, battles, temples, treaties and cultural movements through a
               connected, evidence-based historical atlas of Himachal Pradesh.

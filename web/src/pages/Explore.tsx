@@ -5,6 +5,7 @@ import { STATUS_META, TYPE_META, displayStatus, idOf } from "../meta";
 import GraphCanvas from "../components/GraphCanvas";
 import Receipt, { StatusChip } from "../components/Receipt";
 import SearchBox from "../components/SearchBox";
+import McpCard from "../components/McpCard";
 import type { Claim, DisplayStatus, EntityType } from "../types";
 
 const ALL_STATUSES: DisplayStatus[] = ["verified", "linked", "inferred", "review"];
@@ -95,6 +96,16 @@ export default function Explore() {
           <span key={s}><svg width="18" height="4"><line x1="0" y1="2" x2="18" y2="2" stroke={STATUS_META[s].color} strokeWidth="2" strokeDasharray={STATUS_META[s].dash?.join(" ")} /></svg>{STATUS_META[s].label}</span>
         ))}
       </div>
+
+      {!selected && !selectedClaim && (
+        <>
+          <div className="explore-mcp"><McpCard /></div>
+          <div className="explore-caption" aria-hidden="true">
+            <p>{links.length} sourced links.</p>
+            <p><em>Every one cites a page.</em></p>
+          </div>
+        </>
+      )}
 
       {(selected || selectedClaim) && (
         <aside className="entity-panel" aria-label="Details">
