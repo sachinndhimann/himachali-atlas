@@ -31,3 +31,18 @@ claims:
      citation: mandi-gazetteer-1920#p39, quote: "He built the temple of Sidh Ganesh, two miles from Mandi"}
   - {subject: Shamsher Sen, predicate: SUCCEEDED_AS_RULER_OF, object: Mandi State, kind: Fact, confidence: 0.8,
      citation: mandi-gazetteer-1920#p40, quote: "He was the son of Shiv Jawala Sen and succeeded to the ga^di at the age of five", date: "1727"}
+  # Pages 50, 52, 54
+  - {subject: Sikh power, predicate: PARTICIPANT_IN, object: Sikh expedition to Mandi (1840), kind: Fact, confidence: 0.9,
+     citation: mandi-gazetteer-1920#p50, quote: "in June 1840 a strong force under General Ventura was sent to Mandi", date: "1840-06"}
+  - {subject: Sikh expedition to Mandi (1840), predicate: BATTLE_OCCURRED_AT, object: Mandi State, kind: Fact, confidence: 0.9,
+     citation: mandi-gazetteer-1920#p50, quote: "in June 1840 a strong force under General Ventura was sent to Mandi", date: "1840-06"}
+  - {subject: Kamlah fort, predicate: DAMAGED_BY, object: Sikh expedition to Mandi (1840), kind: Fact, confidence: 0.85,
+     citation: mandi-gazetteer-1920#p50, quote: "Even Kamlah was captured in November of the same year, after a three months’ siege", date: "1840-11"}
+  - {subject: Mandi State, predicate: TRIBUTARY_OF, object: Sikh power, kind: Fact, confidence: 0.85,
+     citation: mandi-gazetteer-1920#p50, quote: "payment of certain arrears of tribute", date: "1840"}
+  - {subject: Mandi State, predicate: UNDER_INFLUENCE_OF, object: British India, kind: Fact, confidence: 0.9,
+     citation: mandi-gazetteer-1920#p52, quote: "By virtue of this sanad the suzerainty of Mandi State was finally transferred from the Sikh to the British Government", date: "1846-10-24"}
+  - {subject: Mandi State, predicate: VISITED_BY, object: John Lawrence, kind: Fact, confidence: 0.85,
+     citation: mandi-gazetteer-1920#p52, quote: "In the autumn of 1846, he visited 'Mandi", date: "1846"}
+  - {subject: Mandi State, predicate: VISITED_BY, object: Lord Mayo, kind: Fact, confidence: 0.9,
+     citation: mandi-gazetteer-1920#p54, quote: "In October 1871 Lord Mayo, Viceroy of India, paid a visit to Mandi", date: "1871-10"}
