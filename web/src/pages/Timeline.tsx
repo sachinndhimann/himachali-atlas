@@ -3,7 +3,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import { useAtlas } from "../data";
 import { idOf, yearOf } from "../meta";
 import Receipt from "../components/Receipt";
-import TimelineStrip, { type Mark } from "../components/TimelineStrip";
+import TimelineStrip, { markKey, type Mark } from "../components/TimelineStrip";
 import GraphCanvas from "../components/GraphCanvas";
 
 export default function Timeline() {
@@ -14,7 +14,7 @@ export default function Timeline() {
   const [mark, setMark] = useState<Mark | null>(null);
   const at = params.get("at");
   const active = mark ?? (at ? null : null);
-  const selectedClaims = active?.claims ?? (at ? dated.filter((c) => `${c.source_title}|${c.date}` === at) : []);
+  const selectedClaims = active?.claims ?? (at ? dated.filter((c) => { const [lane, dates = ""] = at.split("|"); const [l, d] = markKey(c).split("|"); return l === lane && dates.split("+").includes(d); }) : []);
   const ids = new Set(selectedClaims.flatMap((c) => [idOf(c.source), idOf(c.target)]));
   const undated = graph.links.filter((l) => !yearOf(l.date)).length;
 
