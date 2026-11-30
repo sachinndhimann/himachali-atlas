@@ -1,0 +1,18 @@
+{
+ "id": "igi-1908-vol19",
+ "title": "The Imperial Gazetteer of India, Volume XIX: Nayakanhatti to Parbhani",
+ "work": "The Imperial Gazetteer of India (new edition)",
+ "volume": "XIX",
+ "year": 1908,
+ "kind": "secondary",
+ "license": "Public domain (Government of India / Clarendon Press, 1908; Digital Library scan on the Internet Archive)",
+ "url": "https://archive.org/details/imperialgazettee19grea",
+ "notes": "Machine OCR of the Internet Archive scan, kept as it reads. The OCR renders the degree sign as a zero in some volumes, and occasionally damages digits. Only the opening lines of the entries named below are ingested, for their stated coordinates. Entries: Nurpur Tahsil and Nurpur Town, both on printed page 232 (they follow the running header 232 NURMAHAL by a few lines).",
+ "passages": [
+  {
+   "id": "p232",
+   "page": "232",
+   "text": "Nurpur Tahsil. — Tahsil of Kangra District, Punjab, lying between 31° 58' and 32° 24' N. and 75° 37' and 76° 9' E., with an area of 525 square miles. It consists of a confused mass of hills, mostly forest- clad, and is bounded on the north-east by the Dhaola Dhar range which divides it from Chamba. Nurpur Town. — Head-quarters of the tahsil of the same name in Kangra District, Punjab, situated in 32° 18' N. and 75° 55' E., 37 miles west of Dharmsala on the road to Pathankot, on the western side of a hill which rises sharply from the plain. Population (1901), 4,462. Nurpur was anciently called Dhameri (or Temmery by the old travel- lers), and was renamed Nurpur in honour of the emperor Nur-ud-din Jahangir."
+  }
+ ]
+}

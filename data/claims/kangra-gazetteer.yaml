@@ -59,3 +59,24 @@ claims:
      citation: kangra-gazetteer-1884#p46, quote: "intelligence was received that the Katoch chief had raised the standard of rebellion", date: "1848"}
   - {subject: British India, predicate: PARTICIPANT_IN, object: Kangra hill rising (1848-49), kind: Fact, confidence: 0.8,
      citation: kangra-gazetteer-1884#p46, quote: "and were chased by the British detachment", date: "1848"}
+  # Pages 38-43 (added in the third gazetteer pass)
+  - {subject: Sikh power, predicate: PARTICIPANT_IN, object: Sikh annexation of Haripur (1813-14), kind: Fact, confidence: 0.85,
+     citation: kangra-gazetteer-1884#p41, quote: "Desa Singh was sent off with an army of ten thousand Sikhs, and the territory was quietly annexed.", date: "1813-14"}
+  - {subject: Sikh annexation of Haripur (1813-14), predicate: BATTLE_OCCURRED_AT, object: Haripur, kind: Fact, confidence: 0.8,
+     citation: kangra-gazetteer-1884#p41, quote: "the first victim to his rapacity being Raja Rhtip Singh of Harlpur", date: "1813-14"}
+  - {subject: Nurpur State, predicate: RULED_BY, object: Bir Singh of Nurpur, kind: Fact, confidence: 0.85,
+     citation: kangra-gazetteer-1884#p41, quote: "But Raja Blr Singh, of Niirpur, was made of sterner stuff."}
+  - {subject: Bir Singh of Nurpur, predicate: PARTICIPANT_IN, object: Bir Singh's rising against the Sikhs (1826), kind: Fact, confidence: 0.85,
+     citation: kangra-gazetteer-1884#p41, quote: "In A, D. 1826, encouraged probably by the dangerous illness of Ranjit Singh, the Raja determined on another struggle for his principality.", date: "1826"}
+  - {subject: Ghamand Chand, predicate: MEMBER_OF_DYNASTY, object: Katoch dynasty, kind: Fact, confidence: 0.85,
+     citation: kangra-gazetteer-1884#p42, quote: "the Katoch chief Ghamand Chand, grandfather of Sanskr Chand"}
+  - {subject: Ghamand Chand, predicate: ANCESTOR_OF, object: Sansar Chand, kind: Fact, confidence: 0.85,
+     citation: kangra-gazetteer-1884#p42, quote: "the Katoch chief Ghamand Chand, grandfather of Sanskr Chand"}
+  - {subject: Sansar Chand, predicate: ANCESTOR_OF, object: Anirudh Chand, kind: Inferred, confidence: 0.8,
+     citation: kangra-gazetteer-1884#p43, quote: "His son, Anrud Chand succeeded him, the Sikhs exacting a lakh of rupees as the fee of investiture.",
+     rationale: "The quote says 'his son'; the father is Raja Sansar Chand, named in the preceding sentence of the same page ('Raja Stmsar Chand died in 1824'), not in the quote itself."}
+  - {subject: Sikh power, predicate: PARTICIPANT_IN, object: Sikh attachment of Kangra after Anirudh Chand's flight, kind: Fact, confidence: 0.8,
+     citation: kangra-gazetteer-1884#p43, quote: "His country lay defenceless at their feet, and was immediately attached in the name of the Khalsa."}
+  - {subject: Kangra, predicate: RULED_BY, object: Ahmad Shah Durrani, kind: Fact, confidence: 0.7,
+     citation: kangra-gazetteer-1884#p38, quote: "The Kangra hills had nominally come into the hands of Ahmad Shah",
+     rationale: "The gazetteer says 'nominally': the hills were ceded to Ahmad Shah on paper while Kangra fort stayed with Nawab Saif Ali Khan and the hill chiefs ruled themselves."}
