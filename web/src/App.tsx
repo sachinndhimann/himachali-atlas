@@ -11,6 +11,7 @@ import Archive, { SourceReader } from "./pages/Archive";
 import Historian from "./pages/Historian";
 import Methodology from "./pages/Methodology";
 import Review from "./pages/Review";
+import MapPage from "./pages/Map";
 
 export default function App() {
   return (
@@ -29,6 +30,7 @@ export default function App() {
             <Route path="historian" element={<Historian />} />
             <Route path="methodology" element={<Methodology />} />
             <Route path="review" element={<Review />} />
+            <Route path="map" element={<MapPage />} />
           </Route>
         </Routes>
       </HashRouter>

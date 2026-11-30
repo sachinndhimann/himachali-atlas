@@ -57,7 +57,7 @@ button { font: inherit; }
 .muted { color: var(--ink-muted); }
 .eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-muted); }
 .container { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
-.section { padding: var(--s8) 0; }
+.section { padding-top: var(--s8); padding-bottom: var(--s8); }
 .section-head { display: flex; justify-content: space-between; align-items: end; gap: var(--s4); margin-bottom: var(--s5); flex-wrap: wrap; }
 .section-head p { max-width: 60ch; color: var(--ink-muted); }
 

@@ -44,6 +44,7 @@ CREATE TABLE IF NOT EXISTS claims (
 CREATE INDEX IF NOT EXISTS claims_subject ON claims(subject_id);
 CREATE INDEX IF NOT EXISTS claims_object ON claims(object_id);
 CREATE INDEX IF NOT EXISTS claims_status ON claims(status);
+CREATE TABLE IF NOT EXISTS places (id TEXT PRIMARY KEY, data TEXT NOT NULL);
 """
 
 
@@ -67,6 +68,15 @@ class GraphStore:
             self.db.execute("INSERT OR REPLACE INTO passages VALUES (?,?,?,?)",
                             (s.id, p.id, p.page, p.text))
         self.db.commit()
+
+    def set_places(self, places: list[dict]) -> None:
+        self.db.execute("DELETE FROM places")
+        self.db.executemany("INSERT INTO places VALUES (?,?)",
+                            [(p["id"], json.dumps(p, ensure_ascii=False)) for p in places])
+        self.db.commit()
+
+    def places(self) -> list[dict]:
+        return [json.loads(r["data"]) for r in self.db.execute("SELECT data FROM places ORDER BY id")]
 
     def upsert_entity(self, e: Entity) -> None:
         self.db.execute("INSERT OR REPLACE INTO entities VALUES (?,?,?,?,?)",
@@ -192,7 +202,7 @@ class GraphStore:
             src["passages"] = [dict(p) for p in self.db.execute(
                 "SELECT id, page, text FROM passages WHERE source_id=? ORDER BY id", (r["id"],))]
             sources.append(src)
-        return {"nodes": nodes, "sources": sources, "links": [
+        return {"nodes": nodes, "sources": sources, "places": self.places(), "links": [
             {**{k: v for k, v in c.items() if k != "passage_text"},
              "source": c["subject_id"], "target": c["object_id"]} for c in links]}
 

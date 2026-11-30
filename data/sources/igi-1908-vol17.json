@@ -1,0 +1,18 @@
+{
+ "id": "igi-1908-vol17",
+ "title": "The Imperial Gazetteer of India, Volume XVII: Mahbubabad to Moradabad",
+ "work": "The Imperial Gazetteer of India (new edition)",
+ "volume": "XVII",
+ "year": 1908,
+ "kind": "secondary",
+ "license": "Public domain (Government of India / Clarendon Press, 1908; Digital Library scan on the Internet Archive)",
+ "url": "https://archive.org/details/imperialgazettee17grea",
+ "notes": "Machine OCR of the Internet Archive scan, kept as it reads. The OCR renders the degree sign as a zero, so \"310 52'\" is 31 degrees 52 minutes, and it occasionally damages digits. Only the opening lines of the entries named below are ingested, for their stated coordinates. Entry: Mandi Town. The printed page (158) is inferred: the entry sits 39 lines before the running header of page 159 (MANDLA DISTRICT 159).",
+ "passages": [
+  {
+   "id": "p158",
+   "page": "158",
+   "text": "Mandi Town. —Capital of the Mandi State, Punjab, situated in 31° 43' N. and 76° 58' E., on the Beas, 131 miles from Pathankot and 88 from Simla. Population (1901), 8,144. Founded in 1527 by Ajbar Sen, Raja of Mandi, the town contains several temples and other buildings of interest."
+  }
+ ]
+}

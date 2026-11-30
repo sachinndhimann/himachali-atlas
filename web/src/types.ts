@@ -57,6 +57,21 @@ export interface Source {
   license: string; url: string; notes: string; passages: Passage[];
 }
 
-export interface Graph { nodes: Entity[]; links: Claim[]; sources: Source[] }
+export interface Place {
+  id: string;
+  name: string;
+  entity: string | null;
+  kind: "point" | "box";
+  lat?: number; lon?: number;
+  /** [south, west, north, east] for a box */
+  bbox?: [number, number, number, number];
+  status: "published" | "review_needed";
+  source_id: string; passage_id: string; page: string | null;
+  quote: string; citation: string | null; source_title: string | null; url: string | null;
+  note: string;
+  gate_log: GateResult[];
+}
+
+export interface Graph { nodes: Entity[]; links: Claim[]; sources: Source[]; places?: Place[] }
 
 export type DisplayStatus = "verified" | "linked" | "inferred" | "review" | "disputed";

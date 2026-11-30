@@ -251,7 +251,7 @@ main { flex: 1; }
   .tabbar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; background: var(--paper); border-top: 1px solid var(--rule); justify-content: space-around; padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); }
   .tabbar a { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 56px; min-height: 44px; font-size: 11px; color: var(--ink-muted); text-decoration: none; }
   .tabbar a.active { color: var(--brand); font-weight: 600; }
-  .section { padding: var(--s7) 0; }
+  .section { padding-top: var(--s7); padding-bottom: var(--s7); }
   .hero-inner { padding-top: var(--s6); }
   .hero-graph { height: 260px; }
   .graph-frame { height: 360px; }
@@ -280,3 +280,21 @@ main { flex: 1; }
 .review-card.decided-reject { border-left-style: solid; border-left-color: var(--event); }
 @media (max-width: 720px) { .review-actions .btn { flex: 1 1 40%; justify-content: center; } }
 .review-page .stack { margin-top: var(--s5, 24px); }
+
+/* Map */
+.map-layout { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(280px, 1fr); gap: var(--s4); align-items: start; }
+.map-frame { height: 520px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--surface); z-index: 0; }
+.map-panel { padding: var(--s4); }
+.map-panel h2 { margin: 0 0 var(--s2); }
+.map-coords { font-weight: 600; margin: 0 0 var(--s3); }
+.map-quote { margin: 0 0 var(--s3); padding-left: var(--s3); border-left: 3px solid var(--source); font-family: "Cormorant Garamond", serif; font-size: 19px; }
+.map-held { background: var(--surface); border-radius: var(--radius); padding: var(--s3); font-size: 14px; }
+.map-list-h { margin-top: var(--s5); }
+.map-list { list-style: none; padding: 0; margin: 0 0 var(--s3); display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: var(--s2); }
+.map-item { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: var(--s2); padding: 10px 12px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--surface-raised); color: var(--ink); font: inherit; cursor: pointer; text-align: left; }
+.map-item.on, .map-item:hover { border-color: var(--source); }
+.chip-held { border-style: dashed; color: var(--ink-muted); }
+@media (max-width: 860px) {
+  .map-layout { grid-template-columns: 1fr; }
+  .map-frame { height: 360px; }
+}
