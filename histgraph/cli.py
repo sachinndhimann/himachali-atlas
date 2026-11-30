@@ -9,6 +9,7 @@ from pathlib import Path
 
 from .extract.curated import CuratedExtractor
 from .pipeline import build
+from .reviews import apply_reviews, load_reviews, merge_reviews, save_reviews
 from .store import GraphStore
 from .verify import VerifyConfig
 
@@ -53,20 +54,45 @@ def cmd_export(args) -> int:
     return 0
 
 
+REVIEWS_FILE = Path("data/reviews.yaml")
+
+
+def _record(store: GraphStore, items: list[dict]) -> int:
+    """Save decisions to data/reviews.yaml so they survive a rebuild, then apply them to the open database."""
+    save_reviews(REVIEWS_FILE, merge_reviews(load_reviews(REVIEWS_FILE), items))
+    result = apply_reviews(store, items)
+    for key in result["stale"]:
+        print(f"warning: no claim waiting for review has key {key}; saved anyway", file=sys.stderr)
+    return result["approved"] + result["rejected"]
+
+
 def cmd_review(args) -> int:
     store = _store(args)
     if args.action == "list":
         for c in store.review_queue():
             held = ", ".join(g["gate"] for g in c["gate_log"] if not g["ok"])
-            print(f"#{c['id']:<4} {c['kind']:8} {c['subject']} -{c['predicate']}-> {c['object']}"
+            print(f"#{c['id']:<4} {c['key']} {c['kind']:8} {c['subject']} -{c['predicate']}-> {c['object']}"
                   f"  conf {c['confidence']:.2f}  held by: {held}")
             print(f"       “{c['quote']}”  {c['citation']}")
             if c["rationale"]:
                 print(f"       rationale: {c['rationale']}")
         return 0
     reviewer = args.reviewer or os.environ.get("USER", "reviewer")
+    if args.action == "apply":
+        # A decisions file exported from the atlas Review page: {"decisions": [{key, decision, reviewer, note}]}
+        try:
+            items = json.loads(Path(args.file).read_text())["decisions"]
+            n = _record(store, items)
+        except (OSError, KeyError, ValueError) as e:
+            print(f"error: {e}", file=sys.stderr)
+            return 1
+        print(f"applied {n} decisions; saved to {REVIEWS_FILE}")
+        _export(store, Path(args.out))
+        return 0
     try:
-        c = store.review(args.id, approve=args.action == "approve", reviewer=reviewer, note=args.note or "")
+        c = store.claim(args.id)
+        _record(store, [{"key": c["key"], "decision": args.action, "reviewer": reviewer, "note": args.note or ""}])
+        c = store.claim(args.id)
     except (KeyError, ValueError) as e:
         print(f"error: {e}", file=sys.stderr)
         return 1
@@ -103,9 +129,9 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--fresh", action="store_true", help="delete the database first")
     b.set_defaults(func=cmd_build)
 
-    r = sub.add_parser("review", help="list, approve or reject review_needed claims")
-    r.add_argument("action", choices=["list", "approve", "reject"])
-    r.add_argument("id", type=int, nargs="?")
+    r = sub.add_parser("review", help="list, approve, reject or apply decisions for review_needed claims")
+    r.add_argument("action", choices=["list", "approve", "reject", "apply"])
+    r.add_argument("id", nargs="?")
     r.add_argument("--note")
     r.add_argument("--reviewer")
     r.set_defaults(func=cmd_review)
@@ -115,8 +141,14 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("mcp", help="run the MCP server on stdio").set_defaults(func=cmd_mcp)
 
     args = p.parse_args(argv)
-    if getattr(args, "action", None) in ("approve", "reject") and args.id is None:
-        p.error("review approve/reject needs a claim id")
+    if getattr(args, "action", None) in ("approve", "reject"):
+        if args.id is None or not args.id.isdigit():
+            p.error("review approve/reject needs a numeric claim id (see `histgraph review list`)")
+        args.id = int(args.id)
+    if getattr(args, "action", None) == "apply":
+        if args.id is None:
+            p.error("review apply needs a decisions file")
+        args.file = args.id
     return args.func(args)
 
 

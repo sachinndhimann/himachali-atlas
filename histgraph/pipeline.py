@@ -7,6 +7,7 @@ from pathlib import Path
 
 from .extract.base import Extractor
 from .models import Claim
+from .reviews import apply_reviews, load_reviews
 from .sources import load_entities, load_sources
 from .store import GraphStore
 from .verify import EntityIndex, VerifyConfig, verify_claim
@@ -15,6 +16,7 @@ from .verify import EntityIndex, VerifyConfig, verify_claim
 @dataclass
 class BuildReport:
     claims: list[Claim] = field(default_factory=list)
+    reviews: dict = field(default_factory=dict)
 
     @property
     def counts(self) -> Counter:
@@ -26,6 +28,10 @@ class BuildReport:
             failed = [g for g in c.gate_log if not g["ok"]]
             why = "; ".join(f"{g['gate']}: {g['detail']}" for g in failed) or "all gates passed"
             lines.append(f"  [{c.status.value:13}] {c.kind.value:8} {c.subject} -{c.predicate}-> {c.object}  ({why})")
+        if self.reviews:
+            r = self.reviews
+            lines.append(f"  reviews applied: {r['approved']} approved, {r['rejected']} rejected, "
+                         f"{len(r['stale'])} stale")
         return "\n".join(lines)
 
 
@@ -54,4 +60,5 @@ def build(data_dir: Path, store: GraphStore, extractors: list[Extractor],
                 verify_claim(claim, sources, index, config)
                 store.add_claim(claim)
                 report.claims.append(claim)
+    report.reviews = apply_reviews(store, load_reviews(data_dir / "reviews.yaml"))
     return report

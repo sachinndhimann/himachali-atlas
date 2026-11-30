@@ -74,6 +74,7 @@ function Footer() {
           <Link to="/methodology">Methodology</Link>
           <Link to="/archive">Sources</Link>
           <Link to="/ledger">Evidence Ledger</Link>
+          <Link to="/review">Review queue</Link>
           <a href="https://github.com/sachinndhimann/himachali-atlas">About &amp; contributors</a>
         </div>
       </div>
